@@ -2,9 +2,9 @@
 # Proactive Publication - Briefing Note Titles and Numbers / Publication proactive - Titres et numéros des notes d’information
 
 **Dataset Type:** `briefingt`  
-**Last Generated:** 2026-11-15T04:56:10 (UTC)  
+**Last Generated:** 2026-11-22T05:13:27 (UTC)  
 **Source:** dictionaries/briefingt.json  
-**Commit:** `d76dbc5`
+**Commit:** `d12a798`
 
 Access, upload and modify the Briefing Note Titles and Numbers reports for your organization / Accès, téléversement et modifications des rapports sur les titres at numéros des notes d’information pour votre organisation
 
@@ -264,9 +264,9 @@ FR: Cet onglet/champ du modèle n’est rempli que s'il n'y a pas de notes de br
 
 ### Generation Metadata
 
-- Generated: 2026-11-15T04:56:10 (UTC)
+- Generated: 2026-11-22T05:13:27 (UTC)
 - Source: dictionaries/briefingt.json
-- Commit: `d76dbc5`
+- Commit: `d12a798`
 - Tool Version: simple-1
 
 ### Validation

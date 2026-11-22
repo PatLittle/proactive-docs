@@ -2,9 +2,9 @@
 # Proactive Publication - Use of Administrative Aircraft / Publication proactive - Utilisation des avions d'affaires
 
 **Dataset Type:** `adminaircraft`  
-**Last Generated:** 2026-11-15T04:56:09 (UTC)  
+**Last Generated:** 2026-11-22T05:13:25 (UTC)  
 **Source:** dictionaries/adminaircraft.json  
-**Commit:** `d76dbc5`
+**Commit:** `d12a798`
 
 Access, upload and modify government administrative aircraft use / Accès, téléversement et modifications des rapports sur la utilisation des avions d'affaires
 
@@ -348,9 +348,9 @@ FR: Ce champ affichera tout renseignement supplémentaire, en français, selon l
 
 ### Generation Metadata
 
-- Generated: 2026-11-15T04:56:09 (UTC)
+- Generated: 2026-11-22T05:13:25 (UTC)
 - Source: dictionaries/adminaircraft.json
-- Commit: `d76dbc5`
+- Commit: `d12a798`
 - Tool Version: simple-1
 
 ### Validation

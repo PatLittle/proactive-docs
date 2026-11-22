@@ -2,9 +2,9 @@
 # Service Inventory / Répertoire de services
 
 **Dataset Type:** `service`  
-**Last Generated:** 2026-11-15T04:56:08 (UTC)  
+**Last Generated:** 2026-11-22T05:13:23 (UTC)  
 **Source:** dictionaries/service.json  
-**Commit:** `d76dbc5`
+**Commit:** `d12a798`
 
 Access, upload and modify the Service Inventory of external and internal enterprise services for your organization / Accèder, téléverser et modifier le catalogue des service internes intégrés et externes pour votre organisation
 
@@ -122,7 +122,7 @@ This field cannot contain commas.
  / Ce champ ne doit pas être vide.
 Ce champ ne peut pas contenir de virgules.
   
-**Choice Set:** service_id (2673 values)  
+**Choice Set:** service_id (2714 values)  
 
 
 **Description:**  
@@ -1856,7 +1856,48 @@ FR: Le numéro unique attribué à un service dans le répertoire afin de facili
 | `4193` | Research Partnerships | Programme de partenariats de recherche |
 | `4194` | Canada Biomedical Research Fund | Fonds de recherche biomédicale du Canada |
 | `4195` | Research Support Fund | Fonds de soutien à la recherche |
+| `4196` | Investigation and Incident Response | Enquêtes et intervention en cas d’incident |
+| `4197` | Canada Disability Benefit | Prestation canadienne pour les personnes handicapées |
+| `4198` | Emergency Planning | Planification d&#39;urgence |
+| `4199` | Geomatics | Géomatique |
+| `4200` | Design and development of the LES HR program, including the policy framework for: classification, staffing, labour relations and terms and conditions of employment (including compensation and benefits) | Conception et élaboration du programme des RH des ERP, y compris du cadre stratégique et politique régissant : la classification, la dotation, les relations de travail ainsi que les conditions d’emploi (y compris la rémunération et les avantages sociaux). |
+| `4201` | Francophonie and Commonwealth | Francophonie et Commonwealth |
+| `4202` | Human Rights and Freedoms | Droits de la personne et des libertés |
+| `4203` | Baseline Threat Assessments | L’évaluation de base des menaces |
+| `4204` | Official Events | Événements officiel |
+| `4205` | Official Visits | Visites officielles |
+| `4206` | National Airport Courtesies Program | Programme national de services de courtoisie dans les aéroports |
+| `4207` | Management Services | Services des gestion |
+| `4208` | State Overflight | Survol d&#39;aéronef d&#39;état |
+| `4209` | Official Gift Bank | Banque officielle des cadeaux |
+| `4210` | Offshore Wind Predevelopment Program - Grants | Programme de pré-développement de l’énergie éolienne extracôtière - subventions |
+| `4211` | Analysis of Explosives Effects on structures and humans | Analyse des effets des explosions sur les structures et les personnes |
+| `4212` | Conduct and Culture Data Centre | Centre de données sur la conduite et la culture |
+| `4213` | Biofuels Production Incentive (BPI) | Incitatif à la production de biocarburants |
+| `4214` | Prosecution Services | Services de poursuite |
+| `4215` | Litigation Services | Services en matière de litiges |
+| `4216` | Global Public Health Intelligence Network (GPHIN) | Réseau mondial d&#39;information en santé publique (RMISP) |
+| `4217` | Occurence Reporting | Rapports d’événements |
+| `4218` | Safety Information and Public Access | Renseignements sur la sécurité et accès du public |
+| `4219` | Laboratory &amp; Engineering Analysis | Analyse de laboratoire et d’ingénierie |
+| `4220` | Safety Recommendations Status Review | Examen de l’état des recommandations en matière de sécurité |
+| `4221` | Marine Emergency Response and Exercises | Intervention d’urgence maritime et exercises |
+| `4222` | Transport Canada | Pre-Validated RPAS Declaration |
+| `4223` | Contributions in Support of the Resilient Communities through FireSmart Program | Contributions à l&#39;appui du Programme Communautés résilientes par Intelli-feu |
+| `4224` | Contributions in Support of Building and Mobilizing Foundational Wildland Fire Knowledge | Contributions à l&#39;appui d&#39;Établir et mobiliser les connaissances fondamentales sur la lutte aux feux de forêt |
+| `4225` | Grants for Supporting and Mobilizing Indigenous Fire Knowledge | Subventions à l&#39;appui d&#39;Établir et mobiliser les connaissances fondamentales sur la lutte aux feux de forêt |
+| `4226` | Contributions in support of a Centre of Excellence for Wildland Fire Innovation and Resilience | Contributions à l’appui d’un centre d’excellence pour l’innovation et la résilience en matière de feux de forêt |
+| `4227` | Contributions in support of WildFireSat Remote Sensing Capacity for Use in Fire Management | Contributions à l’appui du programme capacité de télédétection pour la gestion des feux dans le cadre de la mission GardeFeu |
+| `4228` | Contribution in Support of National Aerial Wildfire Capacity | Contribution pour la Capacité aérienne nationale pour combattre les feux de forêt |
+| `4229` | Simulator Evaluations | Évaluations de simulateurs |
 | `423` | Conduct Complaints | Plaintes pour inconduites |
+| `4230` | Mooring Services | Service d&#39;amarrage |
+| `4231` | Regulatory Services Platform (RSP) | Plateforme des services réglementaires (PSR) |
+| `4232` | Climate Change Funding Programs - Decarbonization Incentive Program (DIP) | Programme d&#39;incitation à la décarbonisation |
+| `4233` | Climate Change Funding Programs - Indigenous Leadership Fund (ILF) | Fonds de leadership autochtone |
+| `4234` | Climate Change Funding Programs - Future Electricity Fund (FEF) | Fonds pour l&#39;électricité de l&#39;avenir |
+| `4235` | Media Relations | Relations avec les médias |
+| `4236` | Freshwater Stewardship | Intendance de l&#39;eau douce |
 | `424` | Interference Complaints | Plaintes pour ingérence |
 | `425` | Direct Funding Payments | Paiements d&#39;aide financière directs |
 | `426` | Immigration Appeals | Appels en matière d&#39;immigration |
@@ -5080,7 +5121,7 @@ This field cannot contain commas.
  / Ce champ ne doit pas être vide.
 Ce champ ne peut pas contenir de virgules.
   
-**Choice Set:** service_id (2673 values)  
+**Choice Set:** service_id (2714 values)  
 
 
 **Description:**  
@@ -6814,7 +6855,48 @@ FR: Le numéro unique attribué à un service dans le répertoire afin de facili
 | `4193` | Research Partnerships | Programme de partenariats de recherche |
 | `4194` | Canada Biomedical Research Fund | Fonds de recherche biomédicale du Canada |
 | `4195` | Research Support Fund | Fonds de soutien à la recherche |
+| `4196` | Investigation and Incident Response | Enquêtes et intervention en cas d’incident |
+| `4197` | Canada Disability Benefit | Prestation canadienne pour les personnes handicapées |
+| `4198` | Emergency Planning | Planification d&#39;urgence |
+| `4199` | Geomatics | Géomatique |
+| `4200` | Design and development of the LES HR program, including the policy framework for: classification, staffing, labour relations and terms and conditions of employment (including compensation and benefits) | Conception et élaboration du programme des RH des ERP, y compris du cadre stratégique et politique régissant : la classification, la dotation, les relations de travail ainsi que les conditions d’emploi (y compris la rémunération et les avantages sociaux). |
+| `4201` | Francophonie and Commonwealth | Francophonie et Commonwealth |
+| `4202` | Human Rights and Freedoms | Droits de la personne et des libertés |
+| `4203` | Baseline Threat Assessments | L’évaluation de base des menaces |
+| `4204` | Official Events | Événements officiel |
+| `4205` | Official Visits | Visites officielles |
+| `4206` | National Airport Courtesies Program | Programme national de services de courtoisie dans les aéroports |
+| `4207` | Management Services | Services des gestion |
+| `4208` | State Overflight | Survol d&#39;aéronef d&#39;état |
+| `4209` | Official Gift Bank | Banque officielle des cadeaux |
+| `4210` | Offshore Wind Predevelopment Program - Grants | Programme de pré-développement de l’énergie éolienne extracôtière - subventions |
+| `4211` | Analysis of Explosives Effects on structures and humans | Analyse des effets des explosions sur les structures et les personnes |
+| `4212` | Conduct and Culture Data Centre | Centre de données sur la conduite et la culture |
+| `4213` | Biofuels Production Incentive (BPI) | Incitatif à la production de biocarburants |
+| `4214` | Prosecution Services | Services de poursuite |
+| `4215` | Litigation Services | Services en matière de litiges |
+| `4216` | Global Public Health Intelligence Network (GPHIN) | Réseau mondial d&#39;information en santé publique (RMISP) |
+| `4217` | Occurence Reporting | Rapports d’événements |
+| `4218` | Safety Information and Public Access | Renseignements sur la sécurité et accès du public |
+| `4219` | Laboratory &amp; Engineering Analysis | Analyse de laboratoire et d’ingénierie |
+| `4220` | Safety Recommendations Status Review | Examen de l’état des recommandations en matière de sécurité |
+| `4221` | Marine Emergency Response and Exercises | Intervention d’urgence maritime et exercises |
+| `4222` | Transport Canada | Pre-Validated RPAS Declaration |
+| `4223` | Contributions in Support of the Resilient Communities through FireSmart Program | Contributions à l&#39;appui du Programme Communautés résilientes par Intelli-feu |
+| `4224` | Contributions in Support of Building and Mobilizing Foundational Wildland Fire Knowledge | Contributions à l&#39;appui d&#39;Établir et mobiliser les connaissances fondamentales sur la lutte aux feux de forêt |
+| `4225` | Grants for Supporting and Mobilizing Indigenous Fire Knowledge | Subventions à l&#39;appui d&#39;Établir et mobiliser les connaissances fondamentales sur la lutte aux feux de forêt |
+| `4226` | Contributions in support of a Centre of Excellence for Wildland Fire Innovation and Resilience | Contributions à l’appui d’un centre d’excellence pour l’innovation et la résilience en matière de feux de forêt |
+| `4227` | Contributions in support of WildFireSat Remote Sensing Capacity for Use in Fire Management | Contributions à l’appui du programme capacité de télédétection pour la gestion des feux dans le cadre de la mission GardeFeu |
+| `4228` | Contribution in Support of National Aerial Wildfire Capacity | Contribution pour la Capacité aérienne nationale pour combattre les feux de forêt |
+| `4229` | Simulator Evaluations | Évaluations de simulateurs |
 | `423` | Conduct Complaints | Plaintes pour inconduites |
+| `4230` | Mooring Services | Service d&#39;amarrage |
+| `4231` | Regulatory Services Platform (RSP) | Plateforme des services réglementaires (PSR) |
+| `4232` | Climate Change Funding Programs - Decarbonization Incentive Program (DIP) | Programme d&#39;incitation à la décarbonisation |
+| `4233` | Climate Change Funding Programs - Indigenous Leadership Fund (ILF) | Fonds de leadership autochtone |
+| `4234` | Climate Change Funding Programs - Future Electricity Fund (FEF) | Fonds pour l&#39;électricité de l&#39;avenir |
+| `4235` | Media Relations | Relations avec les médias |
+| `4236` | Freshwater Stewardship | Intendance de l&#39;eau douce |
 | `424` | Interference Complaints | Plaintes pour ingérence |
 | `425` | Direct Funding Payments | Paiements d&#39;aide financière directs |
 | `426` | Immigration Appeals | Appels en matière d&#39;immigration |
@@ -8108,9 +8190,9 @@ FR: Indique la page Web (en anglais) sur laquelle les résultats de rendement en
 
 ### Generation Metadata
 
-- Generated: 2026-11-15T04:56:08 (UTC)
+- Generated: 2026-11-22T05:13:23 (UTC)
 - Source: dictionaries/service.json
-- Commit: `d76dbc5`
+- Commit: `d12a798`
 - Tool Version: simple-1
 
 ### Validation

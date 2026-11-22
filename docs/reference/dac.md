@@ -2,9 +2,9 @@
 # Proactive Publication - Departmental Audit Committee / Publication proactive - Comités ministériels d’audit
 
 **Dataset Type:** `dac`  
-**Last Generated:** 2026-11-15T04:56:11 (UTC)  
+**Last Generated:** 2026-11-22T05:13:29 (UTC)  
 **Source:** dictionaries/dac.json  
-**Commit:** `d76dbc5`
+**Commit:** `d12a798`
 
 Access, upload and modify your Departmental Audit Committee members’ remuneration and expenses. / Accès, téléversement et modification de la rémunération et des dépenses des membres de votre Comité ministériel d’audit.
 
@@ -280,9 +280,9 @@ FR: Toute autre information pertinente (par exemple, une description des activit
 
 ### Generation Metadata
 
-- Generated: 2026-11-15T04:56:11 (UTC)
+- Generated: 2026-11-22T05:13:29 (UTC)
 - Source: dictionaries/dac.json
-- Commit: `d76dbc5`
+- Commit: `d12a798`
 - Tool Version: simple-1
 
 ### Validation
