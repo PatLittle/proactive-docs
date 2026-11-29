@@ -2,9 +2,9 @@
 # Service Inventory / Répertoire de services
 
 **Dataset Type:** `service`  
-**Last Generated:** 2026-11-22T05:13:23 (UTC)  
+**Last Generated:** 2026-11-29T05:44:27 (UTC)  
 **Source:** dictionaries/service.json  
-**Commit:** `d12a798`
+**Commit:** `22a44ad`
 
 Access, upload and modify the Service Inventory of external and internal enterprise services for your organization / Accèder, téléverser et modifier le catalogue des service internes intégrés et externes pour votre organisation
 
@@ -122,7 +122,7 @@ This field cannot contain commas.
  / Ce champ ne doit pas être vide.
 Ce champ ne peut pas contenir de virgules.
   
-**Choice Set:** service_id (2714 values)  
+**Choice Set:** service_id (2726 values)  
 
 
 **Description:**  
@@ -1898,7 +1898,19 @@ FR: Le numéro unique attribué à un service dans le répertoire afin de facili
 | `4234` | Climate Change Funding Programs - Future Electricity Fund (FEF) | Fonds pour l&#39;électricité de l&#39;avenir |
 | `4235` | Media Relations | Relations avec les médias |
 | `4236` | Freshwater Stewardship | Intendance de l&#39;eau douce |
+| `4237` | Highway Infrastructure Inspection and maintenance planning for all category 1-3 highways on Parks Canada land | Inspection des infrastructures routières et planification de l’entretien de toutes les routes de catégorie 1 à 3 situées sur les terres de Parcs Canada. |
+| `4238` | Roadway infrastructure inspection for all category 4-6 roadways that provide access to townsites, and visitor, private and operational facilities. | Inspection des infrastructures routières de toutes les routes de catégorie 4 à 6 donnant accès aux collectivités, aux installations destinées aux visiteurs, aux propriétés privées et aux installations opérationnelles |
+| `4239` | Sale of official PC Merchandise Online | Vente en ligne de produits officiels de Parcs Canada |
 | `424` | Interference Complaints | Plaintes pour ingérence |
+| `4240` | Issuance of Business Licenses | Délivrance de permis d’exploitation commerciale |
+| `4241` | Potable water treatment | le traitement de l’eau potable |
+| `4242` | Parks Canada Newsletter | Infolettre de Parcs Canada |
+| `4243` | Townsite Management - Field | Gestion des lotissements urbains - Field |
+| `4244` | Townsite Management - Lake Louise | Gestion des lotissements urbains - Lake Louise |
+| `4245` | Townsite Management - Waskesiu | Gestion des lotissements urbains - Waskesiu |
+| `4246` | Townsite Management - Waterton | Gestion des lotissements urbains - Waterton |
+| `4247` | Townsite Management - Wasagaming | Gestion des lotissements urbains - Wasagaming |
+| `4248` | Digital access to Parks Canada&#39;s Information | Accès numérique à l’information de Parcs Canada |
 | `425` | Direct Funding Payments | Paiements d&#39;aide financière directs |
 | `426` | Immigration Appeals | Appels en matière d&#39;immigration |
 | `427` | Admissibility Hearings | Enquêtes |
@@ -3225,8 +3237,8 @@ Les planificateurs ministériels du ministère ou de l'organisme responsables de
 | `BGW10` | Operations Management | Gestion des opérations |
 | `BGW11` | Protected Areas Establishment | Établissement des aires protégées |
 | `BGW12` | Public Understanding and Appreciation | Compréhension et appréciation du public |
-| `BGW13` | Visitor Experience and Services (National, Marine, and Urban Parks) | Services et expériences aux visiteurs (Parcs nationaux, marins et urbains) |
-| `BGW14` | Visitor Experience and Services (National Historic Sites and Canals) | Services et expériences aux visiteurs (Lieux historiques nationaux et canaux) |
+| `BGW13` | Visitor Experience and Services (National Historic Sites and Canals) | Services et expériences aux visiteurs (Lieux historiques nationaux et canaux) |
+| `BGW14` | Visitor Experience and Services (National, Marine, and Urban Parks) | Services et expériences aux visiteurs (Parcs nationaux, marins et urbains) |
 | `BGX01` | Legislative Audit | Audit législatif |
 | `BGY00` | Shared water resources management | Gestion des ressources communes en eau |
 | `BGZ00` | Great Lakes water quality management | Gestion de la qualité de l&#39;eau des Grands Lacs |
@@ -5121,7 +5133,7 @@ This field cannot contain commas.
  / Ce champ ne doit pas être vide.
 Ce champ ne peut pas contenir de virgules.
   
-**Choice Set:** service_id (2714 values)  
+**Choice Set:** service_id (2726 values)  
 
 
 **Description:**  
@@ -6897,7 +6909,19 @@ FR: Le numéro unique attribué à un service dans le répertoire afin de facili
 | `4234` | Climate Change Funding Programs - Future Electricity Fund (FEF) | Fonds pour l&#39;électricité de l&#39;avenir |
 | `4235` | Media Relations | Relations avec les médias |
 | `4236` | Freshwater Stewardship | Intendance de l&#39;eau douce |
+| `4237` | Highway Infrastructure Inspection and maintenance planning for all category 1-3 highways on Parks Canada land | Inspection des infrastructures routières et planification de l’entretien de toutes les routes de catégorie 1 à 3 situées sur les terres de Parcs Canada. |
+| `4238` | Roadway infrastructure inspection for all category 4-6 roadways that provide access to townsites, and visitor, private and operational facilities. | Inspection des infrastructures routières de toutes les routes de catégorie 4 à 6 donnant accès aux collectivités, aux installations destinées aux visiteurs, aux propriétés privées et aux installations opérationnelles |
+| `4239` | Sale of official PC Merchandise Online | Vente en ligne de produits officiels de Parcs Canada |
 | `424` | Interference Complaints | Plaintes pour ingérence |
+| `4240` | Issuance of Business Licenses | Délivrance de permis d’exploitation commerciale |
+| `4241` | Potable water treatment | le traitement de l’eau potable |
+| `4242` | Parks Canada Newsletter | Infolettre de Parcs Canada |
+| `4243` | Townsite Management - Field | Gestion des lotissements urbains - Field |
+| `4244` | Townsite Management - Lake Louise | Gestion des lotissements urbains - Lake Louise |
+| `4245` | Townsite Management - Waskesiu | Gestion des lotissements urbains - Waskesiu |
+| `4246` | Townsite Management - Waterton | Gestion des lotissements urbains - Waterton |
+| `4247` | Townsite Management - Wasagaming | Gestion des lotissements urbains - Wasagaming |
+| `4248` | Digital access to Parks Canada&#39;s Information | Accès numérique à l’information de Parcs Canada |
 | `425` | Direct Funding Payments | Paiements d&#39;aide financière directs |
 | `426` | Immigration Appeals | Appels en matière d&#39;immigration |
 | `427` | Admissibility Hearings | Enquêtes |
@@ -8190,9 +8214,9 @@ FR: Indique la page Web (en anglais) sur laquelle les résultats de rendement en
 
 ### Generation Metadata
 
-- Generated: 2026-11-22T05:13:23 (UTC)
+- Generated: 2026-11-29T05:44:27 (UTC)
 - Source: dictionaries/service.json
-- Commit: `d12a798`
+- Commit: `22a44ad`
 - Tool Version: simple-1
 
 ### Validation

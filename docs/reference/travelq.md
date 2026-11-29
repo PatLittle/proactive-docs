@@ -2,9 +2,9 @@
 # Proactive Publication - Travel Expenses / Publication proactive - Dépenses de voyage
 
 **Dataset Type:** `travelq`  
-**Last Generated:** 2026-11-22T05:13:20 (UTC)  
+**Last Generated:** 2026-11-29T05:44:24 (UTC)  
 **Source:** dictionaries/travelq.json  
-**Commit:** `d12a798`
+**Commit:** `22a44ad`
 
 Access, upload and modify the monthly travel expense reports for your organization / Accès, téléversement et modification des rapports mensuels sur les frais de déplacement pour votre organisation
 
@@ -497,9 +497,9 @@ FR: Cet onglet/champ du modèle n’est rempli que s'il n'y a pas de frais de vo
 
 ### Generation Metadata
 
-- Generated: 2026-11-22T05:13:20 (UTC)
+- Generated: 2026-11-29T05:44:24 (UTC)
 - Source: dictionaries/travelq.json
-- Commit: `d12a798`
+- Commit: `22a44ad`
 - Tool Version: simple-1
 
 ### Validation

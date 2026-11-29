@@ -2,9 +2,9 @@
 # 6th National Action Plan on Open Government Tracker / Outil de suivi pour le 6ᵉ Plan d'action national pour un gouvernement ouvert
 
 **Dataset Type:** `nap6`  
-**Last Generated:** 2026-11-22T05:13:28 (UTC)  
+**Last Generated:** 2026-11-29T05:44:31 (UTC)  
 **Source:** dictionaries/nap6.json  
-**Commit:** `d12a798`
+**Commit:** `22a44ad`
 
 Access, upload and modify the National Action Plan on Open Government Tracker for your organization / Accès, téléversement et Modifier le outil de suivi pour le Plan d'action national pour un gouvernement ouvert pour votre organisation
 
@@ -346,9 +346,9 @@ FR: Décrivez les défis rencontrés en français
 
 ### Generation Metadata
 
-- Generated: 2026-11-22T05:13:28 (UTC)
+- Generated: 2026-11-29T05:44:31 (UTC)
 - Source: dictionaries/nap6.json
-- Commit: `d12a798`
+- Commit: `22a44ad`
 - Tool Version: simple-1
 
 ### Validation
