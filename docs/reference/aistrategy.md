@@ -2,9 +2,9 @@
 # AI Strategy Implementation Tracker / Outil de suivi de la mise en œuvre de la stratégie en matière d'IA
 
 **Dataset Type:** `aistrategy`  
-**Last Generated:** 2026-11-29T05:44:35 (UTC)  
+**Last Generated:** 2026-12-06T05:55:49 (UTC)  
 **Source:** dictionaries/aistrategy.json  
-**Commit:** `22a44ad`
+**Commit:** `7fd6fe5`
 
 Access, upload and modify the AI Strategy Implementation Tracker for your organization / Accédez, téléchargez et modifiez l'outil de la mise en œuvre de la stratégie en matière d'IA pour votre organisation
 
@@ -453,9 +453,9 @@ FR: Décrit les progrès réalisés
 
 ### Generation Metadata
 
-- Generated: 2026-11-29T05:44:35 (UTC)
+- Generated: 2026-12-06T05:55:49 (UTC)
 - Source: dictionaries/aistrategy.json
-- Commit: `22a44ad`
+- Commit: `7fd6fe5`
 - Tool Version: simple-1
 
 ### Validation

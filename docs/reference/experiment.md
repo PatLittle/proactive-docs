@@ -2,9 +2,9 @@
 # Experimentation Inventory / Répertoire d'expérimentation
 
 **Dataset Type:** `experiment`  
-**Last Generated:** 2026-11-29T05:44:34 (UTC)  
+**Last Generated:** 2026-12-06T05:55:49 (UTC)  
 **Source:** dictionaries/experiment.json  
-**Commit:** `22a44ad`
+**Commit:** `7fd6fe5`
 
 Access, upload and modify the Experimentation Inventory for your organization / Accès, téléversement et modifier le répertoire d'expérimentation pour votre organisation
 
@@ -430,9 +430,9 @@ FR: Ce champ incluera un lien URL fournissant des information additionnelles (p.
 
 ### Generation Metadata
 
-- Generated: 2026-11-29T05:44:34 (UTC)
+- Generated: 2026-12-06T05:55:49 (UTC)
 - Source: dictionaries/experiment.json
-- Commit: `22a44ad`
+- Commit: `7fd6fe5`
 - Tool Version: simple-1
 
 ### Validation
