@@ -2,9 +2,9 @@
 # Proactive Publication - Annual Travel, Hospitality and Conferences / Publication proactive - Dépenses annuelles de voyages, d’accueil, de conférences et d’événements
 
 **Dataset Type:** `travela`  
-**Last Generated:** 2026-12-06T05:55:42 (UTC)  
+**Last Generated:** 2026-12-13T11:47:56 (UTC)  
 **Source:** dictionaries/travela.json  
-**Commit:** `7fd6fe5`
+**Commit:** `a912f50`
 
 This dataset includes all of the annual reports on travel expenses incurred within your organization. / Ce jeu de données comprend tous les rapports annuels sur les dépenses de voyage ayant été encourues au sein de votre organisation.
 
@@ -25,7 +25,8 @@ This dataset includes all of the annual reports on travel expenses incurred with
 
 | Field ID | Label (EN / FR) | Type | Required | Max Chars | Choices | Description (EN) |
 |----------|-----------------|------|----------|-----------|---------|------------------|
-| `year` | Fiscal Year Ending / Dépenses pour l’exercice financier se terminant | `year` | Yes |  |  | This fields shows the current fiscal reporting period’s ending (March 31, YYYY). |
+| `year` | Fiscal Year Ending / Dépenses pour l’exercice financier se terminant | `year` | Yes |  |  | This fields shows the current fiscal reporting period’s ending (March 31, YYYY).
+ |
 | `mandate_description_en` | Description of departmental mandate (English) / Description du mandat du ministère (anglais) | `text` | Yes |  |  | Provide a brief explanation, in English, of the department’s mandate, major pro… |
 | `mandate_description_fr` | Description of departmental mandate (French) / Description du mandat du ministère (français) | `text` | Yes |  |  | Provide a brief explanation, in French, of the department’s mandate, major prog… |
 | `operational_activities_kdollars` | Travel ≥2018 – Operational activities ($ thousands) / Voyage ≥2018 – activités opérationnelles (Milliers de dollars) | `numeric` | No |  |  | This field shows annual expenditures for travel of public servants and non-publ… |
@@ -60,8 +61,10 @@ This dataset includes all of the annual reports on travel expenses incurred with
 
 
 **Description:**  
-EN: This fields shows the current fiscal reporting period’s ending (March 31, YYYY).  
+EN: This fields shows the current fiscal reporting period’s ending (March 31, YYYY).
+  
 FR: Ce champ montre l’année de clôture de l’exercice financier en cours (31 mars AAAA).
+
 
 
 ---
@@ -74,8 +77,10 @@ FR: Ce champ montre l’année de clôture de l’exercice financier en cours (3
 
 
 **Description:**  
-EN: Provide a brief explanation, in English, of the department’s mandate, major programs and linkages with core laws or regulations to help readers understand the travel, hospitality and conference expenditures incurred by the department and how they support the department’s mandate, including significant structural or program changes.  
+EN: Provide a brief explanation, in English, of the department’s mandate, major programs and linkages with core laws or regulations to help readers understand the travel, hospitality and conference expenditures incurred by the department and how they support the department’s mandate, including significant structural or program changes.
+  
 FR: Décrivez brièvement, en anglais, le mandat du ministère, ses principaux programmes et les liens avec les lois ou les règlements fondamentaux afin d’aider les lecteurs à comprendre les dépenses de voyages, d’accueil et de conférences engagées par le ministère, et en quoi ces dépenses soutiennent le mandat du ministère
+
 
 
 ---
@@ -88,8 +93,10 @@ FR: Décrivez brièvement, en anglais, le mandat du ministère, ses principaux p
 
 
 **Description:**  
-EN: Provide a brief explanation, in French, of the department’s mandate, major programs and linkages with core laws or regulations to help readers understand the travel, hospitality and conference expenditures incurred by the department and how they support the department’s mandate, including significant structural or program changes.  
+EN: Provide a brief explanation, in French, of the department’s mandate, major programs and linkages with core laws or regulations to help readers understand the travel, hospitality and conference expenditures incurred by the department and how they support the department’s mandate, including significant structural or program changes.
+  
 FR: Décrivez brièvement, en français, le mandat du ministère, ses principaux programmes et les liens avec les lois ou les règlements fondamentaux afin d’aider les lecteurs à comprendre les dépenses de voyages, d’accueil et de conférences engagées par le ministère, et en quoi ces dépenses soutiennent le mandat du ministère
+
 
 
 ---
@@ -101,8 +108,10 @@ FR: Décrivez brièvement, en français, le mandat du ministère, ses principaux
 
 
 **Description:**  
-EN: This field shows annual expenditures for travel of public servants and non-public servants for the expenditure category – Operational activities for the current reporting fiscal year (Year Ending March 31, YYYY) in thousands of dollars  
+EN: This field shows annual expenditures for travel of public servants and non-public servants for the expenditure category – Operational activities for the current reporting fiscal year (Year Ending March 31, YYYY) in thousands of dollars
+  
 FR: Ce champ montre les dépenses annuelles de voyage de fonctionnaires et non-fonctionnaires pour la catégorie de dépenses activités opérationnelles pour l’exercice financier en cours (année se terminant le 31 mars AAAA), en milliers de dollars
+
 
 
 ---
@@ -114,8 +123,10 @@ FR: Ce champ montre les dépenses annuelles de voyage de fonctionnaires et non-f
 
 
 **Description:**  
-EN: This field shows annual expenditures for travel of public servants and non-public servants for the expenditure category – key stakeholders for the current reporting fiscal year (Year Ending March 31, YYYY) in thousands of dollars  
-FR: Ce champ montre les dépenses annuelles de voyage de -fonctionnaires et non-fonctionnaires pour la catégorie de dépenses principaux intervenants,  pour l’exercice financier en cours (année se terminant le 31 mars AAAA), en milliers de dollars
+EN: This field shows annual expenditures for travel of public servants and non-public servants for the expenditure category – key stakeholders for the current reporting fiscal year (Year Ending March 31, YYYY) in thousands of dollars
+  
+FR: Ce champ montre les dépenses annuelles de voyage de -fonctionnaires et non-fonctionnaires pour la catégorie de dépenses principaux intervenants, pour l’exercice financier en cours (année se terminant le 31 mars AAAA), en milliers de dollars
+
 
 
 ---
@@ -127,8 +138,10 @@ FR: Ce champ montre les dépenses annuelles de voyage de -fonctionnaires et non-
 
 
 **Description:**  
-EN: This field shows annual expenditures for travel of public servants and non-public servants for the expenditure category – Training for the current reporting fiscal year (Year Ending March 31, YYYY) in thousands of dollars  
+EN: This field shows annual expenditures for travel of public servants and non-public servants for the expenditure category – Training for the current reporting fiscal year (Year Ending March 31, YYYY) in thousands of dollars
+  
 FR: Ce champ montre les dépenses annuelles de voyage de fonctionnaires et non-fonctionnaires pour la catégorie de dépenses formation, pour l’exercice financier en cours (année se terminant le 31 mars AAAA), en milliers de dollars
+
 
 
 ---
@@ -140,8 +153,10 @@ FR: Ce champ montre les dépenses annuelles de voyage de fonctionnaires et non-f
 
 
 **Description:**  
-EN: This field shows annual expenditures for travel of public servants and non-public servants for the expenditure category – Other for the current reporting fiscal year (Year Ending March 31, YYYY) in thousands of dollars  
+EN: This field shows annual expenditures for travel of public servants and non-public servants for the expenditure category – Other for the current reporting fiscal year (Year Ending March 31, YYYY) in thousands of dollars
+  
 FR: Ce champ montre les dépenses annuelles de voyage de fonctionnaires et non-fonctionnaires pour la catégorie de dépenses autre, pour l’exercice financier en cours (année se terminant le 31 mars AAAA), en milliers de dollars
+
 
 
 ---
@@ -153,8 +168,10 @@ FR: Ce champ montre les dépenses annuelles de voyage de fonctionnaires et non-f
 
 
 **Description:**  
-EN: This field shows annual expenditures for travel of public servants and non-public servants for the expenditure category – Internal governance for the current reporting fiscal year (Year Ending March 31, YYYY) in thousands of dollars  
+EN: This field shows annual expenditures for travel of public servants and non-public servants for the expenditure category – Internal governance for the current reporting fiscal year (Year Ending March 31, YYYY) in thousands of dollars
+  
 FR: Ce champ montre les dépenses annuelles de voyage de fonctionnaires et non-fonctionnaires pour la catégorie de dépenses gouvernance interne, pour l’exercice financier en cours (année se terminant le 31 mars AAAA), en milliers de dollars
+
 
 
 ---
@@ -166,8 +183,10 @@ FR: Ce champ montre les dépenses annuelles de voyage de fonctionnaires et non-f
 
 
 **Description:**  
-EN: This field shows annual expenditures for travel of non-public servants for the current reporting fiscal year (Year Ending March 31, YYYY) in thousands of dollars  
+EN: This field shows annual expenditures for travel of non-public servants for the current reporting fiscal year (Year Ending March 31, YYYY) in thousands of dollars
+  
 FR: Ce champ montre les dépenses annuelles de voyage de non-fonctionnaires pour l’exercice financier en cours (année se terminant le 31 mars AAAA), en milliers de dollars
+
 
 
 ---
@@ -179,8 +198,10 @@ FR: Ce champ montre les dépenses annuelles de voyage de non-fonctionnaires pour
 
 
 **Description:**  
-EN: This field shows annual expenditures for travel of public servants for the current reporting fiscal year (Year Ending March 31, YYYY) in thousands of dollars  
+EN: This field shows annual expenditures for travel of public servants for the current reporting fiscal year (Year Ending March 31, YYYY) in thousands of dollars
+  
 FR: Ce champ montre les dépenses annuelles de voyage de fonctionnaires pour l’exercice financier en cours (année se terminant le 31 mars AAAA), en milliers de dollars
+
 
 
 ---
@@ -192,8 +213,10 @@ FR: Ce champ montre les dépenses annuelles de voyage de fonctionnaires pour l�
 
 
 **Description:**  
-EN: This field shows annual expenditures for hospitality for the previous reporting fiscal year (Year Ending March 31, YYYY-1) in thousands of dollars  
+EN: This field shows annual expenditures for hospitality for the previous reporting fiscal year (Year Ending March 31, YYYY-1) in thousands of dollars
+  
 FR: Ce champ montre les dépenses annuelles d’accueil pour l’exercice financier précédent (année se terminant le 31 mars AAAA-1), en milliers de dollars
+
 
 
 ---
@@ -205,8 +228,10 @@ FR: Ce champ montre les dépenses annuelles d’accueil pour l’exercice financ
 
 
 **Description:**  
-EN: This field shows annual expenditures for conference fees for the current reporting fiscal year (Year Ending March 31, YYYY) in thousands of dollars  
+EN: This field shows annual expenditures for conference fees for the current reporting fiscal year (Year Ending March 31, YYYY) in thousands of dollars
+  
 FR: Ce champ montre les dépenses annuelles de conférences pour l’exercice financier en cours (année se terminant le 31 mars AAAA), en milliers de dollars
+
 
 
 ---
@@ -218,8 +243,10 @@ FR: Ce champ montre les dépenses annuelles de conférences pour l’exercice fi
 
 
 **Description:**  
-EN: This field shows annual expenditures for international travel by Minister and Minister’s staff for the current reporting year (Year Ending March 31, YYYY) in thousands of dollars  
+EN: This field shows annual expenditures for international travel by Minister and Minister’s staff for the current reporting year (Year Ending March 31, YYYY) in thousands of dollars
+  
 FR: Ce champ montre les dépenses annuelles de voyage à l’étranger du ministre et de son personnel pour l’exercice financier en cours (année se terminant le 31 mars AAAA), en milliers de dollars
+
 
 
 ---
@@ -231,8 +258,10 @@ FR: Ce champ montre les dépenses annuelles de voyage à l’étranger du minist
 
 
 **Description:**  
-EN: Provide a brief explanation, in English, of the significant reason(s) for the increase/decrease in annual expenditures for travel of public servants and non-public servants.  
+EN: Provide a brief explanation, in English, of the significant reason(s) for the increase/decrease in annual expenditures for travel of public servants and non-public servants.
+  
 FR: Expliquez brièvement, en anglais, la ou les raisons significatives de l’augmentation ou de la diminution des dépenses annuelles de voyage pour les fonctionnaires et non-fonctionnaires.
+
 
 
 ---
@@ -244,8 +273,10 @@ FR: Expliquez brièvement, en anglais, la ou les raisons significatives de l’a
 
 
 **Description:**  
-EN: Provide a brief explanation, in French, of the significant reason(s) for the increase/decrease in annual expenditures for travel of public servants and non-public servants.  
+EN: Provide a brief explanation, in French, of the significant reason(s) for the increase/decrease in annual expenditures for travel of public servants and non-public servants.
+  
 FR: Expliquez brièvement, en français, la ou les raisons significatives de l’augmentation ou de la diminution des dépenses annuelles de voyage pour les fonctionnaires et non-fonctionnaires.
+
 
 
 ---
@@ -257,8 +288,10 @@ FR: Expliquez brièvement, en français, la ou les raisons significatives de l�
 
 
 **Description:**  
-EN: Provide a brief explanation, in English, of the significant reason(s) for the increase/decrease in annual expenditures for hospitality.  
+EN: Provide a brief explanation, in English, of the significant reason(s) for the increase/decrease in annual expenditures for hospitality.
+  
 FR: Expliquez brièvement, en anglais, la ou les raisons significatives de l’augmentation ou de la diminution des dépenses annuelles d’accueil.
+
 
 
 ---
@@ -270,8 +303,10 @@ FR: Expliquez brièvement, en anglais, la ou les raisons significatives de l’a
 
 
 **Description:**  
-EN: Provide a brief explanation, in French, of the significant reason(s) for the increase/decrease in annual expenditures for hospitality.  
+EN: Provide a brief explanation, in French, of the significant reason(s) for the increase/decrease in annual expenditures for hospitality.
+  
 FR: Expliquez brièvement, en français, la ou les raisons significatives de l’augmentation ou de la diminution des dépenses annuelles d’accueil.
+
 
 
 ---
@@ -283,8 +318,10 @@ FR: Expliquez brièvement, en français, la ou les raisons significatives de l�
 
 
 **Description:**  
-EN: Provide a brief explanation, in English, of the significant reason(s) for the increase/decrease in annual expenditures for conference fees.  
+EN: Provide a brief explanation, in English, of the significant reason(s) for the increase/decrease in annual expenditures for conference fees.
+  
 FR: Expliquez brièvement, en anglais, la ou les raisons significatives de l’augmentation ou de la diminution des dépenses annuelles de conférences.
+
 
 
 ---
@@ -296,8 +333,10 @@ FR: Expliquez brièvement, en anglais, la ou les raisons significatives de l’a
 
 
 **Description:**  
-EN: Provide a brief explanation, in French, of the significant reason(s) for the increase/decrease in annual expenditures for conference fees.  
+EN: Provide a brief explanation, in French, of the significant reason(s) for the increase/decrease in annual expenditures for conference fees.
+  
 FR: Expliquez brièvement, en français, la ou les raisons significatives de l’augmentation ou de la diminution des dépenses annuelles de conférences
+
 
 
 ---
@@ -309,8 +348,10 @@ FR: Expliquez brièvement, en français, la ou les raisons significatives de l�
 
 
 **Description:**  
-EN: Provide a brief explanation, in English, of the significant reason(s) for the increase/decrease in annual expenditures for international travel by the minister and minister's staff.  
+EN: Provide a brief explanation, in English, of the significant reason(s) for the increase/decrease in annual expenditures for international travel by the minister and minister's staff.
+  
 FR: Expliquez brièvement, en anglais, la ou les raisons significatives de l’augmentation ou de la diminution des dépenses annuelles de voyage à l’étranger pour le ministre et son personnel.
+
 
 
 ---
@@ -322,8 +363,10 @@ FR: Expliquez brièvement, en anglais, la ou les raisons significatives de l’a
 
 
 **Description:**  
-EN: Provide a brief explanation, in French, of the significant reason(s) for the increase/decrease in annual expenditures for international travel by the minister and minister's staff.  
+EN: Provide a brief explanation, in French, of the significant reason(s) for the increase/decrease in annual expenditures for international travel by the minister and minister's staff.
+  
 FR: Expliquez brièvement, en français, la ou les raisons significatives de l’augmentation ou de la diminution des dépenses annuelles de voyage à l’étranger pour le ministre et son personnel.
+
 
 
 ---
@@ -340,9 +383,9 @@ FR: Expliquez brièvement, en français, la ou les raisons significatives de l�
 
 ### Generation Metadata
 
-- Generated: 2026-12-06T05:55:42 (UTC)
+- Generated: 2026-12-13T11:47:56 (UTC)
 - Source: dictionaries/travela.json
-- Commit: `7fd6fe5`
+- Commit: `a912f50`
 - Tool Version: simple-1
 
 ### Validation

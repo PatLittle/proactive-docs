@@ -2,9 +2,9 @@
 # Proactive Publication - Question Period Notes / Publication proactive - Notes pour la période des questions
 
 **Dataset Type:** `qpnotes`  
-**Last Generated:** 2026-12-06T05:55:41 (UTC)  
+**Last Generated:** 2026-12-13T11:47:53 (UTC)  
 **Source:** dictionaries/qpnotes.json  
-**Commit:** `7fd6fe5`
+**Commit:** `a912f50`
 
 Access, upload and modify Question Period notes for your organization / Accès, téléversement et modifications des notes de la période de questions pour votre organisation
 
@@ -38,8 +38,10 @@ Access, upload and modify Question Period notes for your organization / Accès, 
 | `response_fr` | Suggested Response (French) / Réponse suggérée (français) | `text` | Yes |  |  | This field will display the Suggested Response section of the Question Period N… |
 | `background_en` | Background (English) / Contexte (anglais) | `text` | Yes |  |  | This field should display the background section of the Question Period note, I… |
 | `background_fr` | Background (French) / Contexte (français) | `text` | Yes |  |  | This field should display the background section of the Question Period note, I… |
-| `additional_information_en` | Additional Information (English) / Renseignements supplémentaires (anglais) | `text` | No |  |  | This field will display any additional information, as deemed necessary, in English. |
-| `additional_information_fr` | Additional Information (French) / Renseignements supplémentaires (français) | `text` | No |  |  | This field will display any additional information, as deemed necessary, in French. |
+| `additional_information_en` | Additional Information (English) / Renseignements supplémentaires (anglais) | `text` | No |  |  | This field will display any additional information, as deemed necessary, in English.
+ |
+| `additional_information_fr` | Additional Information (French) / Renseignements supplémentaires (français) | `text` | No |  |  | This field will display any additional information, as deemed necessary, in French.
+ |
 
 
 **Legend:** *Required* = must appear in uploads; *Choices* = enumerated allowed values (shows choice set name when multiple sets exist).
@@ -55,8 +57,10 @@ Access, upload and modify Question Period notes for your organization / Accès, 
 
 
 **Description:**  
-EN: This field is populated by the user with the reference number of the Question Period Note. This number is a mandatory system requirement when publishing a template.  
+EN: This field is populated by the user with the reference number of the Question Period Note. This number is a mandatory system requirement when publishing a template.
+  
 FR: Ce champ est rempli par l’utilisateur avec le numéro de référence de la note pour la période de questions. Le numéro est une exigence de système obligatoire pour la publication d’un modèle.
+
 
 
 ---
@@ -69,8 +73,10 @@ FR: Ce champ est rempli par l’utilisateur avec le numéro de référence de la
 
 
 **Description:**  
-EN: This field is populated by the user with the official title of the Question Period Note, in English.  
+EN: This field is populated by the user with the official title of the Question Period Note, in English.
+  
 FR: L’utilisateur indique le titre officiel en anglais de la note pour la période de questions dans ce champ.
+
 
 
 ---
@@ -83,8 +89,10 @@ FR: L’utilisateur indique le titre officiel en anglais de la note pour la pér
 
 
 **Description:**  
-EN: This field is populated by the user with the official title of the Question Period Note, in French.  
+EN: This field is populated by the user with the official title of the Question Period Note, in French.
+  
 FR: L’utilisateur indique le titre officiel en français de la note pour la période de questions dans ce champ.
+
 
 
 ---
@@ -98,8 +106,10 @@ FR: L’utilisateur indique le titre officiel en français de la note pour la p�
 
 
 **Description:**  
-EN: This field will display the title of the Minister for whom the Question Period Note was created.  
+EN: This field will display the title of the Minister for whom the Question Period Note was created.
+  
 FR: Ce champ affichera le titre du ministre pour qui la note pour la période de questions a été créée.
+
 
 
 ##### Allowed Values (minister)
@@ -234,8 +244,10 @@ FR: Ce champ affichera le titre du ministre pour qui la note pour la période de
 
 
 **Description:**  
-EN: This section will display the issue or question the Minister is responding to, in English.  
+EN: This section will display the issue or question the Minister is responding to, in English.
+  
 FR: Cette section affichera en anglais la question ou l’enjeu auquel répond le ministère.
+
 
 
 ---
@@ -248,8 +260,10 @@ FR: Cette section affichera en anglais la question ou l’enjeu auquel répond l
 
 
 **Description:**  
-EN: This section will display the issue or question the Minister is responding to, in French.  
+EN: This section will display the issue or question the Minister is responding to, in French.
+  
 FR: Cette section affichera en français la question ou l’enjeu auquel répond le ministère.
+
 
 
 ---
@@ -262,8 +276,10 @@ FR: Cette section affichera en français la question ou l’enjeu auquel répond
 
 
 **Description:**  
-EN: This field will display the date on which the Question Period Note was provided to the Minister's Office.  
+EN: This field will display the date on which the Question Period Note was provided to the Minister's Office.
+  
 FR: Ce champ affichera la date à laquelle la note pour la période de questions a été fournie au ministre aux fins d’utilisation au cours d’une période de questions.
+
 
 
 ---
@@ -276,8 +292,10 @@ FR: Ce champ affichera la date à laquelle la note pour la période de questions
 
 
 **Description:**  
-EN: This field will display the Suggested Response section of the Question Period Note, in English.  
+EN: This field will display the Suggested Response section of the Question Period Note, in English.
+  
 FR: Ce champ affichera la section de la réponse suggérée de la note pour la période de questions en anglais.
+
 
 
 ---
@@ -290,8 +308,10 @@ FR: Ce champ affichera la section de la réponse suggérée de la note pour la p
 
 
 **Description:**  
-EN: This field will display the Suggested Response section of the Question Period Note, in French.  
+EN: This field will display the Suggested Response section of the Question Period Note, in French.
+  
 FR: Ce champ affichera la section de la réponse suggérée de la note pour la période de questions en français.
+
 
 
 ---
@@ -304,8 +324,10 @@ FR: Ce champ affichera la section de la réponse suggérée de la note pour la p
 
 
 **Description:**  
-EN: This field should display the background section of the Question Period note, In English.  
+EN: This field should display the background section of the Question Period note, In English.
+  
 FR: Ce champ devrait afficher en anglais la section du contexte de la note pour la période de questions.
+
 
 
 ---
@@ -318,8 +340,10 @@ FR: Ce champ devrait afficher en anglais la section du contexte de la note pour 
 
 
 **Description:**  
-EN: This field should display the background section of the Question Period note, In French.  
+EN: This field should display the background section of the Question Period note, In French.
+  
 FR: Ce champ devrait afficher en français la section du contexte de la note pour la période de questions.
+
 
 
 ---
@@ -332,8 +356,10 @@ FR: Ce champ devrait afficher en français la section du contexte de la note pou
 
 
 **Description:**  
-EN: This field will display any additional information, as deemed necessary, in English.  
+EN: This field will display any additional information, as deemed necessary, in English.
+  
 FR: Ce champ affichera tout renseignement supplémentaire, en anglais, selon les besoins.
+
 
 
 ---
@@ -346,8 +372,10 @@ FR: Ce champ affichera tout renseignement supplémentaire, en anglais, selon les
 
 
 **Description:**  
-EN: This field will display any additional information, as deemed necessary, in French.  
+EN: This field will display any additional information, as deemed necessary, in French.
+  
 FR: Ce champ affichera tout renseignement supplémentaire, en français, selon les besoins.
+
 
 
 ---
@@ -377,8 +405,10 @@ FR: Ce champ affichera tout renseignement supplémentaire, en français, selon l
 
 
 **Description:**  
-EN: This tab / field in the template is only populated if there are no question period notes for the reporting period. This field should be populated with the year of the reporting period.  
+EN: This tab / field in the template is only populated if there are no question period notes for the reporting period. This field should be populated with the year of the reporting period.
+  
 FR: Cet onglet/champ du modèle n’est rempli que s'il n'y a pas de notes pour la période de questions pour la période d’établissement de rapports. Ce champ doit être rempli avec l’année de la période d’établissement de rapports.
+
 
 
 ---
@@ -392,8 +422,10 @@ FR: Cet onglet/champ du modèle n’est rempli que s'il n'y a pas de notes pour 
 
 
 **Description:**  
-EN: This tab / field in the template is only populated if there are no briefing notes for the reporting period. This field should be populated with the reporting period.  
+EN: This tab / field in the template is only populated if there are no briefing notes for the reporting period. This field should be populated with the reporting period.
+  
 FR: Cet onglet/champ du modèle n’est rempli que s'il n'y a pas de note pour la période de questions pour la période d’établissement de rapports. Ce champ doit être rempli avec la période d’établissement de rapports.
+
 
 
 ##### Allowed Values (reporting_period)
@@ -420,9 +452,9 @@ FR: Cet onglet/champ du modèle n’est rempli que s'il n'y a pas de note pour l
 
 ### Generation Metadata
 
-- Generated: 2026-12-06T05:55:41 (UTC)
+- Generated: 2026-12-13T11:47:53 (UTC)
 - Source: dictionaries/qpnotes.json
-- Commit: `7fd6fe5`
+- Commit: `a912f50`
 - Tool Version: simple-1
 
 ### Validation

@@ -2,9 +2,9 @@
 # Proactive Publication - Travel Expenses / Publication proactive - Dépenses de voyage
 
 **Dataset Type:** `travelq`  
-**Last Generated:** 2026-12-06T05:55:41 (UTC)  
+**Last Generated:** 2026-12-13T11:47:55 (UTC)  
 **Source:** dictionaries/travelq.json  
-**Commit:** `7fd6fe5`
+**Commit:** `a912f50`
 
 Access, upload and modify the monthly travel expense reports for your organization / Accès, téléversement et modification des rapports mensuels sur les frais de déplacement pour votre organisation
 
@@ -28,28 +28,45 @@ Access, upload and modify the monthly travel expense reports for your organizati
 | Field ID | Label (EN / FR) | Type | Required | Max Chars | Choices | Description (EN) |
 |----------|-----------------|------|----------|-----------|---------|------------------|
 | `ref_number` | Reference Number / Numéro de référence | `text` | Yes |  |  | This field is populated by the organization. It is a unique reference number gi… |
-| `disclosure_group` | Disclosure Group / Groupe de divulgation | `text` | No |  | disclosure_group | This field will display the group to which the individual belongs. |
-| `title_en` | Title (English) / Titre (anglais) | `text` | Yes |  |  | This field will display the position title of the person who travelled, in English |
-| `title_fr` | Title (French) / Titre (français) | `text` | Yes |  |  | This field will display the position title of the person who travelled, in French. |
-| `name` | Name / Nom | `text` | Yes |  |  | This field will display the name of the  person who travelled |
+| `disclosure_group` | Disclosure Group / Groupe de divulgation | `text` | No |  | disclosure_group | This field will display the group to which the individual belongs.
+ |
+| `title_en` | Title (English) / Titre (anglais) | `text` | Yes |  |  | This field will display the position title of the person who travelled, in English
+ |
+| `title_fr` | Title (French) / Titre (français) | `text` | Yes |  |  | This field will display the position title of the person who travelled, in French.
+ |
+| `name` | Name / Nom | `text` | Yes |  |  | This field will display the name of the  person who travelled
+ |
 | `purpose_en` | Purpose of Travel (English) / But du déplacement (anglais) | `text` | Yes |  |  | A short description, in English, of the reason for the trip. The description sh… |
 | `purpose_fr` | Purpose of Travel (French) / But du déplacement (français) | `text` | Yes |  |  | A short description, in French, of the reason for the trip. The description sho… |
-| `start_date` | Travel Start Date / Date de début du voyage | `date` | Yes |  |  | To cover the date the travel started |
-| `end_date` | Travel End Date / Date de fin du voyage | `date` | Yes |  |  | To cover the date the travel ended (can be the same as travel start date) |
-| `destination_en` | Place visited (English) / Endroits visités (anglais) | `text` | Yes |  |  | To include name of the first place visited during the trip in question, in English. |
-| `destination_fr` | Place visited (French) / Endroits visités (français) | `text` | Yes |  |  | To include name of the first place visited during the trip in question, in French. |
-| `destination_2_en` | Second place visited (English) / Deuxième lieu visité (anglais) | `text` | No |  |  | To include name of second place visited during the trip in question, in English. |
-| `destination_2_fr` | Second place visited (French) / Deuxième lieu visité (français) | `text` | No |  |  | To include name of second place visited during the trip in question, in French. |
-| `destination_other_en` | Other places visited (English) / Autres lieux visités (anglais) | `text` | No |  |  | To include names of all other places visited during the trip in question, in English. |
-| `destination_other_fr` | Other places visited (French) / Autres lieux visités (français) | `text` | No |  |  | To include names of all other places visited during the trip in question, in French. |
-| `airfare` | Airfare / Tarif aérien | `money` | No |  |  | Total cost of any airline tickets, if applicable. |
+| `start_date` | Travel Start Date / Date de début du voyage | `date` | Yes |  |  | To cover the date the travel started
+ |
+| `end_date` | Travel End Date / Date de fin du voyage | `date` | Yes |  |  | To cover the date the travel ended (can be the same as travel start date)
+ |
+| `destination_en` | Place visited (English) / Endroits visités (anglais) | `text` | Yes |  |  | To include name of the first place visited during the trip in question, in English.
+ |
+| `destination_fr` | Place visited (French) / Endroits visités (français) | `text` | Yes |  |  | To include name of the first place visited during the trip in question, in French.
+ |
+| `destination_2_en` | Second place visited (English) / Deuxième lieu visité (anglais) | `text` | No |  |  | To include name of second place visited during the trip in question, in English.
+ |
+| `destination_2_fr` | Second place visited (French) / Deuxième lieu visité (français) | `text` | No |  |  | To include name of second place visited during the trip in question, in French.
+ |
+| `destination_other_en` | Other places visited (English) / Autres lieux visités (anglais) | `text` | No |  |  | To include names of all other places visited during the trip in question, in En… |
+| `destination_other_fr` | Other places visited (French) / Autres lieux visités (français) | `text` | No |  |  | To include names of all other places visited during the trip in question, in French.
+ |
+| `airfare` | Airfare / Tarif aérien | `money` | No |  |  | Total cost of any airline tickets, if applicable.
+ |
 | `other_transport` | Other transportation / Autres moyens de transport | `money` | No |  |  | Total cost of any other forms of transportation (for example, train, bus, vehic… |
-| `lodging` | Lodging / Hébergement | `money` | Yes |  |  | Total cost of accommodation |
-| `meals` | Meals and incidentals / Frais de repas et frais accessoires | `money` | Yes |  |  | Total cost of meals and incidentals expenses. |
+| `lodging` | Lodging / Hébergement | `money` | Yes |  |  | Total cost of accommodation
+ |
+| `meals` | Meals and incidentals / Frais de repas et frais accessoires | `money` | Yes |  |  | Total cost of meals and incidentals expenses.
+ |
 | `other_expenses` | Other expenses / Autres dépenses | `money` | No |  |  | Total cost of all other items that are not covered by the above fields (for exa… |
-| `total` | Total Amount / Montant total | `money` | Yes |  |  | The total of the amount listed above. |
-| `additional_comments_en` | Additional Comments English / Additional Comments English | `text` | No |  |  | This field may be populated with additional comments in English. |
-| `additional_comments_fr` | Additional Comments French / Additional Comments French | `text` | No |  |  | This field may be populated with additional comments in French. |
+| `total` | Total Amount / Montant total | `money` | Yes |  |  | The total of the amount listed above.
+ |
+| `additional_comments_en` | Additional Comments English / Additional Comments English | `text` | No |  |  | This field may be populated with additional comments in English.
+ |
+| `additional_comments_fr` | Additional Comments French / Additional Comments French | `text` | No |  |  | This field may be populated with additional comments in French.
+ |
 
 
 **Legend:** *Required* = must appear in uploads; *Choices* = enumerated allowed values (shows choice set name when multiple sets exist).
@@ -82,8 +99,10 @@ FR: Cette zone est remplie par chaque organisation. Un identificateur unique est
 
 
 **Description:**  
-EN: This field will display the group to which the individual belongs.  
+EN: This field will display the group to which the individual belongs.
+  
 FR: Ce champ indique le groupe auquel appartient l’individu.
+
 
 
 ##### Allowed Values (disclosure_group)
@@ -106,8 +125,10 @@ FR: Ce champ indique le groupe auquel appartient l’individu.
 
 
 **Description:**  
-EN: This field will display the position title of the person who travelled, in English  
+EN: This field will display the position title of the person who travelled, in English
+  
 FR: Cette zone indique le titre du poste de la personne qui a voyagé, en anglais.
+
 
 
 ---
@@ -120,8 +141,10 @@ FR: Cette zone indique le titre du poste de la personne qui a voyagé, en anglai
 
 
 **Description:**  
-EN: This field will display the position title of the person who travelled, in French.  
+EN: This field will display the position title of the person who travelled, in French.
+  
 FR: Cette zone indique le titre du poste de la personne qui a voyagé, en français.
+
 
 
 ---
@@ -134,8 +157,10 @@ FR: Cette zone indique le titre du poste de la personne qui a voyagé, en franç
 
 
 **Description:**  
-EN: This field will display the name of the  person who travelled  
+EN: This field will display the name of the  person who travelled
+  
 FR: Ce champ affiche le nom de la personne qui a voyagé
+
 
 
 ---
@@ -184,8 +209,10 @@ La date ne doit pas être dans le futur.
 
 
 **Description:**  
-EN: To cover the date the travel started  
+EN: To cover the date the travel started
+  
 FR: Date de début du voyage
+
 
 
 ---
@@ -202,8 +229,10 @@ La date ne doit pas être dans le futur.
 
 
 **Description:**  
-EN: To cover the date the travel ended (can be the same as travel start date)  
+EN: To cover the date the travel ended (can be the same as travel start date)
+  
 FR: Date de fin du voyage (peut être la même date que la date du début du voyage)
+
 
 
 ---
@@ -220,8 +249,10 @@ Doit être au format <Nom de la ville>, <Nom de l'État/de la province>, <Nom du
 
 
 **Description:**  
-EN: To include name of the first place visited during the trip in question, in English.  
+EN: To include name of the first place visited during the trip in question, in English.
+  
 FR: Inclure le nom du premier lieu visité lors du voyage en question, en anglais.
+
 
 
 ---
@@ -238,8 +269,10 @@ Doit être au format <Nom de la ville>, <Nom de l'État/de la province>, <Nom du
 
 
 **Description:**  
-EN: To include name of the first place visited during the trip in question, in French.  
+EN: To include name of the first place visited during the trip in question, in French.
+  
 FR: Inclure le nom du premier lieu visité lors du voyage en question, en français.
+
 
 
 ---
@@ -254,8 +287,10 @@ FR: Inclure le nom du premier lieu visité lors du voyage en question, en franç
 
 
 **Description:**  
-EN: To include name of second place visited during the trip in question, in English.  
+EN: To include name of second place visited during the trip in question, in English.
+  
 FR: Inclure le nom du deuxième lieu visité au cours du voyage en question, en anglais.
+
 
 
 ---
@@ -270,8 +305,10 @@ FR: Inclure le nom du deuxième lieu visité au cours du voyage en question, en 
 
 
 **Description:**  
-EN: To include name of second place visited during the trip in question, in French.  
+EN: To include name of second place visited during the trip in question, in French.
+  
 FR: Inclure le nom du deuxième lieu visité au cours du voyage en question, en français.
+
 
 
 ---
@@ -286,8 +323,10 @@ FR: Inclure le nom du deuxième lieu visité au cours du voyage en question, en 
 
 
 **Description:**  
-EN: To include names of all other places visited during the trip in question, in English.  
+EN: To include names of all other places visited during the trip in question, in English.
+  
 FR: Inclure les noms de tous les autres lieux visités au cours du voyage en question, en anglais.
+
 
 
 ---
@@ -302,8 +341,10 @@ FR: Inclure les noms de tous les autres lieux visités au cours du voyage en que
 
 
 **Description:**  
-EN: To include names of all other places visited during the trip in question, in French.  
+EN: To include names of all other places visited during the trip in question, in French.
+  
 FR: Inclure les noms de tous les autres lieux visités au cours du voyage en question, en français.
+
 
 
 ---
@@ -315,8 +356,10 @@ FR: Inclure les noms de tous les autres lieux visités au cours du voyage en que
 
 
 **Description:**  
-EN: Total cost of any airline tickets, if applicable.  
+EN: Total cost of any airline tickets, if applicable.
+  
 FR: Coût total des billets d’avion, s’il y a lieu.
+
 
 
 ---
@@ -328,8 +371,10 @@ FR: Coût total des billets d’avion, s’il y a lieu.
 
 
 **Description:**  
-EN: Total cost of any other forms of transportation (for example, train, bus, vehicle rental, private vehicle, taxis, etc), if applicable.  
+EN: Total cost of any other forms of transportation (for example, train, bus, vehicle rental, private vehicle, taxis, etc), if applicable.
+  
 FR: Coût total de toutes autres forme de transport (par exemple, train, autobus, véhicule loué, véhicule particulier, taxis), s’il y a lieu.
+
 
 
 ---
@@ -342,8 +387,10 @@ FR: Coût total de toutes autres forme de transport (par exemple, train, autobus
 
 
 **Description:**  
-EN: Total cost of accommodation  
+EN: Total cost of accommodation
+  
 FR: Coût total de l’hébergement
+
 
 
 ---
@@ -356,8 +403,10 @@ FR: Coût total de l’hébergement
 
 
 **Description:**  
-EN: Total cost of meals and incidentals expenses.  
+EN: Total cost of meals and incidentals expenses.
+  
 FR: Total des frais de repas et accessoires
+
 
 
 ---
@@ -369,8 +418,10 @@ FR: Total des frais de repas et accessoires
 
 
 **Description:**  
-EN: Total cost of all other items that are not covered by the above fields (for example. special passport, visas, associated photos, calls to the office or home, dependant care where applicable, etc.).  
+EN: Total cost of all other items that are not covered by the above fields (for example. special passport, visas, associated photos, calls to the office or home, dependant care where applicable, etc.).
+  
 FR: Coût total de tous les autres éléments qui ne sont pas couverts par les champs ci-dessus (par exemple, passeport spécial, visas, photos connexes, appels au bureau ou à la maison, soin aux personnes à charge, le cas échéant)
+
 
 
 ---
@@ -383,8 +434,10 @@ FR: Coût total de tous les autres éléments qui ne sont pas couverts par les c
 
 
 **Description:**  
-EN: The total of the amount listed above.  
+EN: The total of the amount listed above.
+  
 FR: Le total des montants énumérés ci-dessus
+
 
 
 ---
@@ -396,8 +449,10 @@ FR: Le total des montants énumérés ci-dessus
 
 
 **Description:**  
-EN: This field may be populated with additional comments in English.  
+EN: This field may be populated with additional comments in English.
+  
 FR: Ce champ peut indiquer des commentaires supplémentaires en anglais.
+
 
 
 ---
@@ -409,8 +464,10 @@ FR: Ce champ peut indiquer des commentaires supplémentaires en anglais.
 
 
 **Description:**  
-EN: This field may be populated with additional comments in French.  
+EN: This field may be populated with additional comments in French.
+  
 FR: Ce champ peut indiquer des commentaires supplémentaires en français.
+
 
 
 ---
@@ -497,9 +554,9 @@ FR: Cet onglet/champ du modèle n’est rempli que s'il n'y a pas de frais de vo
 
 ### Generation Metadata
 
-- Generated: 2026-12-06T05:55:41 (UTC)
+- Generated: 2026-12-13T11:47:55 (UTC)
 - Source: dictionaries/travelq.json
-- Commit: `7fd6fe5`
+- Commit: `a912f50`
 - Tool Version: simple-1
 
 ### Validation

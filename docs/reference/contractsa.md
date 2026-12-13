@@ -2,9 +2,9 @@
 # Proactive Publication - Aggregated Contracts from -$10,000 to $10,000 / Publication proactive - Contrats agrégés de -10 000$ à 10 000$
 
 **Dataset Type:** `contractsa`  
-**Last Generated:** 2026-12-06T05:55:44 (UTC)  
+**Last Generated:** 2026-12-13T11:48:00 (UTC)  
 **Source:** dictionaries/contractsa.json  
-**Commit:** `7fd6fe5`
+**Commit:** `a912f50`
 
 Access, upload and modify the aggregated Contracts from -$10K to $10K reports for your organization / Accès, téléversement et modification des rapports sur les Contrats agrégés de -10 000$ à 10 000$ pour votre organisation
 
@@ -51,8 +51,10 @@ Access, upload and modify the aggregated Contracts from -$10K to $10K reports fo
 
 
 **Description:**  
-EN: It is recommended for this field to be populated in the standard format described below. For example, if the template is being reported for the 2017 calendar year, the entry will be populated as 2017.  
+EN: It is recommended for this field to be populated in the standard format described below. For example, if the template is being reported for the 2017 calendar year, the entry will be populated as 2017.
+  
 FR: Il est recommandé de remplir ce champ en utilisant le format standard décrit ci-dessous. Par exemple, si le modèle est déclaré pour l’année civile 2017, il faut inscrire 2017.
+
 
 
 ---
@@ -64,8 +66,10 @@ FR: Il est recommandé de remplir ce champ en utilisant le format standard décr
 
 
 **Description:**  
-EN: It is recommended for this field to be populated with the total number of goods contracts entered into with a value of $10,000 and under. This includes goods contracts entered into and subsequently amended in the same calendar year to an amended contract value of $10,000 and under.  
+EN: It is recommended for this field to be populated with the total number of goods contracts entered into with a value of $10,000 and under. This includes goods contracts entered into and subsequently amended in the same calendar year to an amended contract value of $10,000 and under.
+  
 FR: Il est recommandé de saisir dans ce champ le nombre total de marchés de biens conclus d’une valeur de 10 000 $ ou moins, ce qui comprend les marchés de biens conclus et modifiés par la suite au cours de la même année civile et d’une valeur de 10 000 $ ou moins.
+
 
 
 ---
@@ -77,8 +81,10 @@ FR: Il est recommandé de saisir dans ce champ le nombre total de marchés de bi
 
 
 **Description:**  
-EN: It is recommended for this field to be populated with the value of all goods contracts with a value of $10,000 and under, at the time of contract entry. This value should be in Canadian currency and include all applicable taxes.  
+EN: It is recommended for this field to be populated with the value of all goods contracts with a value of $10,000 and under, at the time of contract entry. This value should be in Canadian currency and include all applicable taxes.
+  
 FR: Il est recommandé de saisir dans ce champ la valeur des marchés de biens de 10 000 $ ou moins au moment de la conclusion du marché. Cette valeur doit être exprimée en dollars canadiens et inclure toutes les taxes qui s’appliquent.
+
 
 
 ---
@@ -90,8 +96,10 @@ FR: Il est recommandé de saisir dans ce champ la valeur des marchés de biens d
 
 
 **Description:**  
-EN: It is recommended for this field to be populated with the value of all net amendments to goods contracts (that is, all positive and negative amendments) with a value from -$10,000 to $10,000. This value should be in Canadian currency and include all applicable taxes. An amendment should be reported either quarterly or annually. Reporting an amendment both quarterly and annually would result in double counting of the amendment’s value when calculating the total contracting activity of an organization.  
+EN: It is recommended for this field to be populated with the value of all net amendments to goods contracts (that is, all positive and negative amendments) with a value from -$10,000 to $10,000. This value should be in Canadian currency and include all applicable taxes. An amendment should be reported either quarterly or annually. Reporting an amendment both quarterly and annually would result in double counting of the amendment’s value when calculating the total contracting activity of an organization.
+  
 FR: Il est recommandé de saisir dans ce champ la valeur nette de toutes les modifications de marché de biens (c’est-à-dire, toutes les modifications positives et négatives) de -10 000 $ à 10 000 $. Cette valeur doit être exprimée en dollars canadiens et inclure toutes les taxes qui s’appliquent. Une modification doit faire l’objet d’une déclaration trimestrielle ou annuelle. La déclaration d’une modification de façon trimestrielle et annuelle donnerait lieu au double dénombrement de la valeur de la modification au moment de calculer le total de l’activité contractuelle d’une organisation.
+
 
 
 ---
@@ -103,8 +111,10 @@ FR: Il est recommandé de saisir dans ce champ la valeur nette de toutes les mod
 
 
 **Description:**  
-EN: It is recommended for this field to be populated with the total number of services contracts entered into with a value of $10,000 and under. This includes services contracts entered into and subsequently amended in the same calendar year to an amended contract value of $10,000 and under.  
+EN: It is recommended for this field to be populated with the total number of services contracts entered into with a value of $10,000 and under. This includes services contracts entered into and subsequently amended in the same calendar year to an amended contract value of $10,000 and under.
+  
 FR: Il est recommandé de saisir dans ce champ le nombre total de marchés de services conclus d’une valeur de 10 000 $ ou moins, ce qui comprend les marchés de services conclus et modifiés par la suite au cours de la même année civile et d’une valeur de 10 000 $ ou moins.
+
 
 
 ---
@@ -116,8 +126,10 @@ FR: Il est recommandé de saisir dans ce champ le nombre total de marchés de se
 
 
 **Description:**  
-EN: It is recommended for this field to be populated with the value of all service contracts with a value $10,000 and under, at the time of contract entry. This value should be in Canadian currency and include all applicable taxes.  
+EN: It is recommended for this field to be populated with the value of all service contracts with a value $10,000 and under, at the time of contract entry. This value should be in Canadian currency and include all applicable taxes.
+  
 FR: Il est recommandé de saisir dans ce champ la valeur des marchés de services de 10 000 $ ou moins au moment de la conclusion du marché. Cette valeur doit être exprimée en dollars canadiens et inclure toutes les taxes qui s’appliquent.
+
 
 
 ---
@@ -129,8 +141,10 @@ FR: Il est recommandé de saisir dans ce champ la valeur des marchés de service
 
 
 **Description:**  
-EN: It is recommended for this field to be populated with the value of all net amendments to service contracts (that is, all positive and negative amendments) with a value from -$10,000 to $10,000. This value should be in Canadian currency and include all applicable taxes. An amendment should be reported either quarterly or annually. Reporting an amendment both quarterly and annually would result in double counting of the amendment’s value when calculating the total contracting activity of an organization.  
+EN: It is recommended for this field to be populated with the value of all net amendments to service contracts (that is, all positive and negative amendments) with a value from -$10,000 to $10,000. This value should be in Canadian currency and include all applicable taxes. An amendment should be reported either quarterly or annually. Reporting an amendment both quarterly and annually would result in double counting of the amendment’s value when calculating the total contracting activity of an organization.
+  
 FR: Il est recommandé de saisir dans ce champ la valeur nette de toutes les modifications de marchés de services (c’est-à-dire, toutes les modifications positives et négatives) de -10 000 $ à 10 000 $. Cette valeur doit être exprimée en dollars canadiens et inclure toutes les taxes qui s’appliquent. Une modification doit faire l’objet d’une déclaration trimestrielle ou annuelle. La déclaration d’une modification de façon trimestrielle et annuelle donnerait lieu au double dénombrement de la valeur de la modification au moment de calculer le total de l’activité contractuelle d’une organisation.
+
 
 
 ---
@@ -142,8 +156,10 @@ FR: Il est recommandé de saisir dans ce champ la valeur nette de toutes les mod
 
 
 **Description:**  
-EN: It is recommended for this field to be populated with the total number of construction contracts entered into with a value of $10,000 and under. This includes construction contracts entered into and subsequently amended in the same calendar year to an amended contract value of $10,000 and under.  
+EN: It is recommended for this field to be populated with the total number of construction contracts entered into with a value of $10,000 and under. This includes construction contracts entered into and subsequently amended in the same calendar year to an amended contract value of $10,000 and under.
+  
 FR: Il est recommandé de saisir dans ce champ le nombre total de marchés de services de construction conclus d’une valeur de 10 000 $ ou moins, ce qui comprend les marchés de services de construction conclus et modifiés par la suite au cours de la même année civile et d’une valeur de 10 000 $ ou moins.
+
 
 
 ---
@@ -155,8 +171,10 @@ FR: Il est recommandé de saisir dans ce champ le nombre total de marchés de se
 
 
 **Description:**  
-EN: It is recommended for this field to be populated with the value of all construction contracts with a value $10,000 and under, at the time of contract entry. This value should be in Canadian currency and include all applicable taxes.  
+EN: It is recommended for this field to be populated with the value of all construction contracts with a value $10,000 and under, at the time of contract entry. This value should be in Canadian currency and include all applicable taxes.
+  
 FR: Il est recommandé de saisir dans ce champ la valeur des marchés de services de construction de 10 000 $ ou moins au moment de la conclusion du marché. Cette valeur doit être exprimée en dollars canadiens et inclure toutes les taxes qui s’appliquent.
+
 
 
 ---
@@ -168,8 +186,10 @@ FR: Il est recommandé de saisir dans ce champ la valeur des marchés de service
 
 
 **Description:**  
-EN: It is recommended for this field to be populated with the value of all net amendments to construction contracts (that is, all positive and negative amendments) with a value from -$10,000 to $10,000. This value should be in Canadian currency and include all applicable taxes. An amendment should be reported either quarterly or annually. Reporting an amendment both quarterly and annually would result in double counting of the amendment’s value when calculating the total contracting activity of an organization.  
+EN: It is recommended for this field to be populated with the value of all net amendments to construction contracts (that is, all positive and negative amendments) with a value from -$10,000 to $10,000. This value should be in Canadian currency and include all applicable taxes. An amendment should be reported either quarterly or annually. Reporting an amendment both quarterly and annually would result in double counting of the amendment’s value when calculating the total contracting activity of an organization.
+  
 FR: Il est recommandé de saisir dans ce champ la valeur nette de toutes les modifications de marchés de services de construction (c’est-à-dire, toutes les modifications positives et négatives) de -10 000 $ à 10 000 $. Cette valeur doit être exprimée en dollars canadiens et inclure toutes les taxes qui s’appliquent. Une modification doit faire l’objet d’une déclaration trimestrielle ou annuelle. La déclaration d’une modification de façon trimestrielle et annuelle donnerait lieu au double dénombrement de la valeur de la modification au moment de calculer le total de l’activité contractuelle d’une organisation.
+
 
 
 ---
@@ -181,8 +201,10 @@ FR: Il est recommandé de saisir dans ce champ la valeur nette de toutes les mod
 
 
 **Description:**  
-EN: It is recommended for this field to be populated with the total number of all acquisition card transactions for all dollar values.  
+EN: It is recommended for this field to be populated with the total number of all acquisition card transactions for all dollar values.
+  
 FR: Il est recommandé de saisir dans ce champ le nombre total d’opérations effectuées par carte d’achat, peu importe le montant.
+
 
 
 ---
@@ -194,8 +216,10 @@ FR: Il est recommandé de saisir dans ce champ le nombre total d’opérations e
 
 
 **Description:**  
-EN: It is recommended for this field to be populated with the sum of all dollar values for all acquisition card transactions. This value should be in Canadian currency and include all applicable taxes.  
+EN: It is recommended for this field to be populated with the sum of all dollar values for all acquisition card transactions. This value should be in Canadian currency and include all applicable taxes.
+  
 FR: Il est recommandé de saisir dans ce champ la somme des montants de toutes les opérations effectuées par carte d’achat. Cette valeur doit être exprimée en dollars canadiens et inclure toutes les taxes qui s’appliquent.
+
 
 
 ---
@@ -212,9 +236,9 @@ FR: Il est recommandé de saisir dans ce champ la somme des montants de toutes l
 
 ### Generation Metadata
 
-- Generated: 2026-12-06T05:55:44 (UTC)
+- Generated: 2026-12-13T11:48:00 (UTC)
 - Source: dictionaries/contractsa.json
-- Commit: `7fd6fe5`
+- Commit: `a912f50`
 - Tool Version: simple-1
 
 ### Validation

@@ -2,9 +2,9 @@
 # Proactive Publication - Acts of Founded Wrongdoing / Publication proactive - Dossiers sur les actes répréhensibles fondés
 
 **Dataset Type:** `wrongdoing`  
-**Last Generated:** 2026-12-06T05:55:48 (UTC)  
+**Last Generated:** 2026-12-13T11:48:08 (UTC)  
 **Source:** dictionaries/wrongdoing.json  
-**Commit:** `7fd6fe5`
+**Commit:** `a912f50`
 
 Access, upload and modify the Acts of Founded Wrongdoing reports for your organization / Accès, téléversement et modifications des dossiers sur les actes répréhensibles fondés pour votre organisation
 
@@ -27,10 +27,14 @@ Access, upload and modify the Acts of Founded Wrongdoing reports for your organi
 |----------|-----------------|------|----------|-----------|---------|------------------|
 | `ref_number` | Reference Number / Numéro de référence | `text` | Yes |  |  | This field is populated by the user. It is a unique reference number given to e… |
 | `file_id_number` | File Identification Number / Numéro d’identification du fichier | `text` | Yes |  |  | This field will contain the file identification number of the founded wrongdoin… |
-| `file_id_date` | File Identification date / Date d’identification du ficher | `date` | Yes |  |  | This field will provide the date that the file was created/received. |
-| `case_description_en` | English Case Description / Description anglaise | `text` | Yes |  |  | The field will contain the case description, in English. |
-| `case_description_fr` | French Case Description / Description française | `text` | Yes |  |  | This field will contain the case description, in French. |
-| `findings_conclusions` | Findings and Conclusions / Constatations et Conclusions | `_text` | Yes |  | findings_conclusions | The field will contain value(s) a – f, separated by commas if more than one value. |
+| `file_id_date` | File Identification date / Date d’identification du ficher | `date` | Yes |  |  | This field will provide the date that the file was created/received.
+ |
+| `case_description_en` | English Case Description / Description anglaise | `text` | Yes |  |  | The field will contain the case description, in English.
+ |
+| `case_description_fr` | French Case Description / Description française | `text` | Yes |  |  | This field will contain the case description, in French.
+ |
+| `findings_conclusions` | Findings and Conclusions / Constatations et Conclusions | `_text` | Yes |  | findings_conclusions | The field will contain value(s) a – f, separated by commas if more than one value.
+ |
 | `recommendations_corrective_measures_en` | English Recommendations and Corrective Measures / Recommendations et mesures Correctives anglaises | `text` | Yes |  |  | The Field will contain the Recommendations and Corrective Measures as per the a… |
 | `recommendations_corrective_measures_fr` | French Recommendations and Corrective Measures / Recommendations et mesures Correctives françaises | `text` | Yes |  |  | The Field will contain the Recommendations and Corrective Measures as per the a… |
 
@@ -47,8 +51,10 @@ Access, upload and modify the Acts of Founded Wrongdoing reports for your organi
 
 
 **Description:**  
-EN: This field is populated by the user. It is a unique reference number given to each line item in the spreadsheet. Having a unique identifier for each item will allow users locate a specific item in the registry should they need to modify or delete.  
+EN: This field is populated by the user. It is a unique reference number given to each line item in the spreadsheet. Having a unique identifier for each item will allow users locate a specific item in the registry should they need to modify or delete.
+  
 FR: Cette zone est remplie par chaque organisation. Un identificateur unique est attribué à chaque poste dans le tableur. Un identificateur unique pour chaque poste permettra aux utilisateurs de repérer un article en particulier s’ils doivent le modifier ou le supprimer.
+
 
 
 ---
@@ -60,8 +66,10 @@ FR: Cette zone est remplie par chaque organisation. Un identificateur unique est
 
 
 **Description:**  
-EN: This field will contain the file identification number of the founded wrongdoing file.  
+EN: This field will contain the file identification number of the founded wrongdoing file.
+  
 FR: Cette zone renferme le numéro d’identification du dossier de l’acte répréhensible constaté.
+
 
 
 ---
@@ -73,8 +81,10 @@ FR: Cette zone renferme le numéro d’identification du dossier de l’acte ré
 
 
 **Description:**  
-EN: This field will provide the date that the file was created/received.  
+EN: This field will provide the date that the file was created/received.
+  
 FR: Cette zone renferme la date à laquelle le dossier a été créé ou reçu.
+
 
 
 ---
@@ -86,8 +96,10 @@ FR: Cette zone renferme la date à laquelle le dossier a été créé ou reçu.
 
 
 **Description:**  
-EN: The field will contain the case description, in English.  
+EN: The field will contain the case description, in English.
+  
 FR: Cette zone renferme la description du cas en anglais.
+
 
 
 ---
@@ -99,8 +111,10 @@ FR: Cette zone renferme la description du cas en anglais.
 
 
 **Description:**  
-EN: This field will contain the case description, in French.  
+EN: This field will contain the case description, in French.
+  
 FR: Cette zone renferme la description du cas en français.
+
 
 
 ---
@@ -113,8 +127,10 @@ FR: Cette zone renferme la description du cas en français.
 
 
 **Description:**  
-EN: The field will contain value(s) a – f, separated by commas if more than one value.  
+EN: The field will contain value(s) a – f, separated by commas if more than one value.
+  
 FR: Le champ contiendra une (des) valeur(s) a – f, séparées par une virgule s´il y en a plus d´une.
+
 
 
 ##### Allowed Values (findings_conclusions)
@@ -140,8 +156,10 @@ FR: Le champ contiendra une (des) valeur(s) a – f, séparées par une virgule 
 
 
 **Description:**  
-EN: The Field will contain the Recommendations and Corrective Measures as per the article 11 of the Public Servants Disclosure Protection Act, in English.  
+EN: The Field will contain the Recommendations and Corrective Measures as per the article 11 of the Public Servants Disclosure Protection Act, in English.
+  
 FR: Cette zone renferme les recommandations et mesures correctives en anglais, en conformité à l’article 11 de la Loi sur la protection des fonctionnaires divulgateurs d’actes répréhensibles.
+
 
 
 ---
@@ -153,8 +171,10 @@ FR: Cette zone renferme les recommandations et mesures correctives en anglais, e
 
 
 **Description:**  
-EN: The Field will contain the Recommendations and Corrective Measures as per the article 11 of the Public Servants Disclosure Protection Act, in French.  
+EN: The Field will contain the Recommendations and Corrective Measures as per the article 11 of the Public Servants Disclosure Protection Act, in French.
+  
 FR: Cette zone renferme les recommandations et mesures correctives en français, en conformité à l’article 11 de la Loi sur la protection des fonctionnaires divulgateurs d’actes répréhensibles.
+
 
 
 ---
@@ -171,9 +191,9 @@ FR: Cette zone renferme les recommandations et mesures correctives en français,
 
 ### Generation Metadata
 
-- Generated: 2026-12-06T05:55:48 (UTC)
+- Generated: 2026-12-13T11:48:08 (UTC)
 - Source: dictionaries/wrongdoing.json
-- Commit: `7fd6fe5`
+- Commit: `a912f50`
 - Tool Version: simple-1
 
 ### Validation

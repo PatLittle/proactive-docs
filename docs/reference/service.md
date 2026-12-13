@@ -2,9 +2,9 @@
 # Service Inventory / Répertoire de services
 
 **Dataset Type:** `service`  
-**Last Generated:** 2026-12-06T05:55:44 (UTC)  
+**Last Generated:** 2026-12-13T11:47:59 (UTC)  
 **Source:** dictionaries/service.json  
-**Commit:** `7fd6fe5`
+**Commit:** `a912f50`
 
 Access, upload and modify the Service Inventory of external and internal enterprise services for your organization / Accèder, téléverser et modifier le catalogue des service internes intégrés et externes pour votre organisation
 
@@ -29,10 +29,14 @@ Access, upload and modify the Service Inventory of external and internal enterpr
 |----------|-----------------|------|----------|-----------|---------|------------------|
 | `fiscal_yr` | Fiscal Year / Exercice financier | `text` | Yes |  | fiscal_yr | Identifies the fiscal year (April 1 to March 31) during which service activitie… |
 | `service_id` | Service ID Number / Numéro d&#39;identification du service | `text` | Yes |  | service_id | The unique number assigned to a service in the inventory to make it easier to r… |
-| `service_name_en` | Service Name (English) / Nom du service (anglais) | `text` | Yes |  |  | Identifies the official name of the service. |
-| `service_name_fr` | Service Name (French) / Nom du service (français) | `text` | Yes |  |  | Identifies the official name of the service. |
-| `service_description_en` | Service Description (English) / Description du service (anglais) | `text` | Yes |  |  | Provides a brief description of the service, in plain language. |
-| `service_description_fr` | Service Description (French) / Description du service (français) | `text` | Yes |  |  | Provides a brief description of the service, in plain language. |
+| `service_name_en` | Service Name (English) / Nom du service (anglais) | `text` | Yes |  |  | Identifies the official name of the service.
+ |
+| `service_name_fr` | Service Name (French) / Nom du service (français) | `text` | Yes |  |  | Identifies the official name of the service.
+ |
+| `service_description_en` | Service Description (English) / Description du service (anglais) | `text` | Yes |  |  | Provides a brief description of the service, in plain language.
+ |
+| `service_description_fr` | Service Description (French) / Description du service (français) | `text` | Yes |  |  | Provides a brief description of the service, in plain language.
+ |
 | `service_type` | Service Type / Type de service | `_text` | Yes |  | service_type | Identifies the service type as outlined in the Guideline on Service and Digital… |
 | `service_recipient_type` | Service Recipient Type / Type de bénéficiaire du service | `text` | Yes |  | service_recipient_type | Targeted, client-based services: serve specific clients or groups, such as peop… |
 | `service_scope` | Service Scope / Étendue du service | `_text` | Yes |  | service_scope | Indicates whether the service is external or internal to government. Multiple v… |
@@ -42,16 +46,20 @@ Access, upload and modify the Service Inventory of external and internal enterpr
 | `automated_decision_system` | Automated Decision System / Système décisionnel automatisé | `text` | Yes |  | automated_decision_system | An automated decision system is defined in the Directive on Automated Decision-… |
 | `automated_decision_system_description_en` | Automated Decision System Description (English) / Description du système décisionnel automatisé (anglais) | `text` | No |  |  | Describe what the system does. Include: the name or title of the system, the ro… |
 | `automated_decision_system_description_fr` | Automated Decision System Description (French) / Description du système décisionnel automatisé (français) | `text` | No |  |  | Describe what the system does. Include: the name or title of the system, the ro… |
-| `service_fee` | Service Fees / Frais de service | `text` | Yes |  | service_fee | Identifies whether a service fee is collected for the provision of the service. |
+| `service_fee` | Service Fees / Frais de service | `text` | Yes |  | service_fee | Identifies whether a service fee is collected for the provision of the service.
+ |
 | `os_account_registration` | Online Services: Account Registration/Enrollment / Services en ligne : Enregistrement/inscription du compte | `text` | Yes |  | os_account_registration | Identifies whether a client can register or enroll for a personal account where… |
-| `os_authentication` | Online Services: Authentication / Services en ligne : Authentification | `text` | Yes |  | os_authentication | Identifies whether a client can authenticate their identity online. |
-| `os_application` | Online Services: Application / Services en ligne : Demande | `text` | Yes |  | os_application | Identifies whether a client can apply for a service online. |
+| `os_authentication` | Online Services: Authentication / Services en ligne : Authentification | `text` | Yes |  | os_authentication | Identifies whether a client can authenticate their identity online.
+ |
+| `os_application` | Online Services: Application / Services en ligne : Demande | `text` | Yes |  | os_application | Identifies whether a client can apply for a service online.
+ |
 | `os_decision` | Online Services: Decision / Services en ligne : Décision | `text` | Yes |  | os_decision | Identifies whether a client can be notified online of the outcome of their requ… |
 | `os_issuance` | Online Services: Issuance / Services en ligne : Émission | `text` | Yes |  | os_issuance | Identifies whether a client can receive the service online, perhaps in the form… |
 | `os_issue_resolution_feedback` | Online Services: Issue Resolution and Feedback / Services en ligne : Solution de problème et rétroaction | `text` | Yes |  | os_issue_resolution_feedback | Identifies whether a client can seek resolution to their issues or provide feed… |
 | `os_comments_client_interaction_en` | Comments on Online Services - Client Interaction Points (English) / Commentaires sur les services électroniques - points d&#39;interaction avec les clients (anglais) | `text` | No |  |  | Comments related to online services - client Interaction points (English). For … |
 | `os_comments_client_interaction_fr` | Comments on Online Services - Client Interaction Points (French) / Commentaires sur les services électroniques - points d&#39;interaction avec les clients (français) | `text` | No |  |  | Comments related to online services - client Interaction points (French). For a… |
-| `last_service_review` | Year of last service review / Année du dernier examen de service | `text` | No |  | last_service_review | Identifies the fiscal year when the most recent service review was completed. |
+| `last_service_review` | Year of last service review / Année du dernier examen de service | `text` | No |  | last_service_review | Identifies the fiscal year when the most recent service review was completed.
+ |
 | `last_service_improvement` | Year of last service improvement based on client feedback / Année de la dernière amélioration du service sur la base de la rétroaction du client | `text` | No |  | last_service_improvement | Identifies the most recent year in which this service was improved based on cli… |
 | `sin_usage` | Use of Social Insurance Number / Utilisation du numéro d&#39;assurance sociale (NAS) | `text` | Yes |  | sin_usage | Identifies whether the Social Insurance Number (SIN) is used in the delivery of… |
 | `cra_bn_identifier_usage` | Use of CRA Business Number as Standard Identifier / Utilisation du numéro d’entreprise de l’ARC en tant qu’identificateur standard | `text` | Yes |  | cra_bn_identifier_usage | Identifies whether the Canada Revenue Agency's Business Number is used in the d… |
@@ -66,8 +74,10 @@ Access, upload and modify the Service Inventory of external and internal enterpr
 | `num_applications_by_other` | Number of Applications Submitted via other channels / Nombre de demandes soumises par les autre modes de prestations | `text` | Yes |  |  | Identifies the number of applications received through other channels not liste… |
 | `special_remarks_en` | Special Remarks (English) / Remarques spéciales (anglais) | `text` | No |  |  | Provides additional space for comments related to volumetrics information. Plea… |
 | `special_remarks_fr` | Special Remarks (French) / Remarques spéciales (français) | `text` | No |  |  | Provides additional space for comments related to volumetrics information. Plea… |
-| `service_uri_en` | URL to Service (English) / URL du service (anglais) | `text` | No |  |  | Identifies the departmental webpage where the service is described and/or accessed. |
-| `service_uri_fr` | URL to Service (French) / URL du service (français) | `text` | No |  |  | Identifies the departmental webpage where the service is described and/or accessed. |
+| `service_uri_en` | URL to Service (English) / URL du service (anglais) | `text` | No |  |  | Identifies the departmental webpage where the service is described and/or accessed.
+ |
+| `service_uri_fr` | URL to Service (French) / URL du service (français) | `text` | No |  |  | Identifies the departmental webpage where the service is described and/or accessed.
+ |
 
 
 **Legend:** *Required* = must appear in uploads; *Choices* = enumerated allowed values (shows choice set name when multiple sets exist).
@@ -126,8 +136,10 @@ Ce champ ne peut pas contenir de virgules.
 
 
 **Description:**  
-EN: The unique number assigned to a service in the inventory to make it easier to refer to specific services.  
+EN: The unique number assigned to a service in the inventory to make it easier to refer to specific services.
+  
 FR: Le numéro unique attribué à un service dans le répertoire afin de faciliter le référencement à des services précis.
+
 
 
 ##### Allowed Values (service_id)
@@ -2878,8 +2890,10 @@ Ce champ a une longueur maximale de 350 caractères.
 
 
 **Description:**  
-EN: Identifies the official name of the service.  
+EN: Identifies the official name of the service.
+  
 FR: Indique le nom officiel du service.
+
 
 
 ---
@@ -2896,8 +2910,10 @@ Ce champ a une longueur maximale de 350 caractères.
 
 
 **Description:**  
-EN: Identifies the official name of the service.  
+EN: Identifies the official name of the service.
+  
 FR: Indique le nom officiel du service.
+
 
 
 ---
@@ -2914,8 +2930,10 @@ Ce champ a une longueur maximale de 1800 caractères.
 
 
 **Description:**  
-EN: Provides a brief description of the service, in plain language.  
+EN: Provides a brief description of the service, in plain language.
+  
 FR: Offre une brève description du service, en langage simple.
+
 
 
 ---
@@ -2932,8 +2950,10 @@ Ce champ a une longueur maximale de 1800 caractères.
 
 
 **Description:**  
-EN: Provides a brief description of the service, in plain language.  
+EN: Provides a brief description of the service, in plain language.
+  
 FR: Offre une brève description du service, en langage simple.
+
 
 
 ---
@@ -2947,8 +2967,10 @@ FR: Offre une brève description du service, en langage simple.
 
 
 **Description:**  
-EN: Identifies the service type as outlined in the Guideline on Service and Digital. Multiple values must be separated by a comma (,).  
+EN: Identifies the service type as outlined in the Guideline on Service and Digital. Multiple values must be separated by a comma (,).
+  
 FR: Indique le type de service tel qu'indiqué dans la Ligne directrice sur les services et le numérique. Séparez les entrées par une virgule (,) s’il y en a plusieurs qui s’appliquent.
+
 
 
 ##### Allowed Values (service_type)
@@ -3005,8 +3027,10 @@ FR: Services ciblés axés sur les clients : Répondent aux besoins de clients o
 
 
 **Description:**  
-EN: Indicates whether the service is external or internal to government. Multiple values must be separated by a comma (,).  
+EN: Indicates whether the service is external or internal to government. Multiple values must be separated by a comma (,).
+  
 FR: Indique si le service est offert aux clients externes ou internes au gouvernement. Séparez les entrées par une virgule (,) s’il y en a plusieurs qui s’appliquent.
+
 
 
 ##### Allowed Values (service_scope)
@@ -3032,8 +3056,10 @@ FR: Indique si le service est offert aux clients externes ou internes au gouvern
 
 
 **Description:**  
-EN: Identifies the clients or target groups of the service. Multiple values must be separated by a comma (,).  
+EN: Identifies the clients or target groups of the service. Multiple values must be separated by a comma (,).
+  
 FR: Identifie les clients ou les groupes de services cibles. Séparez les entrées par une virgule (,) s’il y en a plusieurs qui s’appliquent.
+
 
 
 ##### Allowed Values (client_target_groups)
@@ -3062,9 +3088,11 @@ FR: Identifie les clients ou les groupes de services cibles. Séparez les entré
 
 **Description:**  
 EN: Identifies the unique program code associated with program elements for all strategic outcomes, programs, sub-programs, and sub-sub-programs. The Program codes in the government-wide Chart of Accounts can be used.
+
 Corporate planners in the department/agency who are responsible for the Policy on Results can assist in identifying this, if needed. Multiple values must be separated by a comma (,).
   
 FR: Indique le code de programme unique associé aux éléments de programme pour tous les résultats stratégiques, les programmes, les sous-programmes et les sous-sous-programmes. Les codes de programme du Plan comptable à l'échelle de l'administration fédérale peuvent être utilisés.
+
 Les planificateurs ministériels du ministère ou de l'organisme responsables de la Politique sur les résultats peuvent aider à déterminer le code d'identification du programme, au besoin. Séparez les entrées par une virgule (,) s’il y en a plusieurs qui s’appliquent.
 
 
@@ -4353,9 +4381,11 @@ FR: Détermine quels canaux, s'il y a lieu, offrent aux utilisateurs d'un servic
 
 **Description:**  
 EN: An automated decision system is defined in the Directive on Automated Decision-Making and means any technology that either assists or replaces the judgment of human decision-makers, such as those that draw from fields like statistics, linguistics and computer science, and use techniques such as rules-based systems, regression, predictive analytics, machine learning, deep learning, and neural networks.
+
 For the scope of this question, please answer yes if the service uses an automated decision systems to make or assist officers in making administrative decisions, those that affect legal rights, privileges or interests of clients, whether internal or external. When a system is an automated decision system that makes or assists an officer in making, the requirements of the Directive must be met, and an Algorithmic Impact Assessment published. Refer to the Guide on the Scope of the Directive on Automated Decision-Making to learn more about whether the system is in scope of the Directive on Automated Decision-Making. You can also reach out to your department’s Chief Information and Chief Data Offices to learn more about whether the system falls in scope of the Directive.
   
 FR: Un système décisionnel automatisé est défini dans la Directive sur la prise de décisions automatisée et désigne toute technologie qui assiste ou remplace le jugement des décideurs humains, comme ceux qui proviennent de domaines tels que les statistiques, la linguistique et les sciences informatiques, et utilisent des techniques telles que les systèmes basés sur des règles, la régression, l’analytique prédictive, l’apprentissage automatique, l’apprentissage en profondeur et les réseaux neuronaux.
+
 Pour la portée de cette question, veuillez répondre "oui" si le service utilise des systèmes décisionnel automatisé pour prendre ou aider les agents à prendre des décisions administratives, celles qui affectent les droits juridiques, les privilèges ou les intérêts des clients, qu'ils soient internes ou externes. Lorsqu'un système est un système décisionnel automatisé qui prend ou aide un agent à prendre des décisions, les exigences de la Directive doivent être respectées, et une Évaluation de l'incidence algorithmique doit être publiée. Référez-vous au Guide sur la portée de la Directive sur la prise de décisions automatisée pour en savoir plus sur la portée de la Directive sur la prise de décision automatisée. Vous pouvez également contacter les bureaux du Dirigeant principal de l'information et du Dirigeant principal des données de votre ministère pour en savoir plus sur la portée de la Directive.
 
 
@@ -4421,8 +4451,10 @@ FR: Décrivez ce que fait le système. Inclure : le nom ou titre du système, le
 
 
 **Description:**  
-EN: Identifies whether a service fee is collected for the provision of the service.  
+EN: Identifies whether a service fee is collected for the provision of the service.
+  
 FR: Indique si des frais de service sont perçus pour la prestation du service.
+
 
 
 ##### Allowed Values (service_fee)
@@ -4474,8 +4506,10 @@ FR: Indique si un client peut s'inscrire ou s'inscrire à un compte personnel o�
 
 
 **Description:**  
-EN: Identifies whether a client can authenticate their identity online.  
+EN: Identifies whether a client can authenticate their identity online.
+  
 FR: Indique si un client peut confirmer son identité en ligne.
+
 
 
 ##### Allowed Values (os_authentication)
@@ -4500,8 +4534,10 @@ FR: Indique si un client peut confirmer son identité en ligne.
 
 
 **Description:**  
-EN: Identifies whether a client can apply for a service online.  
+EN: Identifies whether a client can apply for a service online.
+  
 FR: Indique si un client peut présenter une demande de service en ligne.
+
 
 
 ##### Allowed Values (os_application)
@@ -4526,8 +4562,10 @@ FR: Indique si un client peut présenter une demande de service en ligne.
 
 
 **Description:**  
-EN: Identifies whether a client can be notified online of the outcome of their request for this service.  
+EN: Identifies whether a client can be notified online of the outcome of their request for this service.
+  
 FR: Indique si un client peut être informé en ligne du résultat de sa demande de ce service.
+
 
 
 ##### Allowed Values (os_decision)
@@ -4552,8 +4590,10 @@ FR: Indique si un client peut être informé en ligne du résultat de sa demande
 
 
 **Description:**  
-EN: Identifies whether a client can receive the service online, perhaps in the form of permits, certificates, money or information.  
+EN: Identifies whether a client can receive the service online, perhaps in the form of permits, certificates, money or information.
+  
 FR: Indique si un client peut recevoir le service en ligne, peut-être sous forme de permis, de certificats, d'argent ou d'information.
+
 
 
 ##### Allowed Values (os_issuance)
@@ -4578,8 +4618,10 @@ FR: Indique si un client peut recevoir le service en ligne, peut-être sous form
 
 
 **Description:**  
-EN: Identifies whether a client can seek resolution to their issues or provide feedback online.  
+EN: Identifies whether a client can seek resolution to their issues or provide feedback online.
+  
 FR: Indique si un client peut demander une résolution à ses problèmes avec le service ou fournir de la rétroaction en ligne.
+
 
 
 ##### Allowed Values (os_issue_resolution_feedback)
@@ -4643,8 +4685,10 @@ FR: Commentaires en français en lien avec les services en ligne - points d'inte
 
 
 **Description:**  
-EN: Identifies the fiscal year when the most recent service review was completed.  
+EN: Identifies the fiscal year when the most recent service review was completed.
+  
 FR: Identifie l’exercice financier lors duquel le plus récent examen de service a été mené.
+
 
 
 ##### Allowed Values (last_service_review)
@@ -4690,8 +4734,10 @@ FR: Identifie l’exercice financier lors duquel le plus récent examen de servi
 
 
 **Description:**  
-EN: Identifies the most recent year in which this service was improved based on client feedback.  
+EN: Identifies the most recent year in which this service was improved based on client feedback.
+  
 FR: Identifie l'exercice financier la plus récente au cours de laquelle ce service a été amélioré en fonction des commentaires des clients.
+
 
 
 ##### Allowed Values (last_service_improvement)
@@ -4738,8 +4784,10 @@ FR: Identifie l'exercice financier la plus récente au cours de laquelle ce serv
 
 
 **Description:**  
-EN: Identifies whether the Social Insurance Number (SIN) is used in the delivery of the service.  
+EN: Identifies whether the Social Insurance Number (SIN) is used in the delivery of the service.
+  
 FR: Indique si le numéro d'assurance sociale (NAS) est utilisé dans la prestation du service.
+
 
 
 ##### Allowed Values (sin_usage)
@@ -4798,9 +4846,11 @@ Cette valeur ne doit pas être négative.
 
 **Description:**  
 EN: Identifies the number of enquiries about the service received in this fiscal year. Note: This field represents only requests for information about the service. Report service requests or applications submitted by telephone in the "telephone applications" field. A value of 0 means no calls were received; ND means no data was collected; and NA means it is not possible to submit telephone enquiries.
+
 Note: This field is not included in 'Total Applications'.
   
 FR: Indique le nombre de demandes d'information reçues par téléphone au cours d'un exercice financier. Remarque: Ce champ indique seulement le nombre de demandes d'information au sujet d'un service. Servez-vous du champ « Nombre de demandes soumises par téléphone » pour les demandes de prestation de service reçues par téléphone. La valeur 0 signifie qu'aucun appel n'a été reçu, ND signifie qu'aucune donnée n'est disponible, et NA signifie qu'il n'est pas possible de présenter des demandes d’information par téléphone.
+
 Remarque : Ce champ n'est pas inclus dans « Nombre total de demandes ».
 
 
@@ -4844,9 +4894,11 @@ Cette valeur ne doit pas être négative.
 
 **Description:**  
 EN: Identifies the number of visits to the service's website in a fiscal year. A value of 0 means there were no visits; ND means there is no data collected website visits; and NA means there is no associated public website.
+
 Note: This field is not included in 'Total Applications'.
   
 FR: Indique le nombre de de visites au site Web du service lors d'un exercice financier. La valeur 0 signifie qu'aucune visite au site Web n’a été enregistrée, aucune donnée (ND) signifie que le nombre de visites n’est pas mesuré, et sans objet (NA) signifie qu’il n’y a aucune site web à visiter.
+
 Remarque : Ce champ n'est pas inclus dans « Nombre total de demandes ».
 
 
@@ -4934,9 +4986,11 @@ Cette valeur ne doit pas être négative.
 
 **Description:**  
 EN: Identifies the number of applications received through email in a fiscal year for the service. A value of 0 means no applications were received for this channel; ND means there is no data collected for this channel; and NA means no applications can be submitted through this channel.
+
 Examples include applications received by email and audits, reviews and evaluations by email.
   
 FR: Indique le nombre de demandes de prestation de service reçues par courriel au cours d'un exercice. La valeur 0 signifie qu'aucune demande n'a été reçue via ce mode de prestation, aucune donnée (ND) signifie qu'aucune donnée n’est disponible, et sans objet (NA) signifie que le service n’est pas offert au moyen de ce mode de prestation.
+
 Il s'agit par exemple des demandes reçues par courriel et des audits, examens et évaluations par courriel.
 
 
@@ -4980,11 +5034,15 @@ Cette valeur ne doit pas être négative.
 
 **Description:**  
 EN: Identifies the number of applications received through other channels not listed in a fiscal year for the service. A value of 0 means no applications were received for this channel; ND means there is no data collected for this channel; and NA means no applications can be submitted through this channel.
+
 If service volumes are not tracked by channel, please include service volumes in this field. As well, please include in this field volumes for funding allocations without applications or other services that do not require applications (e.g. medical screening at intake, investigations, hearings, advice) or which do not disaggregate service demand by delivery channel.
+
 Note: Volumes reported in each channel should be mutually exclusive. Do not report the same application or interaction in more than one channel.
   
 FR: Indique le nombre de demandes de prestation de service reçues par des modes de prestations qui ne sont pas énumérés dans ce gabarit au cours d'un exercice. La valeur 0 signifie qu'aucune demande n'a été reçue via ce mode de prestation, aucune donnée (ND) signifie qu'aucune donnée n’est disponible, et sans objet (NA) signifie que le service n’est pas offert au moyen de ce mode de prestation.
+
 Si les volumes de service ne sont pas suivis par canal, veuillez inclure les volumes de service dans ce champ. De même, veuillez inclure dans ce champ les volumes d'allocations de fonds sans demandes ou d'autres services qui ne nécessitent pas de demandes (p. ex., examen médical à l'admission, enquêtes, audiences, conseils) ou qui ne ventilent pas la demande de service par canal de prestation.
+
 Remarque : les volumes déclarés dans chaque canal doivent s'exclure mutuellement. Ne déclarez pas la même demande ou interaction dans plus d'un canal.
 
 
@@ -5031,8 +5089,10 @@ FR: Fournit de l'espace supplémentaire pour les commentaires relatifs aux rense
 
 
 **Description:**  
-EN: Identifies the departmental webpage where the service is described and/or accessed.  
+EN: Identifies the departmental webpage where the service is described and/or accessed.
+  
 FR: Indique la page Web du ministère où le service est décrit ou peut être lancé.
+
 
 
 ---
@@ -5045,8 +5105,10 @@ FR: Indique la page Web du ministère où le service est décrit ou peut être l
 
 
 **Description:**  
-EN: Identifies the departmental webpage where the service is described and/or accessed.  
+EN: Identifies the departmental webpage where the service is described and/or accessed.
+  
 FR: Indique la page Web du ministère où le service est décrit ou peut être lancé.
+
 
 
 ---
@@ -5061,20 +5123,25 @@ FR: Indique la page Web du ministère où le service est décrit ou peut être l
 |----------|-----------------|------|----------|-----------|---------|------------------|
 | `fiscal_yr` | Fiscal Year / Exercice financier | `text` | Yes |  | fiscal_yr | Identifies the fiscal year (April 1 to March 31) during which service activitie… |
 | `service_id` | Service ID Number / Numéro d&#39;identification du service | `text` | Yes |  | service_id | The unique number assigned to a service in the inventory to make it easier to r… |
-| `service_name_en` | Service Name (English) / Nom du service (anglais) | `text` | Yes |  |  | Identifies the official name of the service. |
-| `service_name_fr` | Service Name (French) / Nom du service (français) | `text` | Yes |  |  | Identifies the official name of the service. |
+| `service_name_en` | Service Name (English) / Nom du service (anglais) | `text` | Yes |  |  | Identifies the official name of the service.
+ |
+| `service_name_fr` | Service Name (French) / Nom du service (français) | `text` | Yes |  |  | Identifies the official name of the service.
+ |
 | `service_standard_id` | Service Standard ID / Numéro d&#39;identification de la norme relative aux services | `text` | Yes |  |  | Identifies the unique number assigned to each service standard for that service… |
 | `service_standard_en` | Service Standard (English) / Norme relative aux services (anglais) | `text` | Yes |  |  | Identifies the service standard related to a particular service. See Guideline … |
 | `service_standard_fr` | Service Standard (French) / Norme relative aux services (français) | `text` | Yes |  |  | Identifies the service standard related to a particular service. See Guideline … |
 | `type` | Service Standard Type / Type de norme relative aux services | `text` | Yes |  | type | Identifies the type of service standard as defined in the Guideline on Service … |
-| `channel` | Service Standard Channel / Mode de prestation de la norme de service | `text` | Yes |  | channel | Identifies the service channel to which the service standard applies |
+| `channel` | Service Standard Channel / Mode de prestation de la norme de service | `text` | Yes |  | channel | Identifies the service channel to which the service standard applies
+ |
 | `channel_comments_en` | Comments on the service standard channel (English) / Commentaires sur le mode de prestation de la norme de service (anglais) | `text` | No |  |  | Comments related to the service standard channel and provides explanation of "O… |
 | `channel_comments_fr` | Comments on the service standard channel (French) / Commentaires sur le mode de prestation de la norme de service (Francais) | `text` | No |  |  | Comments related to the service standard channel and provides explanation of "O… |
 | `target` | Service Standard Target / Cible de la norme relative aux services | `numeric` | No |  |  | The frequency that the organization expects to meet service standard (reported … |
 | `volume_meeting_target` | Business Volume That Met Service Standard Target / Volume d&#39;activités qui respectent la norme de service | `bigint` | No |  |  | Identifies the number of final outputs issued appropriate to the service (eg. p… |
 | `total_volume` | Total Volume / Volumes totaux | `bigint` | No |  |  | Identifies the total number of final outputs issued appropriate to the service … |
-| `comments_en` | Comments on the service standard in general (English) / Commentaires sur la norme de service en général (anglais) | `text` | No |  |  | Comments related to the service standard in general. |
-| `comments_fr` | Comments on the service standard in general (French) / Commentaires sur la norme de service en général (français) | `text` | No |  |  | Comments related to the service standard in general. |
+| `comments_en` | Comments on the service standard in general (English) / Commentaires sur la norme de service en général (anglais) | `text` | No |  |  | Comments related to the service standard in general.
+ |
+| `comments_fr` | Comments on the service standard in general (French) / Commentaires sur la norme de service en général (français) | `text` | No |  |  | Comments related to the service standard in general.
+ |
 | `standards_targets_uri_en` | URL to Service Standards and Targets (English) / URL vers les normes de service et les cibles (anglais) | `text` | Yes |  |  | Identifies the departmental webpage (Canada.ca) where the service standards and… |
 | `standards_targets_uri_fr` | URL to Service Standards and Targets (French) / URL vers les normes de service et les cibles (français) | `text` | Yes |  |  | Identifies the departmental webpage (Canada.ca) where the service standards and… |
 | `performance_results_uri_en` | URL to Real-Time Performance Results (English) / URL aux résultats de rendement en temps réel (anglais) | `text` | No |  |  | Identifies the departmental webpage where the real-time performance results for… |
@@ -5137,8 +5204,10 @@ Ce champ ne peut pas contenir de virgules.
 
 
 **Description:**  
-EN: The unique number assigned to a service in the inventory to make it easier to refer to specific services.  
+EN: The unique number assigned to a service in the inventory to make it easier to refer to specific services.
+  
 FR: Le numéro unique attribué à un service dans le répertoire afin de faciliter le référencement à des services précis.
+
 
 
 ##### Allowed Values (service_id)
@@ -7889,8 +7958,10 @@ Ce champ a une longueur maximale de 350 caractères.
 
 
 **Description:**  
-EN: Identifies the official name of the service.  
+EN: Identifies the official name of the service.
+  
 FR: Indique le nom officiel du service.
+
 
 
 ---
@@ -7907,8 +7978,10 @@ Ce champ a une longueur maximale de 350 caractères.
 
 
 **Description:**  
-EN: Identifies the official name of the service.  
+EN: Identifies the official name of the service.
+  
 FR: Indique le nom officiel du service.
+
 
 
 ---
@@ -8011,8 +8084,10 @@ FR: Indique le type de norme de service défini selon la Ligne directrice sur le
 
 
 **Description:**  
-EN: Identifies the service channel to which the service standard applies  
+EN: Identifies the service channel to which the service standard applies
+  
 FR: Indique le mode de prestation de service à laquelle s'applique la norme de service
+
 
 
 ##### Allowed Values (channel)
@@ -8040,8 +8115,10 @@ FR: Indique le mode de prestation de service à laquelle s'applique la norme de 
 
 
 **Description:**  
-EN: Comments related to the service standard channel and provides explanation of "Other" channel selection.  
+EN: Comments related to the service standard channel and provides explanation of "Other" channel selection.
+  
 FR: Commentaires en lien au mode de prestation de la norme de service et fournit une explication de la sélection des modes de prestation « Autre ».
+
 
 
 ---
@@ -8054,8 +8131,10 @@ FR: Commentaires en lien au mode de prestation de la norme de service et fournit
 
 
 **Description:**  
-EN: Comments related to the service standard channel and provides explanation of "Other" channel selection.  
+EN: Comments related to the service standard channel and provides explanation of "Other" channel selection.
+  
 FR: Commentaires en lien au mode de prestation de la norme de service et fournit une explication de la sélection des modes de prestation « Autre ».
+
 
 
 ---
@@ -8068,8 +8147,10 @@ FR: Commentaires en lien au mode de prestation de la norme de service et fournit
 
 
 **Description:**  
-EN: The frequency that the organization expects to meet service standard (reported as a percentage).  
+EN: The frequency that the organization expects to meet service standard (reported as a percentage).
+  
 FR: Fréquence à laquelle l'organisation s'attend à respecter la norme de service (exprimée en pourcentage).
+
 
 
 ---
@@ -8118,8 +8199,10 @@ FR: Indique le nombre total d'opérations de service effectuées (p. ex. les pai
 
 
 **Description:**  
-EN: Comments related to the service standard in general.  
+EN: Comments related to the service standard in general.
+  
 FR: Commentaires en lien à la norme de service en general.
+
 
 
 ---
@@ -8132,8 +8215,10 @@ FR: Commentaires en lien à la norme de service en general.
 
 
 **Description:**  
-EN: Comments related to the service standard in general.  
+EN: Comments related to the service standard in general.
+  
 FR: Commentaires en lien à la norme de service en general.
+
 
 
 ---
@@ -8150,8 +8235,10 @@ Ce champ a une longueur maximale de 1500 caractères.
 
 
 **Description:**  
-EN: Identifies the departmental webpage (Canada.ca) where the service standards and targets are published.  
+EN: Identifies the departmental webpage (Canada.ca) where the service standards and targets are published.
+  
 FR: Indique la page Web ministérielle (Canada.ca) où les normes de service et les cibles sont publiées.
+
 
 
 ---
@@ -8168,8 +8255,10 @@ Ce champ a une longueur maximale de 1500 caractères.
 
 
 **Description:**  
-EN: Identifies the departmental webpage (Canada.ca) where the service standards and targets are published.  
+EN: Identifies the departmental webpage (Canada.ca) where the service standards and targets are published.
+  
 FR: Indique la page Web ministérielle (Canada.ca) où les normes de service et les cibles sont publiées.
+
 
 
 ---
@@ -8182,8 +8271,10 @@ FR: Indique la page Web ministérielle (Canada.ca) où les normes de service et 
 
 
 **Description:**  
-EN: Identifies the departmental webpage where the real-time performance results for a service are published.  
+EN: Identifies the departmental webpage where the real-time performance results for a service are published.
+  
 FR: Indique la page Web (en anglais) sur laquelle les résultats de rendement en temps réel d'un service sont publiés.
+
 
 
 ---
@@ -8196,8 +8287,10 @@ FR: Indique la page Web (en anglais) sur laquelle les résultats de rendement en
 
 
 **Description:**  
-EN: Identifies the departmental webpage where the real-time performance results for a service are published.  
+EN: Identifies the departmental webpage where the real-time performance results for a service are published.
+  
 FR: Indique la page Web (en anglais) sur laquelle les résultats de rendement en temps réel d'un service sont publiés.
+
 
 
 ---
@@ -8214,9 +8307,9 @@ FR: Indique la page Web (en anglais) sur laquelle les résultats de rendement en
 
 ### Generation Metadata
 
-- Generated: 2026-12-06T05:55:44 (UTC)
+- Generated: 2026-12-13T11:47:59 (UTC)
 - Source: dictionaries/service.json
-- Commit: `7fd6fe5`
+- Commit: `a912f50`
 - Tool Version: simple-1
 
 ### Validation

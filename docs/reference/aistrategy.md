@@ -2,9 +2,9 @@
 # AI Strategy Implementation Tracker / Outil de suivi de la mise en œuvre de la stratégie en matière d'IA
 
 **Dataset Type:** `aistrategy`  
-**Last Generated:** 2026-12-06T05:55:49 (UTC)  
+**Last Generated:** 2026-12-13T11:48:11 (UTC)  
 **Source:** dictionaries/aistrategy.json  
-**Commit:** `7fd6fe5`
+**Commit:** `a912f50`
 
 Access, upload and modify the AI Strategy Implementation Tracker for your organization / Accédez, téléchargez et modifiez l'outil de la mise en œuvre de la stratégie en matière d'IA pour votre organisation
 
@@ -26,18 +26,30 @@ Access, upload and modify the AI Strategy Implementation Tracker for your organi
 | Field ID | Label (EN / FR) | Type | Required | Max Chars | Choices | Description (EN) |
 |----------|-----------------|------|----------|-----------|---------|------------------|
 | `ref_number` | Reference Number / Numéro de référence | `text` | Yes |  |  | The unique number assigned to a service using AI to make it easier to refer to … |
-| `reporting_period` | Reporting Period / Période de déclaration | `text` | Yes |  | reporting_period | Year and month of the update |
-| `priority_area` | Priority Area / Domaine Prioritaire | `text` | Yes |  | priority_area | The strategic focus area within the AI Strategy Implementation |
-| `key_action` | Key Action / Action Clé | `text` | Yes |  | key_action | The key action described in the AI Strategy |
-| `sub_action` | Strategic sub-action / Sous-action stratégique | `text` | Yes |  | sub_action | Specific sub-action under the AI Strategy |
-| `activity` | Activity / Activité | `text` | Yes |  | activity | Activity in support of the AI Strategy |
-| `description_en` | Description (English) / Description (anglais) | `text` | No |  |  | Operational description in the AI Strategy |
-| `description_fr` | Description (French) / Description (français) | `text` | No |  |  | Operational description in the AI Strategy |
-| `expected_completion` | Expected Completion / Achèvement attendu | `text` | Yes |  | expected_completion | Completion of activity |
-| `lead_department` | Lead Department(s) / Ministère(s) responsable(s) | `_text` | Yes |  | lead_department | Primary departments involved |
-| `status` | Status / État | `text` | Yes |  | status | AI Strategy tracker status |
-| `progress_en` | Progress Made (English) / Progrès réalisés (anglais) | `text` | No |  |  | Describes any progress made |
-| `progress_fr` | Progress Made (French) / Progrès réalisés (français) | `text` | No |  |  | Describes any progress made |
+| `reporting_period` | Reporting Period / Période de déclaration | `text` | Yes |  | reporting_period | Year and month of the update
+ |
+| `priority_area` | Priority Area / Domaine Prioritaire | `text` | Yes |  | priority_area | The strategic focus area within the AI Strategy Implementation
+ |
+| `key_action` | Key Action / Action Clé | `text` | Yes |  | key_action | The key action described in the AI Strategy
+ |
+| `sub_action` | Strategic sub-action / Sous-action stratégique | `text` | Yes |  | sub_action | Specific sub-action under the AI Strategy
+ |
+| `activity` | Activity / Activité | `text` | Yes |  | activity | Activity in support of the AI Strategy
+ |
+| `description_en` | Description (English) / Description (anglais) | `text` | No |  |  | Operational description in the AI Strategy
+ |
+| `description_fr` | Description (French) / Description (français) | `text` | No |  |  | Operational description in the AI Strategy
+ |
+| `expected_completion` | Expected Completion / Achèvement attendu | `text` | Yes |  | expected_completion | Completion of activity
+ |
+| `lead_department` | Lead Department(s) / Ministère(s) responsable(s) | `_text` | Yes |  | lead_department | Primary departments involved
+ |
+| `status` | Status / État | `text` | Yes |  | status | AI Strategy tracker status
+ |
+| `progress_en` | Progress Made (English) / Progrès réalisés (anglais) | `text` | No |  |  | Describes any progress made
+ |
+| `progress_fr` | Progress Made (French) / Progrès réalisés (français) | `text` | No |  |  | Describes any progress made
+ |
 
 
 **Legend:** *Required* = must appear in uploads; *Choices* = enumerated allowed values (shows choice set name when multiple sets exist).
@@ -57,8 +69,10 @@ Ce champ ne peut pas contenir de virgules.
 
 
 **Description:**  
-EN: The unique number assigned to a service using AI to make it easier to refer to specific services.  
+EN: The unique number assigned to a service using AI to make it easier to refer to specific services.
+  
 FR: Le numéro unique attribué à un service à l'aide de l'IA pour faciliter le référencement à des services précis.
+
 
 
 ---
@@ -72,8 +86,10 @@ FR: Le numéro unique attribué à un service à l'aide de l'IA pour faciliter l
 
 
 **Description:**  
-EN: Year and month of the update  
+EN: Year and month of the update
+  
 FR: Année et mois de la mise à jour
+
 
 
 ##### Allowed Values (reporting_period)
@@ -103,8 +119,10 @@ FR: Année et mois de la mise à jour
 
 
 **Description:**  
-EN: The strategic focus area within the AI Strategy Implementation  
+EN: The strategic focus area within the AI Strategy Implementation
+  
 FR: Le domaine d'action stratégique dans le cadre de la mise en œuvre de la stratégie en matière d'IA
+
 
 
 ##### Allowed Values (priority_area)
@@ -130,8 +148,10 @@ FR: Le domaine d'action stratégique dans le cadre de la mise en œuvre de la st
 
 
 **Description:**  
-EN: The key action described in the AI Strategy  
+EN: The key action described in the AI Strategy
+  
 FR: L'action clé décrite dans la stratégie en matière d'IA
+
 
 
 ##### Allowed Values (key_action)
@@ -165,8 +185,10 @@ FR: L'action clé décrite dans la stratégie en matière d'IA
 
 
 **Description:**  
-EN: Specific sub-action under the AI Strategy  
+EN: Specific sub-action under the AI Strategy
+  
 FR: Sous-action spécifique dans le cadre de la stratégie d'IA
+
 
 
 ##### Allowed Values (sub_action)
@@ -222,8 +244,10 @@ FR: Sous-action spécifique dans le cadre de la stratégie d'IA
 
 
 **Description:**  
-EN: Activity in support of the AI Strategy  
+EN: Activity in support of the AI Strategy
+  
 FR: Activité de soutien à la stratégie en matière d'IA
+
 
 
 ##### Allowed Values (activity)
@@ -302,8 +326,10 @@ FR: Activité de soutien à la stratégie en matière d'IA
 
 
 **Description:**  
-EN: Operational description in the AI Strategy  
+EN: Operational description in the AI Strategy
+  
 FR: Description opérationnelle de la stratégie en matière d'IA
+
 
 
 ---
@@ -316,8 +342,10 @@ FR: Description opérationnelle de la stratégie en matière d'IA
 
 
 **Description:**  
-EN: Operational description in the AI Strategy  
+EN: Operational description in the AI Strategy
+  
 FR: Description opérationnelle de la stratégie en matière d'IA
+
 
 
 ---
@@ -331,8 +359,10 @@ FR: Description opérationnelle de la stratégie en matière d'IA
 
 
 **Description:**  
-EN: Completion of activity  
+EN: Completion of activity
+  
 FR: Achèvement de l'activité
+
 
 
 ##### Allowed Values (expected_completion)
@@ -362,8 +392,10 @@ FR: Achèvement de l'activité
 
 
 **Description:**  
-EN: Primary departments involved  
+EN: Primary departments involved
+  
 FR: Principaux départements concernés
+
 
 
 ##### Allowed Values (lead_department)
@@ -396,8 +428,10 @@ FR: Principaux départements concernés
 
 
 **Description:**  
-EN: AI Strategy tracker status  
+EN: AI Strategy tracker status
+  
 FR: Statut du tracker de la stratégie IA
+
 
 
 ##### Allowed Values (status)
@@ -421,8 +455,10 @@ FR: Statut du tracker de la stratégie IA
 
 
 **Description:**  
-EN: Describes any progress made  
+EN: Describes any progress made
+  
 FR: Décrit les progrès réalisés
+
 
 
 ---
@@ -435,8 +471,10 @@ FR: Décrit les progrès réalisés
 
 
 **Description:**  
-EN: Describes any progress made  
+EN: Describes any progress made
+  
 FR: Décrit les progrès réalisés
+
 
 
 ---
@@ -453,9 +491,9 @@ FR: Décrit les progrès réalisés
 
 ### Generation Metadata
 
-- Generated: 2026-12-06T05:55:49 (UTC)
+- Generated: 2026-12-13T11:48:11 (UTC)
 - Source: dictionaries/aistrategy.json
-- Commit: `7fd6fe5`
+- Commit: `a912f50`
 - Tool Version: simple-1
 
 ### Validation

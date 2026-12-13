@@ -2,9 +2,9 @@
 # Proactive Publication - Use of Administrative Aircraft / Publication proactive - Utilisation des avions d'affaires
 
 **Dataset Type:** `adminaircraft`  
-**Last Generated:** 2026-12-06T05:55:45 (UTC)  
+**Last Generated:** 2026-12-13T11:48:02 (UTC)  
 **Source:** dictionaries/adminaircraft.json  
-**Commit:** `7fd6fe5`
+**Commit:** `a912f50`
 
 Access, upload and modify government administrative aircraft use / Accès, téléversement et modifications des rapports sur la utilisation des avions d'affaires
 
@@ -26,17 +26,24 @@ Access, upload and modify government administrative aircraft use / Accès, tél�
 | Field ID | Label (EN / FR) | Type | Required | Max Chars | Choices | Description (EN) |
 |----------|-----------------|------|----------|-----------|---------|------------------|
 | `reference_number` | Reference Number / Numéro de référence | `text` | Yes |  |  | This field is populated by the user with the reference number of the trip. This… |
-| `minister` | Title of Minister / Titre du ministre | `text` | Yes |  | minister | This field will display the title of the Minister who requested the trip. |
+| `minister` | Title of Minister / Titre du ministre | `text` | Yes |  | minister | This field will display the title of the Minister who requested the trip.
+ |
 | `purpose_en` | Purpose of the trip (English) / But du voyage (anglais) | `text` | Yes |  |  | A description of the reason for the government trip in question. The descriptio… |
 | `purpose_fr` | Purpose of the trip (French) / But du voyage (français) | `text` | Yes |  |  | A description, in French, of the reason for the government trip in question. Th… |
-| `start_date` | Travel start date / Date du début du voyage | `date` | Yes |  |  | The date the travel started. |
-| `end_date` | Travel end date / Date de fin du voyage | `date` | Yes |  |  | The date the travel ended (can be the same as travel start date). |
+| `start_date` | Travel start date / Date du début du voyage | `date` | Yes |  |  | The date the travel started.
+ |
+| `end_date` | Travel end date / Date de fin du voyage | `date` | Yes |  |  | The date the travel ended (can be the same as travel start date).
+ |
 | `locations_en` | Location(s) visited (English) / Endroit(s) visité (anglais) | `text` | Yes |  |  | To include names of all places visited to conduct government business during th… |
 | `locations_fr` | Location(s) visited (French) / Endroit(s) visité (français) | `text` | Yes |  |  | To include names of all places visited to conduct government business during th… |
-| `hours` | Number of hours flown / Le nombre d’heures de vol | `numeric` | Yes |  |  | The number of hours flown. |
-| `passengers` | Passenger names / Nom des passagers | `text` | Yes |  |  | Full list of flight passengers. (Comma seperated) |
-| `additional_information_en` | Additional Information (English) / Renseignements supplémentaires (anglais) | `text` | No |  |  | This field will display any additional information, as deemed necessary, in English. |
-| `additional_information_fr` | Additional Information (French) / Renseignements supplémentaires (français) | `text` | No |  |  | This field will display any additional information, as deemed necessary, in French. |
+| `hours` | Number of hours flown / Le nombre d’heures de vol | `numeric` | Yes |  |  | The number of hours flown.
+ |
+| `passengers` | Passenger names / Nom des passagers | `text` | Yes |  |  | Full list of flight passengers. (Comma seperated)
+ |
+| `additional_information_en` | Additional Information (English) / Renseignements supplémentaires (anglais) | `text` | No |  |  | This field will display any additional information, as deemed necessary, in English.
+ |
+| `additional_information_fr` | Additional Information (French) / Renseignements supplémentaires (français) | `text` | No |  |  | This field will display any additional information, as deemed necessary, in French.
+ |
 
 
 **Legend:** *Required* = must appear in uploads; *Choices* = enumerated allowed values (shows choice set name when multiple sets exist).
@@ -52,8 +59,10 @@ Access, upload and modify government administrative aircraft use / Accès, tél�
 
 
 **Description:**  
-EN: This field is populated by the user with the reference number of the trip. This number is a mandatory system requirement when publishing a template.  
+EN: This field is populated by the user with the reference number of the trip. This number is a mandatory system requirement when publishing a template.
+  
 FR: Ce champ est rempli par l’utilisateur avec le numéro de référence du voyage. Le numéro est une exigence de système obligatoire pour la publication d’un modèle.
+
 
 
 ---
@@ -67,8 +76,10 @@ FR: Ce champ est rempli par l’utilisateur avec le numéro de référence du vo
 
 
 **Description:**  
-EN: This field will display the title of the Minister who requested the trip.  
+EN: This field will display the title of the Minister who requested the trip.
+  
 FR: Ce champ affichera le titre du ministre qui a demandé le voyage.
+
 
 
 ##### Allowed Values (minister)
@@ -204,8 +215,10 @@ FR: Ce champ affichera le titre du ministre qui a demandé le voyage.
 
 
 **Description:**  
-EN: A description of the reason for the government trip in question. The description should be succinct (one line if possible) and provide users with a general sense of the trip's purpose. Use of acronyms should be avoided, in English.  
+EN: A description of the reason for the government trip in question. The description should be succinct (one line if possible) and provide users with a general sense of the trip's purpose. Use of acronyms should be avoided, in English.
+  
 FR: Description de la raison du voyage, en anglais, en service commandé visé. La description doit être brève (une ligne dans la mesure du possible) et donner une indication générale aux utilisateurs du but du voyage. Il faut éviter d’utiliser des acronymes.
+
 
 
 ---
@@ -218,8 +231,10 @@ FR: Description de la raison du voyage, en anglais, en service commandé visé. 
 
 
 **Description:**  
-EN: A description, in French, of the reason for the government trip in question. The description should be succinct (one line if possible) and provide users with a general sense of the trip's purpose. Use of acronyms should be avoided, in French  
+EN: A description, in French, of the reason for the government trip in question. The description should be succinct (one line if possible) and provide users with a general sense of the trip's purpose. Use of acronyms should be avoided, in French
+  
 FR: Description de la raison du voyage, en français, en service commandé visé. La description doit être brève (une ligne dans la mesure du possible) et donner une indication générale aux utilisateurs du but du voyage. Il faut éviter d’utiliser des acronymes.
+
 
 
 ---
@@ -232,8 +247,10 @@ FR: Description de la raison du voyage, en français, en service commandé visé
 
 
 **Description:**  
-EN: The date the travel started.  
+EN: The date the travel started.
+  
 FR: Date du début du voyage.
+
 
 
 ---
@@ -246,8 +263,10 @@ FR: Date du début du voyage.
 
 
 **Description:**  
-EN: The date the travel ended (can be the same as travel start date).  
+EN: The date the travel ended (can be the same as travel start date).
+  
 FR: Date de fin du voyage (peut être la même date que la date du début du voyage).
+
 
 
 ---
@@ -260,8 +279,10 @@ FR: Date de fin du voyage (peut être la même date que la date du début du voy
 
 
 **Description:**  
-EN: To include names of all places visited to conduct government business during the trip in question, in English. (separate multiple locations with semicolons)  
+EN: To include names of all places visited to conduct government business during the trip in question, in English. (separate multiple locations with semicolons)
+  
 FR: Cette zone indique, en anglais, le nom de tous les lieux qui ont été visités dans le cadre du voyage en question réalisé pour le compte du gouvernement. (séparer plusieurs emplacements avec des points-virgules)
+
 
 
 ---
@@ -274,8 +295,10 @@ FR: Cette zone indique, en anglais, le nom de tous les lieux qui ont été visit
 
 
 **Description:**  
-EN: To include names of all places visited to conduct government business during the trip in question, in french. (separate multiple locations with semicolons)  
+EN: To include names of all places visited to conduct government business during the trip in question, in french. (separate multiple locations with semicolons)
+  
 FR: Cette zone indique, en français, le nom de tous les lieux qui ont été visités dans le cadre du voyage en question réalisé pour le compte du gouvernement. (séparer plusieurs emplacements avec des points-virgules)
+
 
 
 ---
@@ -288,8 +311,10 @@ FR: Cette zone indique, en français, le nom de tous les lieux qui ont été vis
 
 
 **Description:**  
-EN: The number of hours flown.  
+EN: The number of hours flown.
+  
 FR: Le nombre d’heures de vol.
+
 
 
 ---
@@ -302,8 +327,10 @@ FR: Le nombre d’heures de vol.
 
 
 **Description:**  
-EN: Full list of flight passengers. (Comma seperated)  
+EN: Full list of flight passengers. (Comma seperated)
+  
 FR: Liste complète des passagers du vol. (séparées par des virgules)
+
 
 
 ---
@@ -316,8 +343,10 @@ FR: Liste complète des passagers du vol. (séparées par des virgules)
 
 
 **Description:**  
-EN: This field will display any additional information, as deemed necessary, in English.  
+EN: This field will display any additional information, as deemed necessary, in English.
+  
 FR: Ce champ affichera tout renseignement supplémentaire, en anglais, selon les besoins.
+
 
 
 ---
@@ -330,8 +359,10 @@ FR: Ce champ affichera tout renseignement supplémentaire, en anglais, selon les
 
 
 **Description:**  
-EN: This field will display any additional information, as deemed necessary, in French.  
+EN: This field will display any additional information, as deemed necessary, in French.
+  
 FR: Ce champ affichera tout renseignement supplémentaire, en français, selon les besoins.
+
 
 
 ---
@@ -348,9 +379,9 @@ FR: Ce champ affichera tout renseignement supplémentaire, en français, selon l
 
 ### Generation Metadata
 
-- Generated: 2026-12-06T05:55:45 (UTC)
+- Generated: 2026-12-13T11:48:02 (UTC)
 - Source: dictionaries/adminaircraft.json
-- Commit: `7fd6fe5`
+- Commit: `a912f50`
 - Tool Version: simple-1
 
 ### Validation

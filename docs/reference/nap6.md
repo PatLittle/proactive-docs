@@ -2,9 +2,9 @@
 # 6th National Action Plan on Open Government Tracker / Outil de suivi pour le 6ᵉ Plan d'action national pour un gouvernement ouvert
 
 **Dataset Type:** `nap6`  
-**Last Generated:** 2026-12-06T05:55:47 (UTC)  
+**Last Generated:** 2026-12-13T11:48:06 (UTC)  
 **Source:** dictionaries/nap6.json  
-**Commit:** `7fd6fe5`
+**Commit:** `a912f50`
 
 Access, upload and modify the National Action Plan on Open Government Tracker for your organization / Accès, téléversement et Modifier le outil de suivi pour le Plan d'action national pour un gouvernement ouvert pour votre organisation
 
@@ -25,17 +25,24 @@ Access, upload and modify the National Action Plan on Open Government Tracker fo
 
 | Field ID | Label (EN / FR) | Type | Required | Max Chars | Choices | Description (EN) |
 |----------|-----------------|------|----------|-----------|---------|------------------|
-| `reporting_period` | Reporting Period / Période de déclaration | `text` | Yes |  | reporting_period | Year and month of the update |
-| `commitments` | Commitments / Engagements | `text` | Yes |  | commitments | The 4 commitments in the 2025-2029 National Action Plan on Open Government |
-| `milestones` | Milestones / Jalons | `text` | Yes |  | milestones | This list contains milestones that correspond to the chosen commitment |
-| `indicators` | Indicators / Indicateurs | `text` | Yes |  | indicators | The indicators related to the chosen milestone |
-| `status` | Status / État | `text` | Yes |  | status | Indicate the current status of the commitment |
+| `reporting_period` | Reporting Period / Période de déclaration | `text` | Yes |  | reporting_period | Year and month of the update
+ |
+| `commitments` | Commitments / Engagements | `text` | Yes |  | commitments | The 4 commitments in the 2025-2029 National Action Plan on Open Government
+ |
+| `milestones` | Milestones / Jalons | `text` | Yes |  | milestones | This list contains milestones that correspond to the chosen commitment
+ |
+| `indicators` | Indicators / Indicateurs | `text` | Yes |  | indicators | The indicators related to the chosen milestone
+ |
+| `status` | Status / État | `text` | Yes |  | status | Indicate the current status of the commitment
+ |
 | `progress_en` | Progress during reporting period (English) / Progrès au cours du  période de déclaration (anglais) | `text` | Yes |  |  | 1-3 bullets outlining progress made during the most recent reportnig period. If… |
 | `progress_fr` | Progress during reporting period (French) / Progrès au cours du période de déclaration (français) | `text` | Yes |  |  | 1-3 bullets outlining progress made during the most recent reporting period. If… |
 | `evidence_en` | Evidence of progress (English) / Preuve de progrès (anglais) | `text` | No |  |  | Any supporting evidence to demonstrate the progress you have made. This could i… |
 | `evidence_fr` | Evidence of progress (French) / Preuve de progrès (français) | `text` | No |  |  | Any supporting evidence to demonstrate the progress you have made. This could i… |
-| `challenges_en` | Challenges (English) / Défis (anglais) | `text` | No |  |  | Describe any challenges faced, in English |
-| `challenges_fr` | Challenges (French) / Défis (français) | `text` | No |  |  | Describe any challenges faced, in French |
+| `challenges_en` | Challenges (English) / Défis (anglais) | `text` | No |  |  | Describe any challenges faced, in English
+ |
+| `challenges_fr` | Challenges (French) / Défis (français) | `text` | No |  |  | Describe any challenges faced, in French
+ |
 
 
 **Legend:** *Required* = must appear in uploads; *Choices* = enumerated allowed values (shows choice set name when multiple sets exist).
@@ -51,8 +58,10 @@ Access, upload and modify the National Action Plan on Open Government Tracker fo
 
 
 **Description:**  
-EN: Year and month of the update  
+EN: Year and month of the update
+  
 FR: Année et mois de la mise à jour
+
 
 
 ##### Allowed Values (reporting_period)
@@ -82,8 +91,10 @@ FR: Année et mois de la mise à jour
 
 
 **Description:**  
-EN: The 4 commitments in the 2025-2029 National Action Plan on Open Government  
+EN: The 4 commitments in the 2025-2029 National Action Plan on Open Government
+  
 FR: Les 4 engagements dans le Plan d'action national du Canada pour un gouvernement ouvert de 2025-2029
+
 
 
 ##### Allowed Values (commitments)
@@ -108,8 +119,10 @@ FR: Les 4 engagements dans le Plan d'action national du Canada pour un gouvernem
 
 
 **Description:**  
-EN: This list contains milestones that correspond to the chosen commitment  
+EN: This list contains milestones that correspond to the chosen commitment
+  
 FR: Cette liste contient des jalons correspondant à l'engagement choisi
+
 
 
 ##### Allowed Values (milestones)
@@ -149,8 +162,10 @@ FR: Cette liste contient des jalons correspondant à l'engagement choisi
 
 
 **Description:**  
-EN: The indicators related to the chosen milestone  
+EN: The indicators related to the chosen milestone
+  
 FR: Les indicateurs liés au jalon choisi
+
 
 
 ##### Allowed Values (indicators)
@@ -236,8 +251,10 @@ FR: Les indicateurs liés au jalon choisi
 
 
 **Description:**  
-EN: Indicate the current status of the commitment  
+EN: Indicate the current status of the commitment
+  
 FR: Indiquer l'état actuel de l'engagement
+
 
 
 ##### Allowed Values (status)
@@ -261,8 +278,10 @@ FR: Indiquer l'état actuel de l'engagement
 
 
 **Description:**  
-EN: 1-3 bullets outlining progress made during the most recent reportnig period. If no progress has been made, please write "NIL"  
+EN: 1-3 bullets outlining progress made during the most recent reportnig period. If no progress has been made, please write "NIL"
+  
 FR: 1-3 balles décrivant les progrès réalisés au cours dupériode de déclaration. Si aucun progrès n'a été réalisé, veuillez écrire "NIL"
+
 
 
 ---
@@ -274,8 +293,10 @@ FR: 1-3 balles décrivant les progrès réalisés au cours dupériode de déclar
 
 
 **Description:**  
-EN: 1-3 bullets outlining progress made during the most recent reporting period. If no progress has been made, please write "NUL"  
+EN: 1-3 bullets outlining progress made during the most recent reporting period. If no progress has been made, please write "NUL"
+  
 FR: 1-3 balles décrivant les progrès réalisés au cours du dernier période de déclaration. Si aucun progrès n'a été réalisé, veuillez écrire "NUL"
+
 
 
 ---
@@ -287,8 +308,10 @@ FR: 1-3 balles décrivant les progrès réalisés au cours du dernier période d
 
 
 **Description:**  
-EN: Any supporting evidence to demonstrate the progress you have made. This could include websites, links to documents, or other information.  
+EN: Any supporting evidence to demonstrate the progress you have made. This could include websites, links to documents, or other information.
+  
 FR: Toute preuve à l'appui pour démontrer les progrès que vous avez accomplis. Cela peut inclure des sites Web, des liens vers des documents ou d'autres informations.
+
 
 
 ---
@@ -300,8 +323,10 @@ FR: Toute preuve à l'appui pour démontrer les progrès que vous avez accomplis
 
 
 **Description:**  
-EN: Any supporting evidence to demonstrate the progress you have made. This could include websites, links to documents, or other information.  
+EN: Any supporting evidence to demonstrate the progress you have made. This could include websites, links to documents, or other information.
+  
 FR: Toute preuve à l'appui pour démontrer les progrès que vous avez accomplis. Cela peut inclure des sites Web, des liens vers des documents ou d'autres informations.
+
 
 
 ---
@@ -314,8 +339,10 @@ FR: Toute preuve à l'appui pour démontrer les progrès que vous avez accomplis
 
 
 **Description:**  
-EN: Describe any challenges faced, in English  
+EN: Describe any challenges faced, in English
+  
 FR: Décrivez les défis rencontrés en anglais
+
 
 
 ---
@@ -328,8 +355,10 @@ FR: Décrivez les défis rencontrés en anglais
 
 
 **Description:**  
-EN: Describe any challenges faced, in French  
+EN: Describe any challenges faced, in French
+  
 FR: Décrivez les défis rencontrés en français
+
 
 
 ---
@@ -346,9 +375,9 @@ FR: Décrivez les défis rencontrés en français
 
 ### Generation Metadata
 
-- Generated: 2026-12-06T05:55:47 (UTC)
+- Generated: 2026-12-13T11:48:06 (UTC)
 - Source: dictionaries/nap6.json
-- Commit: `7fd6fe5`
+- Commit: `a912f50`
 - Tool Version: simple-1
 
 ### Validation

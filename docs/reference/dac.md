@@ -2,9 +2,9 @@
 # Proactive Publication - Departmental Audit Committee / Publication proactive - Comités ministériels d’audit
 
 **Dataset Type:** `dac`  
-**Last Generated:** 2026-12-06T05:55:47 (UTC)  
+**Last Generated:** 2026-12-13T11:48:08 (UTC)  
 **Source:** dictionaries/dac.json  
-**Commit:** `7fd6fe5`
+**Commit:** `a912f50`
 
 Access, upload and modify your Departmental Audit Committee members’ remuneration and expenses. / Accès, téléversement et modification de la rémunération et des dépenses des membres de votre Comité ministériel d’audit.
 
@@ -25,9 +25,12 @@ Access, upload and modify your Departmental Audit Committee members’ remunerat
 
 | Field ID | Label (EN / FR) | Type | Required | Max Chars | Choices | Description (EN) |
 |----------|-----------------|------|----------|-----------|---------|------------------|
-| `reporting_period` | Reporting Period / Période de déclaration | `text` | Yes |  | reporting_period | The current reporting period and fiscal year |
-| `line_number` | Line Number / Numéro de ligne | `int` | Yes |  |  | The line number of the disclosure. |
-| `member_name` | Member’s Name / Nom du membre | `text` | Yes |  |  | The member’s full name. |
+| `reporting_period` | Reporting Period / Période de déclaration | `text` | Yes |  | reporting_period | The current reporting period and fiscal year
+ |
+| `line_number` | Line Number / Numéro de ligne | `int` | Yes |  |  | The line number of the disclosure.
+ |
+| `member_name` | Member’s Name / Nom du membre | `text` | Yes |  |  | The member’s full name.
+ |
 | `province` | Province or Territory of Primary Residence / Province ou territoire de résidence primaire | `text` | Yes |  | province | The province or territory of the member’s main residence at the time the remune… |
 | `role` | Role / Rôle | `text` | Yes |  | role | The member’s role at the time the remuneration and/or expenses were incurred (i… |
 | `meeting_hours` | Number of Hours Spent at Meeting(s) / Nombre d&#39;heures consacrées à la rencontre (ou aux rencontres) | `numeric` | Yes |  |  | The number of hours when the member met with the committee in person or via tel… |
@@ -51,8 +54,10 @@ Access, upload and modify your Departmental Audit Committee members’ remunerat
 
 
 **Description:**  
-EN: The current reporting period and fiscal year  
+EN: The current reporting period and fiscal year
+  
 FR: La période de déclaration et l’exercice financier en cours.
+
 
 
 ##### Allowed Values (reporting_period)
@@ -108,8 +113,10 @@ FR: La période de déclaration et l’exercice financier en cours.
 
 
 **Description:**  
-EN: The line number of the disclosure.  
+EN: The line number of the disclosure.
+  
 FR: Le numéro de ligne de la divulgation.
+
 
 
 ---
@@ -122,8 +129,10 @@ FR: Le numéro de ligne de la divulgation.
 
 
 **Description:**  
-EN: The member’s full name.  
+EN: The member’s full name.
+  
 FR: Le nom complet du membre.
+
 
 
 ---
@@ -136,8 +145,10 @@ FR: Le nom complet du membre.
 
 
 **Description:**  
-EN: The province or territory of the member’s main residence at the time the remuneration and/or expenses were incurred.  
+EN: The province or territory of the member’s main residence at the time the remuneration and/or expenses were incurred.
+  
 FR: La province ou le territoire de la résidence principale du membre au moment où la rémunération et/ou les frais ont été engagés.
+
 
 
 ##### Allowed Values (province)
@@ -172,8 +183,10 @@ FR: La province ou le territoire de la résidence principale du membre au moment
 
 
 **Description:**  
-EN: The member’s role at the time the remuneration and/or expenses were incurred (i.e. “C-P” is for chair and “M-M” is for member)  
+EN: The member’s role at the time the remuneration and/or expenses were incurred (i.e. “C-P” is for chair and “M-M” is for member)
+  
 FR: Le rôle du membre au moment où la rémunération et/ou les frais ont été engagés (c’est-à-dire, « C-P » est pour président(e) et « M-M » est pour membre).
+
 
 
 ##### Allowed Values (role)
@@ -196,8 +209,10 @@ FR: Le rôle du membre au moment où la rémunération et/ou les frais ont été
 
 
 **Description:**  
-EN: The number of hours when the member met with the committee in person or via teleconference during the reporting period.  
+EN: The number of hours when the member met with the committee in person or via teleconference during the reporting period.
+  
 FR: Le nombre d’heures où le membre a rencontré le comité en personne ou par téléconférence au cours de la période de déclaration.
+
 
 
 ---
@@ -210,8 +225,10 @@ FR: Le nombre d’heures où le membre a rencontré le comité en personne ou pa
 
 
 **Description:**  
-EN: The number of hours the member spent on preparation, travel and/or training or orientation during the reporting period.  
+EN: The number of hours the member spent on preparation, travel and/or training or orientation during the reporting period.
+  
 FR: Le nombre d’heures que le membre a consacré à la préparation, le déplacement et/ou à la formation ou à l’orientation au cours de la période de déclaration.
+
 
 
 ---
@@ -223,8 +240,10 @@ FR: Le nombre d’heures que le membre a consacré à la préparation, le dépla
 
 
 **Description:**  
-EN: The total amount paid to the member for time spent at meetings, preparation, travel and/or training or orientation during the reporting period (i.e. per diem rate ÷ 7.5 hours x number of hours worked).  
+EN: The total amount paid to the member for time spent at meetings, preparation, travel and/or training or orientation during the reporting period (i.e. per diem rate ÷ 7.5 hours x number of hours worked).
+  
 FR: Le montant total payé au membre pour le temps consacré aux réunions, à la préparation, le déplacement et/ou à la formation ou à l’orientation au cours de la période de déclaration (c’est-à-dire, taux journalier ÷ 7,5 heures x nombre d’heures travaillées).
+
 
 
 ---
@@ -236,8 +255,10 @@ FR: Le montant total payé au membre pour le temps consacré aux réunions, à l
 
 
 **Description:**  
-EN: The total travel expenses incurred by the member during the reporting period, including transportation, meals, incidentals, etc.  
+EN: The total travel expenses incurred by the member during the reporting period, including transportation, meals, incidentals, etc.
+  
 FR: Les frais de voyage totaux engagés par le membre au cours de la période de déclaration, y compris le transport, les repas, faux frais, etc.
+
 
 
 ---
@@ -249,8 +270,10 @@ FR: Les frais de voyage totaux engagés par le membre au cours de la période de
 
 
 **Description:**  
-EN: Any other relevant information (e.g. description of the activities included in the total remuneration, point of origin of a member’s travel, etc.)  
+EN: Any other relevant information (e.g. description of the activities included in the total remuneration, point of origin of a member’s travel, etc.)
+  
 FR: Toute autre information pertinente (par exemple, une description des activités incluses dans la rémunération totale, le point de départ du déplacement d’un membre, etc.)
+
 
 
 ---
@@ -262,8 +285,10 @@ FR: Toute autre information pertinente (par exemple, une description des activit
 
 
 **Description:**  
-EN: Any other relevant information (e.g. description of the activities included in the total remuneration, point of origin of a member’s travel, etc.)  
+EN: Any other relevant information (e.g. description of the activities included in the total remuneration, point of origin of a member’s travel, etc.)
+  
 FR: Toute autre information pertinente (par exemple, une description des activités incluses dans la rémunération totale, le point de départ du déplacement d’un membre, etc.)
+
 
 
 ---
@@ -280,9 +305,9 @@ FR: Toute autre information pertinente (par exemple, une description des activit
 
 ### Generation Metadata
 
-- Generated: 2026-12-06T05:55:47 (UTC)
+- Generated: 2026-12-13T11:48:08 (UTC)
 - Source: dictionaries/dac.json
-- Commit: `7fd6fe5`
+- Commit: `a912f50`
 - Tool Version: simple-1
 
 ### Validation

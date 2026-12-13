@@ -2,9 +2,9 @@
 # Open Dialogue - Consultations / Dialogue ouvert - Consultations
 
 **Dataset Type:** `consultations`  
-**Last Generated:** 2026-12-06T05:55:47 (UTC)  
+**Last Generated:** 2026-12-13T11:48:07 (UTC)  
 **Source:** dictionaries/consultations.json  
-**Commit:** `7fd6fe5`
+**Commit:** `a912f50`
 
 Access, upload and modify consultation reports for your organization / Accès, téléversement et modifications des rapports sur les consultations pour votre organisation
 
@@ -27,17 +27,23 @@ Access, upload and modify consultation reports for your organization / Accès, t
 |----------|-----------------|------|----------|-----------|---------|------------------|
 | `registration_number` | Registration Number / Numéro d’enregistrement | `text` | Yes |  |  | This field is populated by the user. It is a unique reference number given to e… |
 | `partner_departments` | Partner Department(s) / Ministère(s) partenaire(s) | `_text` | No |  | partner_departments | This field identifies the name(s) of the departments who are collaborating on t… |
-| `subjects` | Subjects / Sujets | `_text` | Yes |  | subjects | This field indicates the different subjects related to the engagement process. |
-| `title_en` | Consultation Title (English) / Titre de la consultation (en anglais) | `text` | Yes |  |  | This field identifies the complete name of the consultation in English. |
-| `title_fr` | Consultation Title (French) / Titre de la consultation (en français) | `text` | Yes |  |  | This field identifies the complete name of the consultation in French. |
+| `subjects` | Subjects / Sujets | `_text` | Yes |  | subjects | This field indicates the different subjects related to the engagement process.
+ |
+| `title_en` | Consultation Title (English) / Titre de la consultation (en anglais) | `text` | Yes |  |  | This field identifies the complete name of the consultation in English.
+ |
+| `title_fr` | Consultation Title (French) / Titre de la consultation (en français) | `text` | Yes |  |  | This field identifies the complete name of the consultation in French.
+ |
 | `description_en` | Description (English) / Description (en anglais) | `text` | Yes |  |  | This field provides information regarding the nature of consultation and engage… |
 | `description_fr` | Description (French) / Description (en français) | `text` | Yes |  |  | This field provides information regarding the nature of consultation and engage… |
 | `target_participants_and_audience` | Target Participants and Audience / Participants visés et public cible | `_text` | Yes |  | target_participants_and_audience | This field provides information regarding the target participants and audience … |
 | `start_date` | Start Date / Date de début | `date` | Yes |  |  | This field indicates when a planned consultation will begin to accept input fro… |
 | `end_date` | End Date / Date de fin | `date` | Yes |  |  | This field indicates the end date of the consultation. The consultation is cons… |
-| `status` | Status / État | `text` | Yes |  | status | The field indicates the current status of the engagement process. |
-| `profile_page_en` | Link to Consultations Profile Page (English) / Lien vers la page du profil des consultations (en anglais) | `text` | Yes |  |  | This field provides the link to the English engagement information profile page. |
-| `profile_page_fr` | Link to Consultations Profile Page (French) / Lien vers la page du profil des consultations (en français) | `text` | Yes |  |  | This field provides the link to the French engagement information profile page. |
+| `status` | Status / État | `text` | Yes |  | status | The field indicates the current status of the engagement process.
+ |
+| `profile_page_en` | Link to Consultations Profile Page (English) / Lien vers la page du profil des consultations (en anglais) | `text` | Yes |  |  | This field provides the link to the English engagement information profile page.
+ |
+| `profile_page_fr` | Link to Consultations Profile Page (French) / Lien vers la page du profil des consultations (en français) | `text` | Yes |  |  | This field provides the link to the French engagement information profile page.
+ |
 | `report_available_online` | Report Available online / Rapport disponible en ligne | `text` | Yes |  | report_available_online | This field indicates if the “What we Heard” report is completed, published and … |
 | `report_link_en` | Link to the “What we Heard” Report in English / Lien – rapport « Ce que nous avons entendu » en anglais | `text` | No |  |  | This field provides the link to the “What we Heard” report when it is available… |
 | `report_link_fr` | Link to the “What we Heard” Report in French / Lien – rapport « Ce que nous avons entendu » en français | `text` | No |  |  | This field provides the link to the “What we Heard” report when it is available… |
@@ -58,8 +64,10 @@ Access, upload and modify consultation reports for your organization / Accès, t
 
 
 **Description:**  
-EN: This field is populated by the user. It is a unique reference number given to each line item in the spreadsheet. Having a unique identifier for each item will allow users locate a specific item in the registry should they need to modify or delete. The Registration Number should respect the following format: C-XXXXXXX.  
+EN: This field is populated by the user. It is a unique reference number given to each line item in the spreadsheet. Having a unique identifier for each item will allow users locate a specific item in the registry should they need to modify or delete. The Registration Number should respect the following format: C-XXXXXXX.
+  
 FR: Cette zone doit être remplie par l’utilisateur. Il s’agit d’un numéro de référence unique donné à chaque article de la feuille de calcul. Les utilisateurs peuvent ainsi trouver, dans un registre donné, un article précis à modifier ou à supprimer. Le numéro d’enregistrement doit respecter le format suivant : C-XXXXXXX.
+
 
 
 ---
@@ -73,8 +81,10 @@ FR: Cette zone doit être remplie par l’utilisateur. Il s’agit d’un numér
 
 
 **Description:**  
-EN: This field identifies the name(s) of the departments who are collaborating on the identified engagement process. Please provide the numerical code associated to each department and separated by commas.  
+EN: This field identifies the name(s) of the departments who are collaborating on the identified engagement process. Please provide the numerical code associated to each department and separated by commas.
+  
 FR: Cette zone indique le ministère ou les ministères qui collaborent au processus de participation en question. Il faut indiquer le nom complet des ministères (aucun acronyme).
+
 
 
 ##### Allowed Values (partner_departments)
@@ -145,8 +155,10 @@ FR: Cette zone indique le ministère ou les ministères qui collaborent au proce
 
 
 **Description:**  
-EN: This field indicates the different subjects related to the engagement process.  
+EN: This field indicates the different subjects related to the engagement process.
+  
 FR: Cette zone indique les différents sujets sur lesquels porte le processus de participation.
+
 
 
 ##### Allowed Values (subjects)
@@ -221,8 +233,10 @@ FR: Cette zone indique les différents sujets sur lesquels porte le processus de
 
 
 **Description:**  
-EN: This field identifies the complete name of the consultation in English.  
+EN: This field identifies the complete name of the consultation in English.
+  
 FR: Cette zone indique le titre, en anglais, de la consultation.
+
 
 
 ---
@@ -235,8 +249,10 @@ FR: Cette zone indique le titre, en anglais, de la consultation.
 
 
 **Description:**  
-EN: This field identifies the complete name of the consultation in French.  
+EN: This field identifies the complete name of the consultation in French.
+  
 FR: Cette zone indique le titre, en français, de la consultation.
+
 
 
 ---
@@ -249,8 +265,10 @@ FR: Cette zone indique le titre, en français, de la consultation.
 
 
 **Description:**  
-EN: This field provides information regarding the nature of consultation and engagement activities in English. This includes a description of the main objectives and expected outcomes of the engagement process. Users are invited to explain how the engagement activities, methods and/or tools will help meet the consultation’s objectives.  
+EN: This field provides information regarding the nature of consultation and engagement activities in English. This includes a description of the main objectives and expected outcomes of the engagement process. Users are invited to explain how the engagement activities, methods and/or tools will help meet the consultation’s objectives.
+  
 FR: Cette zone fournit de l’information, en anglais, sur la nature des activités de consultation et de participation. On y trouve notamment une description des principaux objectifs et des résultats attendus du processus de participation. On invite les utilisateurs à expliquer en quoi les activités, les méthodes et les outils permettront d’atteindre les objectifs de la consultation.
+
 
 
 ---
@@ -263,8 +281,10 @@ FR: Cette zone fournit de l’information, en anglais, sur la nature des activit
 
 
 **Description:**  
-EN: This field provides information regarding the nature of consultation and engagement activities in French. This includes a description of the main objectives and expected outcomes of the engagement process. Users are invited to explain how the engagement activities, methods and/or tools will help meet the consultation’s objectives.  
+EN: This field provides information regarding the nature of consultation and engagement activities in French. This includes a description of the main objectives and expected outcomes of the engagement process. Users are invited to explain how the engagement activities, methods and/or tools will help meet the consultation’s objectives.
+  
 FR: Cette zone fournit de l’information, en français, sur la nature des activités de consultation et de participation. On y trouve notamment une description des principaux objectifs et des résultats attendus du processus de participation. On invite les utilisateurs à expliquer en quoi les activités, les méthodes et les outils permettront d’atteindre les objectifs de la consultation.
+
 
 
 ---
@@ -278,8 +298,10 @@ FR: Cette zone fournit de l’information, en français, sur la nature des activ
 
 
 **Description:**  
-EN: This field provides information regarding the target participants and audience of the engagement process.  
+EN: This field provides information regarding the target participants and audience of the engagement process.
+  
 FR: Cette zone précise les participants visés et le public cible du processus de participation.
+
 
 
 ##### Allowed Values (target_participants_and_audience)
@@ -376,8 +398,10 @@ FR: Cette zone précise les participants visés et le public cible du processus 
 
 
 **Description:**  
-EN: This field indicates when a planned consultation will begin to accept input from participants.  
+EN: This field indicates when a planned consultation will begin to accept input from participants.
+  
 FR: Ce champ indique quand une séance de planification prévue commencera à accepter les commentaires des participants.
+
 
 
 ---
@@ -390,8 +414,10 @@ FR: Ce champ indique quand une séance de planification prévue commencera à ac
 
 
 **Description:**  
-EN: This field indicates the end date of the consultation. The consultation is considered closed when no more engagement activities will take place and/or when a department begins analysing the input received during the engagement process.  
+EN: This field indicates the end date of the consultation. The consultation is considered closed when no more engagement activities will take place and/or when a department begins analysing the input received during the engagement process.
+  
 FR: Ce champ indique la date à laquelle la consultation a pris fin. Une consultation est terminée lorsqu’il n’y a plus d’activités de participation qui se tiendront et/ou lorsqu’un ministère entreprend l’analyse des commentaires reçus dans le cadre du processus de participation.
+
 
 
 ---
@@ -405,8 +431,10 @@ FR: Ce champ indique la date à laquelle la consultation a pris fin. Une consult
 
 
 **Description:**  
-EN: The field indicates the current status of the engagement process.  
+EN: The field indicates the current status of the engagement process.
+  
 FR: Cette zone indique l’état d’avancement du processus de participation.
+
 
 
 ##### Allowed Values (status)
@@ -433,8 +461,10 @@ FR: Cette zone indique l’état d’avancement du processus de participation.
 
 
 **Description:**  
-EN: This field provides the link to the English engagement information profile page.  
+EN: This field provides the link to the English engagement information profile page.
+  
 FR: Cette zone contient le lien vers la page de profil (en anglais) qui donne des renseignements sur le processus de participation du public.
+
 
 
 ---
@@ -447,8 +477,10 @@ FR: Cette zone contient le lien vers la page de profil (en anglais) qui donne de
 
 
 **Description:**  
-EN: This field provides the link to the French engagement information profile page.  
+EN: This field provides the link to the French engagement information profile page.
+  
 FR: Cette zone contient le lien vers la page profil française qui contient des renseignements sur le processus de participation.
+
 
 
 ---
@@ -462,8 +494,10 @@ FR: Cette zone contient le lien vers la page profil française qui contient des 
 
 
 **Description:**  
-EN: This field indicates if the “What we Heard” report is completed, published and made available online on the Consulting with Canadians website.  
+EN: This field indicates if the “What we Heard” report is completed, published and made available online on the Consulting with Canadians website.
+  
 FR: Cette zone indique si le rapport intitulé « Ce que nous avons entendu » est terminé, publié et disponible sur le site Web « Consultations auprès des Canadiens ».
+
 
 
 ##### Allowed Values (report_available_online)
@@ -486,8 +520,10 @@ FR: Cette zone indique si le rapport intitulé « Ce que nous avons entendu »
 
 
 **Description:**  
-EN: This field provides the link to the “What we Heard” report when it is available online.  
+EN: This field provides the link to the “What we Heard” report when it is available online.
+  
 FR: Cette zone contient le lien vers le rapport intitulé « Ce que nous avons entendu » en anglais après que le rapport est affiché en ligne.
+
 
 
 ---
@@ -500,8 +536,10 @@ FR: Cette zone contient le lien vers le rapport intitulé « Ce que nous avons 
 
 
 **Description:**  
-EN: This field provides the link to the “What we Heard” report when it is available online.  
+EN: This field provides the link to the “What we Heard” report when it is available online.
+  
 FR: Cette zone contient le lien vers le rapport intitulé « Ce que nous avons entendu » après que le rapport est affiché en ligne.
+
 
 
 ---
@@ -515,8 +553,10 @@ FR: Cette zone contient le lien vers le rapport intitulé « Ce que nous avons 
 
 
 **Description:**  
-EN: This field indicates whether the consultation or public engagement initiative is considered high profile. The consultation is considered high profile if it meets one or more of the criteria in the ‘Rationale’ field.  
+EN: This field indicates whether the consultation or public engagement initiative is considered high profile. The consultation is considered high profile if it meets one or more of the criteria in the ‘Rationale’ field.
+  
 FR: Cette zone indique si la consultation ou initiative de participation est à haute visibilité. La consultation est considérée comme de haute visibilité si elle réponde à un ou plus de critères à la zone 'Raison'.
+
 
 
 ##### Allowed Values (high_profile)
@@ -540,8 +580,10 @@ FR: Cette zone indique si la consultation ou initiative de participation est à 
 
 
 **Description:**  
-EN: The field indicates the rationale that prompted the public engagement initiative. This field includes only criteria that define high profile public engagement.  
+EN: The field indicates the rationale that prompted the public engagement initiative. This field includes only criteria that define high profile public engagement.
+  
 FR: Cette zone comprend le(s) motif(s) de l’activité de participation du public. Cette zone inclut uniquement les critères qui définissent une consultation ou participation public de profil élevé.
+
 
 
 ##### Allowed Values (rationale)
@@ -573,9 +615,9 @@ FR: Cette zone comprend le(s) motif(s) de l’activité de participation du publ
 
 ### Generation Metadata
 
-- Generated: 2026-12-06T05:55:47 (UTC)
+- Generated: 2026-12-13T11:48:07 (UTC)
 - Source: dictionaries/consultations.json
-- Commit: `7fd6fe5`
+- Commit: `a912f50`
 - Tool Version: simple-1
 
 ### Validation

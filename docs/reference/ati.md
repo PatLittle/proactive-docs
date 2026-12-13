@@ -2,9 +2,9 @@
 # ATI Summaries / Accès à l’information sommaires complétés
 
 **Dataset Type:** `ati`  
-**Last Generated:** 2026-12-06T05:55:41 (UTC)  
+**Last Generated:** 2026-12-13T11:47:54 (UTC)  
 **Source:** dictionaries/ati.json  
-**Commit:** `7fd6fe5`
+**Commit:** `a912f50`
 
 Access, upload and modify the monthly ATI Summaries and ATI Nothing to Report for your organization / Accès, téléversement et modification des sommaires mensuels des demandes d’accès à l’information et des demandes d’accès pour lesquelles rien n’est à signaler pour votre organisation
 
@@ -30,12 +30,17 @@ Access, upload and modify the monthly ATI Summaries and ATI Nothing to Report fo
 | `year` | Year / Année | `year` | Yes |  |  | This field must be populated with the four-digit calendar year that the request… |
 | `month` | Month (1-12) / Mois (1-12) | `month` | Yes |  |  | This field must be populated with a numerical representation of the month durin… |
 | `request_number` | Request Number / Numero de la demande | `text` | Yes |  |  | Your institution’s request file number of the completed Access to Information r… |
-| `summary_en` | English Summary / Sommaire de la demande en anglais | `text` | Yes |  |  | A descriptive summary of the completed Access to Information request in English. |
-| `summary_fr` | French Summary / Sommaire de la demande en français | `text` | Yes |  |  | A descriptive summary of the completed Access to Information request in French. |
-| `disposition` | Disposition / Disposition | `text` | Yes |  | disposition | The response disposition of the completed Access to Information request |
+| `summary_en` | English Summary / Sommaire de la demande en anglais | `text` | Yes |  |  | A descriptive summary of the completed Access to Information request in English.
+ |
+| `summary_fr` | French Summary / Sommaire de la demande en français | `text` | Yes |  |  | A descriptive summary of the completed Access to Information request in French.
+ |
+| `disposition` | Disposition / Disposition | `text` | Yes |  | disposition | The response disposition of the completed Access to Information request
+ |
 | `pages` | Number of Pages / Nombre de pages | `int` | Yes |  |  | The number of pages released in response to the completed Access to Information… |
-| `comments_en` | Comments English / Commentaires en anglais | `text` | No |  |  | This field may be populated with additional or contextual comments in English. |
-| `comments_fr` | Comments French / Commentaires en français | `text` | No |  |  | This field may be populated with additional or contextual comments in French. |
+| `comments_en` | Comments English / Commentaires en anglais | `text` | No |  |  | This field may be populated with additional or contextual comments in English.
+ |
+| `comments_fr` | Comments French / Commentaires en français | `text` | No |  |  | This field may be populated with additional or contextual comments in French.
+ |
 
 
 **Legend:** *Required* = must appear in uploads; *Choices* = enumerated allowed values (shows choice set name when multiple sets exist).
@@ -51,8 +56,10 @@ Access, upload and modify the monthly ATI Summaries and ATI Nothing to Report fo
 
 
 **Description:**  
-EN: This field must be populated with the four-digit calendar year that the request was closed.  
+EN: This field must be populated with the four-digit calendar year that the request was closed.
+  
 FR: Ce champ doit être complété avec l’année civile à quatre chiffres durant laquelle la demande a été complétée.
+
 
 
 ---
@@ -65,8 +72,10 @@ FR: Ce champ doit être complété avec l’année civile à quatre chiffres dur
 
 
 **Description:**  
-EN: This field must be populated with a numerical representation of the month during which the request was closed.  
+EN: This field must be populated with a numerical representation of the month during which the request was closed.
+  
 FR: Ce champ doit être complété avec la représentation numérique du mois durant lequel la demande a été complétée.
+
 
 
 ---
@@ -78,8 +87,10 @@ FR: Ce champ doit être complété avec la représentation numérique du mois du
 
 
 **Description:**  
-EN: Your institution’s request file number of the completed Access to Information request.  
+EN: Your institution’s request file number of the completed Access to Information request.
+  
 FR: Numéro de dossier de demande de votre institution de la demande d’accès à l’information complétée.
+
 
 
 ---
@@ -91,8 +102,10 @@ FR: Numéro de dossier de demande de votre institution de la demande d’accès 
 
 
 **Description:**  
-EN: A descriptive summary of the completed Access to Information request in English.  
+EN: A descriptive summary of the completed Access to Information request in English.
+  
 FR: Un résumé descriptif de la demande d’accès à l’information en anglais.
+
 
 
 ---
@@ -104,8 +117,10 @@ FR: Un résumé descriptif de la demande d’accès à l’information en anglai
 
 
 **Description:**  
-EN: A descriptive summary of the completed Access to Information request in French.  
+EN: A descriptive summary of the completed Access to Information request in French.
+  
 FR: Un résumé descriptif de la demande d’accès à l’information en français.
+
 
 
 ---
@@ -118,8 +133,10 @@ FR: Un résumé descriptif de la demande d’accès à l’information en franç
 
 
 **Description:**  
-EN: The response disposition of the completed Access to Information request  
+EN: The response disposition of the completed Access to Information request
+  
 FR: La disposition de la réponse de la demande d’accès à l’information complétée.
+
 
 
 ##### Allowed Values (disposition)
@@ -145,8 +162,10 @@ FR: La disposition de la réponse de la demande d’accès à l’information co
 
 
 **Description:**  
-EN: The number of pages released in response to the completed Access to Information request. If no records were released, enter a value of “0”.  
+EN: The number of pages released in response to the completed Access to Information request. If no records were released, enter a value of “0”.
+  
 FR: Le nombre de pages publiées en réponse à la demande d’accès à l’information. Si aucun enregistrement n’a été publié, entrez la valeur « 0 ».
+
 
 
 ---
@@ -158,8 +177,10 @@ FR: Le nombre de pages publiées en réponse à la demande d’accès à l’inf
 
 
 **Description:**  
-EN: This field may be populated with additional or contextual comments in English.  
+EN: This field may be populated with additional or contextual comments in English.
+  
 FR: Ce champ peut être rempli avec des commentaires supplémentaires ou contextuels en anglais.
+
 
 
 ---
@@ -171,8 +192,10 @@ FR: Ce champ peut être rempli avec des commentaires supplémentaires ou context
 
 
 **Description:**  
-EN: This field may be populated with additional or contextual comments in French.  
+EN: This field may be populated with additional or contextual comments in French.
+  
 FR: Ce champ peut être rempli avec des commentaires supplémentaires ou contextuels en français.
+
 
 
 ---
@@ -202,8 +225,10 @@ FR: Ce champ peut être rempli avec des commentaires supplémentaires ou context
 
 
 **Description:**  
-EN: Four-digit calendar year of the month for which you are reporting no summaries to publish.  
+EN: Four-digit calendar year of the month for which you are reporting no summaries to publish.
+  
 FR: Année civile a quatre chiffres du mois pour lequel vous ne signalez aucun résumé à publier.
+
 
 
 ---
@@ -216,8 +241,10 @@ FR: Année civile a quatre chiffres du mois pour lequel vous ne signalez aucun r
 
 
 **Description:**  
-EN: A numerical representation of the month for which you are reporting no summaries to publish.  
+EN: A numerical representation of the month for which you are reporting no summaries to publish.
+  
 FR: Une représentation numérique du mois pour lequel vous ne signalez aucun résumé a publier.
+
 
 
 ---
@@ -234,9 +261,9 @@ FR: Une représentation numérique du mois pour lequel vous ne signalez aucun r�
 
 ### Generation Metadata
 
-- Generated: 2026-12-06T05:55:41 (UTC)
+- Generated: 2026-12-13T11:47:54 (UTC)
 - Source: dictionaries/ati.json
-- Commit: `7fd6fe5`
+- Commit: `a912f50`
 - Tool Version: simple-1
 
 ### Validation

@@ -2,9 +2,9 @@
 # Proactive Publication - Grants and Contributions / Publication proactive - Subventions et les contributions
 
 **Dataset Type:** `grants`  
-**Last Generated:** 2026-12-06T05:55:46 (UTC)  
+**Last Generated:** 2026-12-13T11:48:03 (UTC)  
 **Source:** dictionaries/grants.json  
-**Commit:** `7fd6fe5`
+**Commit:** `a912f50`
 
 Access, upload and modify the Grants and Contributions reports for your organization / Accès, téléversement et modifications des rapports sur les contributions et les subventions pour votre organisation
 
@@ -15,7 +15,7 @@ Access, upload and modify the Grants and Contributions reports for your organiza
 
 - [Proactive Publication - Grants and Contributions / Publication proactive - Subventions et les contributions](#grants)
 
-- [Proactive Publication - Grants and Contributions Nothing to Report / Publication proactive – Subventions et contributions, rien à signalerPublication proactive - Subventions et les contributions  (Rien à signaler)](#grants-nil)
+- [Proactive Publication - Grants and Contributions Nothing to Report / Publication proactive - Subventions et les contributions  (Rien à signaler)](#grants-nil)
 
 
 ---
@@ -31,7 +31,8 @@ Access, upload and modify the Grants and Contributions reports for your organiza
 | `amendment_number` | Amendment Number / Numéro de modification | `int` | Yes |  |  | This field is populated by departments and identifies that an amendment is occu… |
 | `amendment_date` | Amendment Date / Date de modification | `date` | No |  |  | This field is populated by departments and indicates the date on which an amend… |
 | `agreement_type` | Agreement Type / Type d’entente | `text` | Yes |  | agreement_type | This field is populated by departments and indicates whether the agreement sign… |
-| `recipient_type` | Recipient Type / Type de bénéficiaire | `text` | Yes |  | recipient_type | The recipient type helps identify who is receiving the money. |
+| `recipient_type` | Recipient Type / Type de bénéficiaire | `text` | Yes |  | recipient_type | The recipient type helps identify who is receiving the money.
+ |
 | `recipient_business_number` | Recipient Business Number / Numéro d&#39;entreprise du bénéficiaire | `text` | No |  |  | The Business Number is a nine digit number issued by the Canada Revenue Agency … |
 | `recipient_legal_name` | Recipient Legal Name (English|French) / Nom légal du bénéficiaire (anglais|français) | `text` | Yes |  |  | The recipient legal name is meant to complement the existing “Recipient busines… |
 | `recipient_operating_name` | Recipient Operating Name (English|French) / Nom commercial du bénéficiaire (anglais|français) | `text` | No |  |  | The “Recipient operating name” is an optional field used when an organization o… |
@@ -40,13 +41,17 @@ Access, upload and modify the Grants and Contributions reports for your organiza
 | `recipient_province` | Recipient Province or Territory / Province ou territoire du bénéficiaire | `text` | No |  | recipient_province | The "Recipient province or territory" is a mandatory field if the Recipient Cou… |
 | `recipient_city` | Recipient City (English|French) / Ville du bénéficiaire (anglais|français) | `text` | Yes |  |  | The "Recipient city" is a mandatory field that identifies which city the recipi… |
 | `recipient_postal_code` | Recipient Postal Code / Code postal du bénéficiaire | `text` | No |  |  | The "Recipient postal code" is a mandatory field that serves to identify the sp… |
-| `federal_riding_name_en` | Federal Riding Name (English) / Nom de la circonscription fédérale (anglais) | `text` | No |  |  | The federal riding name is the name of the riding in which the recipient resides. |
-| `federal_riding_name_fr` | Federal Riding Name (French) / Nom de la circonscription fédérale (français) | `text` | No |  |  | The federal riding name is the name of the riding in which the recipient resides. |
+| `federal_riding_name_en` | Federal Riding Name (English) / Nom de la circonscription fédérale (anglais) | `text` | No |  |  | The federal riding name is the name of the riding in which the recipient resides.
+ |
+| `federal_riding_name_fr` | Federal Riding Name (French) / Nom de la circonscription fédérale (français) | `text` | No |  |  | The federal riding name is the name of the riding in which the recipient resides.
+ |
 | `federal_riding_number` | Federal Riding Number / Numéro de la circonscription fédérale | `text` | No |  |  | The federal riding number is based on the riding in which the recipient resides… |
 | `prog_name_en` | Program Name (English) / Nom du programme (anglais) | `text` | Yes |  |  | The program name is the name of the program, according to the terms and conditi… |
 | `prog_name_fr` | Program Name (French) / Nom du programme (français) | `text` | Yes |  |  | The program name is the name of the program, according to the terms and conditi… |
-| `prog_purpose_en` | Program Purpose (English) / But du programme (anglais) | `text` | Yes |  |  | The program purpose is the program’s purpose according to the Ts&Cs. |
-| `prog_purpose_fr` | Program Purpose (French) / But du programme (français) | `text` | Yes |  |  | The program purpose is the program’s purpose according to the Ts&Cs. |
+| `prog_purpose_en` | Program Purpose (English) / But du programme (anglais) | `text` | Yes |  |  | The program purpose is the program’s purpose according to the Ts&Cs.
+ |
+| `prog_purpose_fr` | Program Purpose (French) / But du programme (français) | `text` | Yes |  |  | The program purpose is the program’s purpose according to the Ts&Cs.
+ |
 | `agreement_title_en` | Agreement Title (English) / Titre de l’entente (anglais) | `text` | Yes |  |  | The agreement title is the title of the project or agreement that the recipient… |
 | `agreement_title_fr` | Agreement Title (French) / Titre de l’entente (français) | `text` | Yes |  |  | The agreement title is the title of the project or agreement that the recipient… |
 | `agreement_number` | Agreement Number / Numéro de l’entente | `text` | No |  |  | The agreement number should be the number on the agreement and/or in the depart… |
@@ -57,7 +62,7 @@ Access, upload and modify the Grants and Contributions reports for your organiza
 | `agreement_end_date` | Projected Agreement End Date / Date de fin prévue de l’entente | `date` | Yes |  |  | The projected agreement end date is the assumed end of the agreement, or when t… |
 | `coverage` | Coverage (English|French; ...) / Portée (anglais|français; ...) | `text` | No |  |  | Coverage provides information about what will benefit from the project or agree… |
 | `description_en` | Description (English) / Description (anglais) | `text` | Yes |  |  | The description explains why the recipient received funding. It should provide … |
-| `description_fr` | Description (French) / Description (français) | `text` | Yes |  |  | The description explains why the recipient received funding. It should provide … |
+| `description_fr` | Description (French) / Description (français) | `text` | Yes |  |  | he description explains why the recipient received funding. It should provide a… |
 | `naics_identifier` | NAICS Identifier / Identificateur du SCIAN | `text` | No |  |  | The North American Industry Classification System (NAICS) is an industry classi… |
 | `expected_results_en` | Expected Results or Intended Outcome (English) / Résultats attendus ou visés (anglais) | `text` | Yes |  |  | The expected results or intended outcome is the assumed result of project compl… |
 | `expected_results_fr` | Expected Results or Intended Outcome (French) / Résultats attendus ou visés (français) | `text` | Yes |  |  | The expected results or intended outcome is the assumed result of project compl… |
@@ -80,22 +85,32 @@ Access, upload and modify the Grants and Contributions reports for your organiza
 EN: The Reference number is populated by departments. It is a unique reference number given to each entry. Having a unique identifier for each item will allow departments to locate a specific item in the registry should they need to modify or delete.
 
 Controlled format; This field is populated in the following format DDD-YYYY-YYYY-QX-XXXXX
- 1. DDD represents the department number – Use the same three-digit number as the ‘Departmental Identifier’, which is the department number per the Chart of Accounts list of departments. Ensure you are reviewing the most current year: https://www.tpsgc-pwgsc.gc.ca/recgen/pceaf-gwcoa/2425/txt/rg-3-num-eng.html
- 2. YYYY-YYYY represents the fiscal year
- 3. QX represents the fiscal quarter
- 4. XXXXX represents the unique number assigned by the department for each entry.
 
-For example, entries in the 2018-2019 Q1 fiscal year should be assigned numbers as follows: 001-2018-2019-Q1-00001, 001-2018-2019-Q1-00002, 001-2018-2019-Q1-00003, etc.'
+1. DDD represents the department number – Use the same three-digit number as the ‘Departmental Identifier’, which is the department number per the Chart of Accounts list of departments. Ensure you are reviewing the most current year: https://www.tpsgc-pwgsc.gc.ca/recgen/pceaf-gwcoa/2425/txt/rg-3-num-eng.html
+2. YYYY-YYYY represents the fiscal year
+3. QX represents the fiscal quarter
+4. XXXXX represents the unique number assigned by the department for each entry.
+
+For example, entries in the 2018-2019 Q1 fiscal year should be assigned numbers as follows: 001-2018-2019-Q1-00001, 001-2018-2019-Q1-00002, 001-2018-2019-Q1-00003, etc.
   
 FR: Ce champ est rempli par l’utilisateur. L’identificateur de projet ministériel permet aux ministères d’identifier rapidement les rapports produits dans leur propre système. Les ministères devraient utiliser un chiffre qui est logique pour le ministère. Ces renseignements seront publiés dans le cadre du rapport.
 
 Format contrôlé; Ce champ est rempli au format suivant: DDD-YYYY-YYYY-QX-XXXXX
- 1.	DDD représente le numéro du ministère - Utilisez le même numéro à trois chiffres que l’«Identificateur ministériel», qui est le numéro de ministère selon la liste du plan comptable des ministères. Assurez-vous de consulter l’année la plus récente : https://www.tpsgc-pwgsc.gc.ca/recgen/pceaf-gwcoa/2425/txt/rg-3-num-fra.html
- 2.	AAAA-AAAA représente l'année fiscale
- 3.	QX représente le trimestre fiscal
- 4.	XXXXX représente le numéro unique attribué par le département pour chaque entrée.
 
-Par exemple, les numéros de l'exercice 2018-2019 du T1 devraient recevoir les numéros suivants: 001-2018-2019-Q1-00001, 001-2018-2019-Q1-00002, 001-2018-2019-Q1-00003, etc.'
+
+  1.	DDD représente le numéro du ministère - Utilisez le même numéro à trois chiffres que
+  l’«Identificateur ministériel», qui est le numéro de ministère selon la liste du plan comptable
+  des ministères. Assurez-vous de consulter l’année la plus récente :
+  https://www.tpsgc-pwgsc.gc.ca/recgen/pceaf-gwcoa/2425/txt/rg-3-num-fra.html
+
+  2.	AAAA-AAAA représente l'année fiscale
+
+  3.	QX représente le trimestre fiscal
+
+  4.	XXXXX représente le numéro unique attribué par le département pour chaque entrée.
+
+
+Par exemple, les numéros de l'exercice 2018-2019 du T1 devraient recevoir les numéros suivants: 001-2018-2019-Q1-00001, 001-2018-2019-Q1-00002, 001-2018-2019-Q1-00003, etc.
 
 
 
@@ -123,8 +138,10 @@ FR: Ce champ est rempli par les ministères et indique qu'une modification est a
 
 
 **Description:**  
-EN: This field is populated by departments and indicates the date on which an amendment (or amendments) took place. If the amendment number is not zero, this field is required.  
+EN: This field is populated by departments and indicates the date on which an amendment (or amendments) took place. If the amendment number is not zero, this field is required.
+  
 FR: Ce champ est rempli par les ministères et indique la date à laquelle une modification (ou des modifications) a été apportée. Vous devez remplir ce champ si le numéro de la modification indique un autre chiffre que 0.
+
 
 
 ---
@@ -137,8 +154,10 @@ FR: Ce champ est rempli par les ministères et indique la date à laquelle une m
 
 
 **Description:**  
-EN: This field is populated by departments and indicates whether the agreement signed is a grant, contribution or other transfer payment.  
+EN: This field is populated by departments and indicates whether the agreement signed is a grant, contribution or other transfer payment.
+  
 FR: Ce champ est rempli par les ministères et indique si l'entente signée vise une subvention, une contribution ou un autre paiement de transfert.
+
 
 
 ##### Allowed Values (agreement_type)
@@ -163,8 +182,10 @@ FR: Ce champ est rempli par les ministères et indique si l'entente signée vise
 
 
 **Description:**  
-EN: The recipient type helps identify who is receiving the money.  
+EN: The recipient type helps identify who is receiving the money.
+  
 FR: Le type de bénéficiaire permet d'identifier qui reçoit l'argent.
+
 
 
 ##### Allowed Values (recipient_type)
@@ -228,7 +249,7 @@ Pour valider un numéro d’entreprise associé à un organisme de bienfaisance,
 **Description:**  
 EN: The recipient legal name is meant to complement the existing “Recipient business number” field. It is the legal name of the recipient. This information should be taken from the agreement.
 
-Only translated if the legal name is provided in both official languages by the recipient.  Provide in the following format: name English|name French.
+Only translated if the legal name is provided in both official languages by the recipient. Provide in the following format: name English|name French.
   
 FR: Le nom légal du bénéficiaire se veut complémentaire au champ « Numéro d'entreprise du bénéficiaire ». Cette information devrait être tirée de l'entente de subvention ou de contribution.
 
@@ -284,8 +305,10 @@ Traduction seulement si le nom de l'organisme est fourni dans les deux langues o
 
 
 **Description:**  
-EN: The “Recipient country” is a mandatory field. It is the country in which the recipient resides.  
+EN: The “Recipient country” is a mandatory field. It is the country in which the recipient resides.
+  
 FR: Le « Pays du bénéficiaire » est un champ obligatoire qui indique le pays de résidence du bénéficiaire.
+
 
 
 ##### Allowed Values (recipient_country)
@@ -556,8 +579,10 @@ FR: Le « Pays du bénéficiaire » est un champ obligatoire qui indique le pays
 
 
 **Description:**  
-EN: The "Recipient province or territory" is a mandatory field if the Recipient Country is Canada and identifies where, within Canada, the recipient resides.  
+EN: The "Recipient province or territory" is a mandatory field if the Recipient Country is Canada and identifies where, within Canada, the recipient resides.
+  
 FR: Le champ « province ou territoire du bénéficiaire » est un champ obligatoire si le pays destinataire est le Canada et indique le lieu de résidence du bénéficiaire au Canada.
+
 
 
 ##### Allowed Values (recipient_province)
@@ -594,13 +619,13 @@ EN: The "Recipient city" is a mandatory field that identifies which city the rec
 
 Official city names should be provided, including both official languages (where applicable in the following format: name English|name French
 
-Free text, but a controlled list from Canada Revenue Agency’s qualified donees list of municipalities can be consulted: Canada Revenue Agency website (http://www.cra-arc.gc.ca/chrts-gvng/qlfd-dns/mncplts-eng.html).
+Free text, but a controlled list from Canada Revenue Agency’s qualified donees list of municipalities can be consulted: Canada Revenue Agency website (https//www.cra-arc.gc.ca/chrts-gvng/qlfd-dns/mncplts-eng.html).
   
 FR: La « Ville du bénéficiaire » est un champ obligatoire qui indique la ville où le bénéficiaire exerce ses activités. On peut y inscrire le nom de villes canadiennes ou de villes étrangères.
 
 Nom officiel exact de la ville, y compris dans les deux langues officielles (le cas échéant) au format suivant : nom anglais|nom français
 
-Texte libre, mais une liste contrôlée de la liste des municipalités désignées donataires de l’Agence du revenu du Canada peut être consultée: site Web de l’Agence du revenu du Canada (http://www.cra-arc.gc.ca/chrts-gvng/qlfd-dns/mncplts-fra.html).
+Texte libre, mais une liste contrôlée de la liste des municipalités désignées donataires de l’Agence du revenu du Canada peut être consultée: site Web de l’Agence du revenu du Canada (https//www.cra-arc.gc.ca/chrts-gvng/qlfd-dns/mncplts-fra.html).
 
 
 
@@ -633,8 +658,10 @@ Devrait être selon le format « A1A 1A1 »; L'outil de Postes Canada permettant
 
 
 **Description:**  
-EN: The federal riding name is the name of the riding in which the recipient resides.  
+EN: The federal riding name is the name of the riding in which the recipient resides.
+  
 FR: Le nom de la circonscription fédérale où réside le bénéficiaire.
+
 
 
 ---
@@ -646,8 +673,10 @@ FR: Le nom de la circonscription fédérale où réside le bénéficiaire.
 
 
 **Description:**  
-EN: The federal riding name is the name of the riding in which the recipient resides.  
+EN: The federal riding name is the name of the riding in which the recipient resides.
+  
 FR: Le nom de la circonscription fédérale où réside le bénéficiaire.
+
 
 
 ---
@@ -660,8 +689,10 @@ FR: Le nom de la circonscription fédérale où réside le bénéficiaire.
 
 
 **Description:**  
-EN: The federal riding number is based on the riding in which the recipient resides. Departments can consult the Elections Canada website in order to retrieve the federal riding number. http://www.elections.ca/content.aspx?section=res&dir=cir/list&document=index338&lang=e  
-FR: Numéro de la circonscription fédérale où réside le bénéficiaire. Les départements peuvent consulter le site-web d’Élections Canada pour trouver le numéro de la circonscription fédérale. http://www.elections.ca/content.aspx?section=res&dir=cir/list&document=index338&lang=f
+EN: The federal riding number is based on the riding in which the recipient resides. Departments can consult the Elections Canada website in order to retrieve the federal riding number. https//www.elections.ca/content.aspx?section=res&dir=cir/list&document=index338&lang=e
+  
+FR: Numéro de la circonscription fédérale où réside le bénéficiaire. Les départements peuvent consulter le site-web d’Élections Canada pour trouver le numéro de la circonscription fédérale. https//www.elections.ca/content.aspx?section=res&dir=cir/list&document=index338&lang=f
+
 
 
 ---
@@ -674,8 +705,10 @@ FR: Numéro de la circonscription fédérale où réside le bénéficiaire. Les 
 
 
 **Description:**  
-EN: The program name is the name of the program, according to the terms and conditions (Ts&Cs), under which a recipient is funded.  
+EN: The program name is the name of the program, according to the terms and conditions (Ts&Cs), under which a recipient is funded.
+  
 FR: Le nom du programme selon les modalités en vertu desquelles le financement est versé au bénéficiaire.
+
 
 
 ---
@@ -688,8 +721,10 @@ FR: Le nom du programme selon les modalités en vertu desquelles le financement 
 
 
 **Description:**  
-EN: The program name is the name of the program, according to the terms and conditions (Ts&Cs), under which a recipient is funded.  
+EN: The program name is the name of the program, according to the terms and conditions (Ts&Cs), under which a recipient is funded.
+  
 FR: Le nom du programme selon les modalités en vertu desquelles le financement est versé au bénéficiaire.
+
 
 
 ---
@@ -702,8 +737,10 @@ FR: Le nom du programme selon les modalités en vertu desquelles le financement 
 
 
 **Description:**  
-EN: The program purpose is the program’s purpose according to the Ts&Cs.  
+EN: The program purpose is the program’s purpose according to the Ts&Cs.
+  
 FR: Le but du programme est celui dans lequel le programme a été créé, selon les modalités du programme.
+
 
 
 ---
@@ -716,8 +753,10 @@ FR: Le but du programme est celui dans lequel le programme a été créé, selon
 
 
 **Description:**  
-EN: The program purpose is the program’s purpose according to the Ts&Cs.  
+EN: The program purpose is the program’s purpose according to the Ts&Cs.
+  
 FR: Le but du programme est celui dans lequel le programme a été créé, selon les modalités du programme.
+
 
 
 ---
@@ -730,8 +769,10 @@ FR: Le but du programme est celui dans lequel le programme a été créé, selon
 
 
 **Description:**  
-EN: The agreement title is the title of the project or agreement that the recipient is undertaking. In cases where there is no title, the agreement number will be duplicated here.  
+EN: The agreement title is the title of the project or agreement that the recipient is undertaking. In cases where there is no title, the agreement number will be duplicated here.
+  
 FR: Le nom de l'entente est le titre du projet ou de l'entente à l'égard duquel s'engage le bénéficiaire. S'il n'y a pas de titre, le numéro de l'entente peut être réinscrit ici.
+
 
 
 ---
@@ -744,8 +785,10 @@ FR: Le nom de l'entente est le titre du projet ou de l'entente à l'égard duque
 
 
 **Description:**  
-EN: The agreement title is the title of the project or agreement that the recipient is undertaking. In cases where there is no title, the agreement number will be duplicated here.  
+EN: The agreement title is the title of the project or agreement that the recipient is undertaking. In cases where there is no title, the agreement number will be duplicated here.
+  
 FR: Le nom de l'entente est le titre du projet ou de l'entente à l'égard duquel s'engage le bénéficiaire. S'il n'y a pas de titre, le numéro de l'entente peut être réinscrit ici.
+
 
 
 ---
@@ -757,8 +800,10 @@ FR: Le nom de l'entente est le titre du projet ou de l'entente à l'égard duque
 
 
 **Description:**  
-EN: The agreement number should be the number on the agreement and/or in the departmental Gs&Cs system.  
+EN: The agreement number should be the number on the agreement and/or in the departmental Gs&Cs system.
+  
 FR: Le numéro de l'entente est celui qui figure à l'entente et/ou dans le système de subventions et de contributions du ministère.
+
 
 
 ---
@@ -795,9 +840,15 @@ EN: The foreign currency type should be selected if a recipient is paid in a cur
 
 Foreign currency type is populated using the ISO 4217 alphabetic codes for foreign currency. This list can be found on the XE website. Entry is selected from a drop-down list.
   
-FR: Le champ Type de monnaie étrangère doit être rempli si le bénéficiaire est payé dans une devise autre que le dollar canadien. Il faut sélectionner le type de monnaie étrangère; par exemple, dollar américain (USD), dollar australien (AUD), livre sterling (GBP). Ce champ est obligatoire si l'entente est en devise étrangère.
+FR: Le champ Type de monnaie étrangère doit être rempli si le bénéficiaire est payé dans une
+devise autre que le dollar canadien. Il faut sélectionner le type de monnaie étrangère; par
+exemple, dollar américain (USD), dollar australien (AUD), livre sterling (GBP). Ce champ est
+obligatoire si l'entente est en devise étrangère.
 
-Le type de monnaie étrangère est complété à l'aide des codes alphabétiques ISO 4217 pour les monnaie étrangères. Cette liste se trouve sur le site Web XE. L'entrée est sélectionnée dans une liste déroulante.
+
+Le type de monnaie étrangère est complété à l'aide des codes alphabétiques ISO 4217 pour les
+monnaie étrangères. Cette liste se trouve sur le site Web XE. L'entrée est sélectionnée
+dans une liste déroulante.
 
 
 
@@ -912,8 +963,10 @@ Le type de monnaie étrangère est complété à l'aide des codes alphabétiques
 
 
 **Description:**  
-EN: The foreign currency value is the amount as signed in the grant or contribution agreement with the recipient. This field should be populated with a monetary value in the foreign currency. This field is mandatory if the agreement is awarded in a foreign currency.  
+EN: The foreign currency value is the amount as signed in the grant or contribution agreement with the recipient. This field should be populated with a monetary value in the foreign currency. This field is mandatory if the agreement is awarded in a foreign currency.
+  
 FR: La valeur en monnaie étrangère est le montant convenu aux termes de l'entente de subvention ou de contribution avec le bénéficiaire. Ce champ doit être rempli en inscrivant la valeur dans la monnaie étrangère. Ce champ est obligatoire si l'entente est en devise étrangère.
+
 
 
 ---
@@ -948,8 +1001,10 @@ Cette date doit indiquer le début de l'accord de financement, et non la date du
 
 
 **Description:**  
-EN: The projected agreement end date is the assumed end of the agreement, or when the project is supposed to end, as captured in the initial agreement.  
+EN: The projected agreement end date is the assumed end of the agreement, or when the project is supposed to end, as captured in the initial agreement.
+  
 FR: La date de fin prévue de l'entente est la date de fin présumée de l'entente, ou la date à laquelle le projet est censé prendre fin, conformément à l'entente initiale.
+
 
 
 ---
@@ -961,8 +1016,10 @@ FR: La date de fin prévue de l'entente est la date de fin présumée de l'enten
 
 
 **Description:**  
-EN: Coverage provides information about what will benefit from the project or agreement. Departments should populate this with any information they have available.  
+EN: Coverage provides information about what will benefit from the project or agreement. Departments should populate this with any information they have available.
+  
 FR: Le champ « Portée » fournit des renseignements sur l'incidence générale prévue du projet ou de l'entente. Les ministères peuvent entrer ici tout renseignement dont ils disposent.
+
 
 
 ---
@@ -974,8 +1031,10 @@ FR: Le champ « Portée » fournit des renseignements sur l'incidence générale
 
 
 **Description:**  
-EN: The description explains why the recipient received funding. It should provide a brief yet accurate description of what the recipient is undertaking.  
+EN: The description explains why the recipient received funding. It should provide a brief yet accurate description of what the recipient is undertaking.
+  
 FR: La description explique à quelles fins le bénéficiaire a reçu le financement. Elle doit décrire de façon brève, mais explicite, en quoi consistent les travaux du bénéficiaire.
+
 
 
 ---
@@ -987,8 +1046,10 @@ FR: La description explique à quelles fins le bénéficiaire a reçu le finance
 
 
 **Description:**  
-EN: The description explains why the recipient received funding. It should provide a brief yet accurate description of what the recipient is undertaking.  
+EN: he description explains why the recipient received funding. It should provide a brief yet accurate description of what the recipient is undertaking.
+  
 FR: La description explique à quelles fins le bénéficiaire a reçu le financement. Elle doit décrire de façon brève, mais explicite, en quoi consistent les travaux du bénéficiaire.
+
 
 
 ---
@@ -1000,8 +1061,10 @@ FR: La description explique à quelles fins le bénéficiaire a reçu le finance
 
 
 **Description:**  
-EN: The North American Industry Classification System (NAICS) is an industry classification system developed by the statistical agencies of Canada, Mexico and the United States.  
+EN: The North American Industry Classification System (NAICS) is an industry classification system developed by the statistical agencies of Canada, Mexico and the United States.
+  
 FR: Le Système de classification des industries de l'Amérique du Nord (SCIAN) est un système de classification des industries conçu par les organismes statistiques du Canada, du Mexique et des États-Unis.
+
 
 
 ---
@@ -1014,8 +1077,10 @@ FR: Le Système de classification des industries de l'Amérique du Nord (SCIAN) 
 
 
 **Description:**  
-EN: The expected results or intended outcome is the assumed result of project completion. It should be populated in accordance with the project that the recipient is undertaking or the program under which it is funded. This field will attempt to explain why the project is being undertaken, and what the final results should be.  
+EN: The expected results or intended outcome is the assumed result of project completion. It should be populated in accordance with the project that the recipient is undertaking or the program under which it is funded. This field will attempt to explain why the project is being undertaken, and what the final results should be.
+  
 FR: Les résultats attendus ou visés sont les résultats présumés qui découlent de l'exécution d'un projet. Le champ doit être rempli en fonction du projet qu'entreprend le bénéficiaire ou conformément au programme en vertu duquel il est financé. Ce champ vise à offrir une description de la raisond'être du projet et de ce que devraient être les résultats finaux.
+
 
 
 ---
@@ -1028,8 +1093,10 @@ FR: Les résultats attendus ou visés sont les résultats présumés qui découl
 
 
 **Description:**  
-EN: The expected results or intended outcome is the assumed result of project completion. It should be populated in accordance with the project that the recipient is undertaking or the program under which it is funded. This field will attempt to explain why the project is being undertaken, and what the final results should be.  
+EN: The expected results or intended outcome is the assumed result of project completion. It should be populated in accordance with the project that the recipient is undertaking or the program under which it is funded. This field will attempt to explain why the project is being undertaken, and what the final results should be.
+  
 FR: Les résultats attendus ou visés sont les résultats présumés qui découlent de l'exécution d'un projet. Le champ doit être rempli en fonction du projet qu'entreprend le bénéficiaire ou conformément au programme en vertu duquel il est financé. Ce champ vise à offrir une description de la raisond'être du projet et de ce que devraient être les résultats finaux.
+
 
 
 ---
@@ -1043,31 +1110,31 @@ FR: Les résultats attendus ou visés sont les résultats présumés qui découl
 **Description:**  
 EN: Additional information is information that departments are required to enter under the guidance instructions for exceptions but that is not captured in any of the aforementioned fields. It may contain information on:
 
-• additional funding departments
-• funding through a third party
-• ministerial announcements
-• research fields
-• joint funding
-• collaborators and partners
-• keywords
-• belated reporting
-• novation agreements
-• terminations
-• repayability
+- additional funding departments
+- funding through a third party
+- ministerial announcements
+- research fields
+- joint funding
+- collaborators and partners
+- keywords
+- belated reporting
+- novation agreements
+- terminations
+- repayability
   
 FR: Lorsqu'ils sont tenus de le faire conformément aux « Indications » qui traitent des exceptions, les ministères doivent entrer ici les renseignements supplémentaires qui ne sont pas saisis dans les champs précédents. Il peut s'agir de renseignements comme ceux-ci :
 
-• autres ministères participent au financement;
-• financement par l'intermédiaire d'un tiers;
-• annonces ministérielles;
-• domaines de recherche;
-• financement conjoint;
-• collaborateurs et partenaires;
-• mots-clés;
-• divulgation tardive;
-• entente d'innovation;
-• résiliations;
-• remboursement.
+- autres ministères participent au financement;
+- financement par l'intermédiaire d'un tiers;
+- annonces ministérielles;
+- domaines de recherche;
+- financement conjoint;
+- collaborateurs et partenaires;
+- mots-clés;
+- divulgation tardive;
+- entente d'innovation;
+- résiliations;
+- remboursement.
 
 
 
@@ -1082,31 +1149,31 @@ FR: Lorsqu'ils sont tenus de le faire conformément aux « Indications » qui tr
 **Description:**  
 EN: Additional information is information that departments are required to enter under the guidance instructions for exceptions but that is not captured in any of the aforementioned fields. It may contain information on:
 
-• additional funding departments
-• funding through a third party
-• ministerial announcements
-• research fields
-• joint funding
-• collaborators and partners
-• keywords
-• belated reporting
-• novation agreements
-• terminations
-• repayability
+- additional funding departments
+- funding through a third party
+- ministerial announcements
+- research fields
+- joint funding
+- collaborators and partners
+- keywords
+- belated reporting
+- novation agreements
+- terminations
+- repayability
   
 FR: Lorsqu'ils sont tenus de le faire conformément aux « Indications » qui traitent des exceptions, les ministères doivent entrer ici les renseignements supplémentaires qui ne sont pas saisis dans les champs précédents. Il peut s'agir de renseignements comme ceux-ci :
 
-• autres ministères participent au financement;
-• financement par l'intermédiaire d'un tiers;
-• annonces ministérielles;
-• domaines de recherche;
-• financement conjoint;
-• collaborateurs et partenaires;
-• mots-clés;
-• divulgation tardive;
-• entente d'innovation;
-• résiliations;
-• remboursement.
+- autres ministères participent au financement;
+- financement par l'intermédiaire d'un tiers;
+- annonces ministérielles;
+- domaines de recherche;
+- financement conjoint;
+- collaborateurs et partenaires;
+- mots-clés;
+- divulgation tardive;
+- entente d'innovation;
+- résiliations;
+- remboursement.
 
 
 
@@ -1114,7 +1181,7 @@ FR: Lorsqu'ils sont tenus de le faire conformément aux « Indications » qui tr
 
 
 
-## Proactive Publication - Grants and Contributions Nothing to Report / Publication proactive – Subventions et contributions, rien à signalerPublication proactive - Subventions et les contributions  (Rien à signaler) 
+## Proactive Publication - Grants and Contributions Nothing to Report / Publication proactive - Subventions et les contributions  (Rien à signaler) 
 
 ### Field Summary
 
@@ -1214,9 +1281,9 @@ FR:
 
 ### Generation Metadata
 
-- Generated: 2026-12-06T05:55:46 (UTC)
+- Generated: 2026-12-13T11:48:03 (UTC)
 - Source: dictionaries/grants.json
-- Commit: `7fd6fe5`
+- Commit: `a912f50`
 - Tool Version: simple-1
 
 ### Validation
