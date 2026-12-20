@@ -2,9 +2,9 @@
 # Proactive Publication - Hospitality Expenses / Publication proactive - Dépenses d'accueil
 
 **Dataset Type:** `hospitalityq`  
-**Last Generated:** 2026-12-13T11:47:52 (UTC)  
+**Last Generated:** 2026-12-20T03:45:07 (UTC)  
 **Source:** dictionaries/hospitalityq.json  
-**Commit:** `a912f50`
+**Commit:** `d7a5e60`
 
 Access, upload and modify the quarterly hospitality expenses for your organization / Accès, téléversement et modification des dépenses trimestriellement liées à l’accueil pour votre organisation
 
@@ -518,9 +518,9 @@ FR: Cet onglet/champ du modèle n’est rempli que s'il n'y a pas de frais d'acc
 
 ### Generation Metadata
 
-- Generated: 2026-12-13T11:47:52 (UTC)
+- Generated: 2026-12-20T03:45:07 (UTC)
 - Source: dictionaries/hospitalityq.json
-- Commit: `a912f50`
+- Commit: `d7a5e60`
 - Tool Version: simple-1
 
 ### Validation

@@ -2,9 +2,9 @@
 # Proactive Publication - Contracts over $10,000 / Publication proactive - Contrats attribués de plus de 10 000 $
 
 **Dataset Type:** `contracts`  
-**Last Generated:** 2026-12-13T11:48:01 (UTC)  
+**Last Generated:** 2026-12-20T03:45:13 (UTC)  
 **Source:** dictionaries/contracts.json  
-**Commit:** `a912f50`
+**Commit:** `d7a5e60`
 
 Access, upload and modify the Contracts over 10K reports for your organization / Accès, téléversement et modification des rapports  sur les contrats attribués de plus de 10 000 $ pour votre organisation
 
@@ -1891,9 +1891,9 @@ FR:
 
 ### Generation Metadata
 
-- Generated: 2026-12-13T11:48:01 (UTC)
+- Generated: 2026-12-20T03:45:13 (UTC)
 - Source: dictionaries/contracts.json
-- Commit: `a912f50`
+- Commit: `d7a5e60`
 - Tool Version: simple-1
 
 ### Validation

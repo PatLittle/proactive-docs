@@ -2,9 +2,9 @@
 # Service Inventory / Répertoire de services
 
 **Dataset Type:** `service`  
-**Last Generated:** 2026-12-13T11:47:59 (UTC)  
+**Last Generated:** 2026-12-20T03:45:12 (UTC)  
 **Source:** dictionaries/service.json  
-**Commit:** `a912f50`
+**Commit:** `d7a5e60`
 
 Access, upload and modify the Service Inventory of external and internal enterprise services for your organization / Accèder, téléverser et modifier le catalogue des service internes intégrés et externes pour votre organisation
 
@@ -8307,9 +8307,9 @@ FR: Indique la page Web (en anglais) sur laquelle les résultats de rendement en
 
 ### Generation Metadata
 
-- Generated: 2026-12-13T11:47:59 (UTC)
+- Generated: 2026-12-20T03:45:12 (UTC)
 - Source: dictionaries/service.json
-- Commit: `a912f50`
+- Commit: `d7a5e60`
 - Tool Version: simple-1
 
 ### Validation

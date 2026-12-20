@@ -2,9 +2,9 @@
 # Proactive Publication - Acts of Founded Wrongdoing / Publication proactive - Dossiers sur les actes répréhensibles fondés
 
 **Dataset Type:** `wrongdoing`  
-**Last Generated:** 2026-12-13T11:48:08 (UTC)  
+**Last Generated:** 2026-12-20T03:45:17 (UTC)  
 **Source:** dictionaries/wrongdoing.json  
-**Commit:** `a912f50`
+**Commit:** `d7a5e60`
 
 Access, upload and modify the Acts of Founded Wrongdoing reports for your organization / Accès, téléversement et modifications des dossiers sur les actes répréhensibles fondés pour votre organisation
 
@@ -191,9 +191,9 @@ FR: Cette zone renferme les recommandations et mesures correctives en français,
 
 ### Generation Metadata
 
-- Generated: 2026-12-13T11:48:08 (UTC)
+- Generated: 2026-12-20T03:45:17 (UTC)
 - Source: dictionaries/wrongdoing.json
-- Commit: `a912f50`
+- Commit: `d7a5e60`
 - Tool Version: simple-1
 
 ### Validation
